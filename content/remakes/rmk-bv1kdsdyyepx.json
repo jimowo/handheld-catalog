@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1kdsdyyepx",
+  "title": "勇者斗恶龙 3 HD-2D 重制",
+  "originalTitle": "勇者斗恶龙 3 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "游戏大金刚",
+  "summary": "B 站公开视频记录了《勇者斗恶龙 3 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kDSDYyEPX",
+      "title": "【任天堂】Switch《勇者斗恶龙 3》  HD-2D 重制版游戏实机画面",
+      "author": "游戏大金刚",
+      "published": "2024-11-01",
+      "url": "https://www.bilibili.com/video/BV1kDSDYyEPX/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/73ccf1132127ea2a2076950daa8a5ca38fe2866c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游戏大金刚 · 2024-11-01"
+    }
+  ],
+  "updated": "2024-11-01"
+}

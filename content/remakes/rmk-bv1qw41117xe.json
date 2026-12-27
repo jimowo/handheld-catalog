@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1qw41117xe",
+  "title": "PC重制版试玩 超高还原恐惧不减",
+  "originalTitle": "PC重制版试玩 超高还原恐惧不减",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "大芒果先森",
+  "summary": "B 站公开视频记录了《PC重制版试玩 超高还原恐惧不减》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QW41117Xe",
+      "title": "【寂静岭P.T.】PC重制版试玩 超高还原恐惧不减",
+      "author": "大芒果先森",
+      "published": "2018-10-03",
+      "url": "https://www.bilibili.com/video/BV1QW41117Xe/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a171260e82844f5e35aa20e5f66af78081a85be0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大芒果先森 · 2018-10-03"
+    }
+  ],
+  "updated": "2018-10-03"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1ucucz3edf",
+  "title": "轩辕剑3外传天之痕 重制版",
+  "originalTitle": "轩辕剑3外传天之痕 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "洛可_实测分享",
+  "summary": "B 站公开视频记录了《轩辕剑3外传天之痕 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1UcUCz3EdF",
+      "title": "《轩辕剑3外传天之痕》重制版 PC+安卓直装！同人重制｜3D探索场景，保留2D战斗",
+      "author": "洛可_实测分享",
+      "published": "2026-12-22",
+      "url": "https://www.bilibili.com/video/BV1UcUCz3EdF/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8e72da316a6c603cfff65e504db6dd37cf3cf22c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "洛可_实测分享 · 2026-12-22"
+    }
+  ],
+  "updated": "2026-12-22"
+}

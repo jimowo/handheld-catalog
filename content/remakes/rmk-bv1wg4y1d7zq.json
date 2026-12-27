@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wg4y1d7zq",
+  "title": "魔兽争霸3 重制版",
+  "originalTitle": "魔兽争霸3 重制版",
+  "kind": "开源重制/复刻",
+  "status": "已发布",
+  "creator": "树木与石头",
+  "summary": "B 站公开视频记录了《魔兽争霸3 重制版》的开源重制/复刻实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wG4y1d7zQ",
+      "title": "RTS游戏《魔兽争霸3》程序开源重制版Warsmash 2v2演示",
+      "author": "树木与石头",
+      "published": "2022-11-22",
+      "url": "https://www.bilibili.com/video/BV1wG4y1d7zQ/",
+      "why": "开源重制/复刻实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0256ce7f3979f06c785d25b5483b07a30708fe9a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "树木与石头 · 2022-11-22"
+    }
+  ],
+  "updated": "2022-11-22"
+}

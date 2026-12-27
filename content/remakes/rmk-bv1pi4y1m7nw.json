@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1pi4y1m7nw",
+  "title": "SD快打旋风重制版",
+  "originalTitle": "SD快打旋风重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "湮没骑士の镇魂歌",
+  "summary": "B 站公开视频记录了《SD快打旋风重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Pi4y1M7nw",
+      "title": "媲美官方，国人自制《SD快打旋风重制版》正式版试玩",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2021-03-02",
+      "url": "https://www.bilibili.com/video/BV1Pi4y1M7nw/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e6488ea7c27fce13b64c4072c968c05637208193.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2021-03-02"
+    }
+  ],
+  "updated": "2021-03-02"
+}

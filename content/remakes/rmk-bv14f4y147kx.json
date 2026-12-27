@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv14f4y147kx",
+  "title": "仙剑四重制版·第一场景试玩",
+  "originalTitle": "仙剑四重制版·第一场景试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "Caca丶陪你",
+  "summary": "B 站公开视频记录了《仙剑四重制版·第一场景试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14f4y147KX",
+      "title": "【民间团队】仙剑四重制版·第一场景试玩",
+      "author": "Caca丶陪你",
+      "published": "2021-02-26",
+      "url": "https://www.bilibili.com/video/BV14f4y147KX/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1f11b4d1ea740bcb2977575b21029b30fba7f963.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Caca丶陪你 · 2021-02-26"
+    }
+  ],
+  "updated": "2021-02-26"
+}

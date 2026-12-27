@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1uhpzefevb",
+  "title": "泡泡幽灵重制版",
+  "originalTitle": "泡泡幽灵重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "乐乐爱玩PZL",
+  "summary": "B 站公开视频记录了《泡泡幽灵重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1UhPzefEvb",
+      "title": "【Suno AI】是为《泡泡幽灵重制版》的试玩版发布而写了一首专属同人歌",
+      "author": "乐乐爱玩PZL",
+      "published": "2025-02-04",
+      "url": "https://www.bilibili.com/video/BV1UhPzefEvb/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6b5b8753d35b7dd59eb7d263f31e2dfe375e250c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "乐乐爱玩PZL · 2025-02-04"
+    }
+  ],
+  "updated": "2025-02-04"
+}

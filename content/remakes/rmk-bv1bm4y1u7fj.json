@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1bm4y1u7fj",
+  "title": "HXCGLU Fight重制版发布",
+  "originalTitle": "HXCGLU Fight重制版发布",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "M1kuuur",
+  "summary": "B 站公开视频记录了《HXCGLU Fight重制版发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bm4y1u7fJ",
+      "title": "【自制游戏/支持Android】HXCGLU Fight重制版发布！！",
+      "author": "M1kuuur",
+      "published": "2023-08-24",
+      "url": "https://www.bilibili.com/video/BV1bm4y1u7fJ/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b5bb942db8227fa7e81fd2cebe9af4b1060177da.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "M1kuuur · 2023-08-24"
+    }
+  ],
+  "updated": "2023-08-24"
+}

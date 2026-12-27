@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1h4411n7kx",
+  "title": "帝国时代2 决定版 重制版",
+  "originalTitle": "帝国时代2 决定版 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "游影电报",
+  "summary": "B 站公开视频记录了《帝国时代2 决定版 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1h4411N7kx",
+      "title": "微软冷饭 重制版《帝国时代2 决定版》将于2019年发布",
+      "author": "游影电报",
+      "published": "2019-06-10",
+      "url": "https://www.bilibili.com/video/BV1h4411N7kx/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/7edc7f8efdafc94817fd674d692392d09aed279f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游影电报 · 2019-06-10"
+    }
+  ],
+  "updated": "2019-06-10"
+}

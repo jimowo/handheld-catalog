@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1h2jc6bey8",
+  "title": "战神3重制版",
+  "originalTitle": "战神3重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "阿发有点很忙",
+  "summary": "B 站公开视频记录了《战神3重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1h2JC6bEY8",
+      "title": "手游《战神3重制版》安卓版！民间非模拟器移植，奎托斯史诗级动作冒险，安卓实机试玩！",
+      "author": "阿发有点很忙",
+      "published": "2026-10-15",
+      "url": "https://www.bilibili.com/video/BV1h2JC6bEY8/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c7255b52785b1c2adb6a697d2ad6a28ba9d0ea55.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "阿发有点很忙 · 2026-10-15"
+    }
+  ],
+  "updated": "2026-10-15"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv14rsyzeeru",
+  "title": "吞食天地2 HD2D重制版手机能玩了，童年回忆暴击",
+  "originalTitle": "吞食天地2 HD2D重制版手机能玩了，童年回忆暴击",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "小龙堡游戏库",
+  "summary": "B 站公开视频记录了《吞食天地2 HD2D重制版手机能玩了，童年回忆暴击》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14RSYzEERU",
+      "title": "吞食天地2 HD2D重制版手机能玩了，童年回忆暴击",
+      "author": "小龙堡游戏库",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV14RSYzEERU/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b97309e22fb69ee033a64a0adc4be840ff310a49.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小龙堡游戏库 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

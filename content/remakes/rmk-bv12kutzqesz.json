@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv12kutzqesz",
+  "title": "吞食天地HD-2D重制版",
+  "originalTitle": "吞食天地HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "酱酱不讲理_",
+  "summary": "B 站公开视频记录了《吞食天地HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12kUTzqESz",
+      "title": "当年的红白机经典被做成了HD-2D游戏！《吞食天地HD-2D重制版》安卓同人重制版v0.9.9版，熟悉的武将与回合制战斗！",
+      "author": "酱酱不讲理_",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV12kUTzqESz/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/94f4c6d9f2885bbfbd9d8a39fa8c88efbd05205d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "酱酱不讲理_ · 2026-12-15"
+    }
+  ],
+  "updated": "2026-12-15"
+}

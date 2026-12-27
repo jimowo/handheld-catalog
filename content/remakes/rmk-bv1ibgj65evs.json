@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ibgj65evs",
+  "title": "索尼克大冒险2 重制版",
+  "originalTitle": "索尼克大冒险2 重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "RomFun520",
+  "summary": "B 站公开视频记录了《索尼克大冒险2 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1iBgJ65Evs",
+      "title": "《索尼克大冒险2》重制版 Demo3 ｜ 粉丝重制 PC 游戏实机画面 4K 60帧 最高画质设定",
+      "author": "RomFun520",
+      "published": "2026-08-13",
+      "url": "https://www.bilibili.com/video/BV1iBgJ65Evs/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0140f5e4db17a0298e21c86c8a81e07d695551a6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "RomFun520 · 2026-08-13"
+    }
+  ],
+  "updated": "2026-08-13"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1g34y117aj",
+  "title": "Fire Emblem 無雙 風花雪月 HD-2D 重制",
+  "originalTitle": "Fire Emblem 無雙 風花雪月 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "VOCALOIDの生放送",
+  "summary": "B 站公开视频记录了《Fire Emblem 無雙 風花雪月 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1g34y117AJ",
+      "title": "電玩瘋#583 《Fire Emblem 無雙 風花雪月》✦《異度神劍 3》✦ Sony 收購 Bungie ✦《LIVE A LIVE 》HD-2D 重製版✦",
+      "author": "VOCALOIDの生放送",
+      "published": "2022-02-11",
+      "url": "https://www.bilibili.com/video/BV1g34y117AJ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/223b129d725f548b9155c6b820621c7a103e0367.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "VOCALOIDの生放送 · 2022-02-11"
+    }
+  ],
+  "updated": "2022-02-11"
+}

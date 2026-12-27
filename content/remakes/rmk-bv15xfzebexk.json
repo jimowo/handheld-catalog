@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv15xfzebexk",
+  "title": "同人游戏枫之舞重制版：7木人巷",
+  "originalTitle": "同人游戏枫之舞重制版：7木人巷",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "机甲动漫老顽家",
+  "summary": "B 站公开视频记录了《同人游戏枫之舞重制版：7木人巷》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15xFzebExk",
+      "title": "同人游戏枫之舞重制版：7木人巷",
+      "author": "机甲动漫老顽家",
+      "published": "2025-02-02",
+      "url": "https://www.bilibili.com/video/BV15xFzebExk/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ae7a5e796b3193fae45c59155443c2f670da59c1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "机甲动漫老顽家 · 2025-02-02"
+    }
+  ],
+  "updated": "2025-02-02"
+}

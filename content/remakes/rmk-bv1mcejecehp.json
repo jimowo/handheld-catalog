@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1mcejecehp",
+  "title": "奶奶复苏 新同人重制版 试玩",
+  "originalTitle": "奶奶复苏 新同人重制版 试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "Whatevrds",
+  "summary": "B 站公开视频记录了《奶奶复苏 新同人重制版 试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mceJeCEHp",
+      "title": "奶奶复苏  新同人重制版 试玩",
+      "author": "Whatevrds",
+      "published": "2024-08-14",
+      "url": "https://www.bilibili.com/video/BV1mceJeCEHp/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/65c5a4b3a54f3ec56af50cf8c4bb6abe61da1f51.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Whatevrds · 2024-08-14"
+    }
+  ],
+  "updated": "2024-08-14"
+}

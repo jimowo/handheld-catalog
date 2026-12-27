@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1jwstzjek2",
+  "title": "reDS 模拟器发布：重制版 DS 体验",
+  "originalTitle": "reDS 模拟器发布：重制版 DS 体验",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "赛博传媒环球服务组",
+  "summary": "B 站公开视频记录了《reDS 模拟器发布：重制版 DS 体验》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JwStzJEK2",
+      "title": "reDS 模拟器发布：重制版 DS 体验",
+      "author": "赛博传媒环球服务组",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1JwStzJEK2/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/fc03a131edfd0bb8fd53375a36633349d58c3e8d.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "赛博传媒环球服务组 · 2026-12-24"
+    }
+  ],
+  "updated": "2026-12-24"
+}

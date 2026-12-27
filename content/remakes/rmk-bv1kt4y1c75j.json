@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1kt4y1c75j",
+  "title": "塞尔达传说：时之笛 重制版",
+  "originalTitle": "塞尔达传说：时之笛 重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "褶子丑",
+  "summary": "B 站公开视频记录了《塞尔达传说：时之笛 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Kt4y1c75J",
+      "title": "【褶】《塞尔达传说：时之笛》虚幻4粉丝重制版试玩实测解说",
+      "author": "褶子丑",
+      "published": "2022-10-07",
+      "url": "https://www.bilibili.com/video/BV1Kt4y1c75J/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8e4810a7851f0cff294cbd735196e218e5692bcb.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "褶子丑 · 2022-10-07"
+    }
+  ],
+  "updated": "2022-10-07"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vs411s7l7",
+  "title": "午夜凶铃 重制版",
+  "originalTitle": "午夜凶铃 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "HeroBPotter",
+  "summary": "B 站公开视频记录了《午夜凶铃 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vs411S7L7",
+      "title": "用《宫》的方式打开《午夜凶铃》（高清重置版已发布）",
+      "author": "HeroBPotter",
+      "published": "2015-07-20",
+      "url": "https://www.bilibili.com/video/BV1vs411S7L7/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4918b480101581da9e9ef99df00b34be024ebbee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "HeroBPotter · 2015-07-20"
+    }
+  ],
+  "updated": "2015-07-20"
+}

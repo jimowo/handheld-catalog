@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1neivb9etc",
+  "title": "6年的发布的视频再发一次",
+  "originalTitle": "6年的发布的视频再发一次",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "津仔的视频大全",
+  "summary": "B 站公开视频记录了《6年的发布的视频再发一次》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nEivB9EtC",
+      "title": "【门口的小河1-高清重置版】6年的发布的视频再发一次！",
+      "author": "津仔的视频大全",
+      "published": "2026-01-10",
+      "url": "https://www.bilibili.com/video/BV1nEivB9EtC/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8683cda61f940908b0f2181520bb12f4ca9081f2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "津仔的视频大全 · 2026-01-10"
+    }
+  ],
+  "updated": "2026-01-10"
+}

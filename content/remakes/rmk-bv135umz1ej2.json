@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv135umz1ej2",
+  "title": "重装机兵 3D 重制",
+  "originalTitle": "重装机兵 3D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "肥斯001",
+  "summary": "B 站公开视频记录了《重装机兵 3D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV135UMz1Ej2",
+      "title": "35年前FC《重装机兵》全3D重制发布了！240张图打到诺亚，电脑双击就能玩",
+      "author": "肥斯001",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV135UMz1Ej2/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/147fe748131ce036fe3d0a028c11aacd229d5f76.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "肥斯001 · 2026-12-15"
+    }
+  ],
+  "updated": "2026-12-15"
+}

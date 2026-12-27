@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vjn8z1e1k",
+  "title": "Underswap: Broken Promise 非官方重制版 一",
+  "originalTitle": "Underswap: Broken Promise 非官方重制版 一",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "Herbert-Hyy",
+  "summary": "B 站公开视频记录了《Underswap: Broken Promise 非官方重制版 一》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vjn8z1E1k",
+      "title": "[游戏发布/远古同人重置]Underswap: Broken Promise 非官方重制版 一阶段Demo发布",
+      "author": "Herbert-Hyy",
+      "published": "2025-09-30",
+      "url": "https://www.bilibili.com/video/BV1vjn8z1E1k/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5934390091d4cdd13b55444f876f81732a23adc7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Herbert-Hyy · 2025-09-30"
+    }
+  ],
+  "updated": "2025-09-30"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1dq4y1c7gy",
+  "title": "开源游戏引擎 Godot 第三人称射击游戏系列教程2.在地形上跳跃/",
+  "originalTitle": "开源游戏引擎 Godot 第三人称射击游戏系列教程2.在地形上跳跃/",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "爱分享而已",
+  "summary": "B 站公开视频记录了《开源游戏引擎 Godot 第三人称射击游戏系列教程2.在地形上跳跃/》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DQ4y1C7gY",
+      "title": "【中文重制】开源游戏引擎 Godot 第三人称射击游戏系列教程2.在地形上跳跃/滚动（和冲刺切换）",
+      "author": "爱分享而已",
+      "published": "2021-09-02",
+      "url": "https://www.bilibili.com/video/BV1DQ4y1C7gY/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fb31807b6f6a47378522d29ad1ee274565bf866c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱分享而已 · 2021-09-02"
+    }
+  ],
+  "updated": "2021-09-02"
+}

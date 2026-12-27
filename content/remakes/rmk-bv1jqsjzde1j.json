@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1jqsjzde1j",
+  "title": "SD快打旋风HD-2D",
+  "originalTitle": "SD快打旋风HD-2D",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "默默的春华秋实",
+  "summary": "B 站公开视频记录了《SD快打旋风HD-2D》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JqSjzdE1j",
+      "title": "《SD快打旋风HD-2D》BOSS无双版，FC横版动作标杆，HD-2D同人重制！Win11完美运行！",
+      "author": "默默的春华秋实",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1JqSjzdE1j/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/167d9d219ea7495d9f0857c32d382ae6afe9bbf4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "默默的春华秋实 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

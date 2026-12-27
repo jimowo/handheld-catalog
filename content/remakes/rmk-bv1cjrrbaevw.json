@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1cjrrbaevw",
+  "title": "刺客信条：黑旗重制版",
+  "originalTitle": "刺客信条：黑旗重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "爱玩游戏的兔子君",
+  "summary": "B 站公开视频记录了《刺客信条：黑旗重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CjRRBaEvw",
+      "title": "【游戏快报】育碧发布《刺客信条：黑旗重制版》全新预告！配乐选用经典航海船歌！",
+      "author": "爱玩游戏的兔子君",
+      "published": "2026-05-09",
+      "url": "https://www.bilibili.com/video/BV1CjRRBaEvw/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c816f2b1f5435a2ba7efce8c45ead018458acd4c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱玩游戏的兔子君 · 2026-05-09"
+    }
+  ],
+  "updated": "2026-05-09"
+}

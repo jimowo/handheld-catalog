@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1eukkyjefm",
+  "title": "使命召唤OL同人单机重制版试玩",
+  "originalTitle": "使命召唤OL同人单机重制版试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "那年的丶初恋",
+  "summary": "B 站公开视频记录了《使命召唤OL同人单机重制版试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eukKYJEFm",
+      "title": "使命召唤OL同人单机重制版试玩",
+      "author": "那年的丶初恋",
+      "published": "2024-12-19",
+      "url": "https://www.bilibili.com/video/BV1eukKYJEFm/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e877f13307c124058801b0903e5edb6320a15646.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "那年的丶初恋 · 2024-12-19"
+    }
+  ],
+  "updated": "2024-12-19"
+}

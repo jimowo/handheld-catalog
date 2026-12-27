@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1aa4y1m7kw",
+  "title": "生化4重制版",
+  "originalTitle": "生化4重制版",
+  "kind": "民间/同人重制",
+  "status": "更新维护",
+  "creator": "STEAM特惠资讯",
+  "summary": "B 站公开视频记录了《生化4重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aa4y1M7KW",
+      "title": "《生化4重制版》零元购之厂商愚人节整活！|世嘉推出免费游戏《刺猬索尼克谋杀案》|《师傅》发布特惠，免费更新竞技场！|《东北之夏2》为免费DLC",
+      "author": "STEAM特惠资讯",
+      "published": "2023-04-01",
+      "url": "https://www.bilibili.com/video/BV1aa4y1M7KW/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/72dcb9bc3cf67fed29d92f710d1745e5e6bcd516.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "STEAM特惠资讯 · 2023-04-01"
+    }
+  ],
+  "updated": "2023-04-01"
+}

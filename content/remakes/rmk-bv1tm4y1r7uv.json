@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1tm4y1r7uv",
+  "title": "仙剑四重制版·第二场景试玩",
+  "originalTitle": "仙剑四重制版·第二场景试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "Caca丶陪你",
+  "summary": "B 站公开视频记录了《仙剑四重制版·第二场景试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tm4y1R7uv",
+      "title": "【民间团队】仙剑四重制版·第二场景试玩",
+      "author": "Caca丶陪你",
+      "published": "2022-02-23",
+      "url": "https://www.bilibili.com/video/BV1tm4y1R7uv/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/666e55bff9cccac339ba6947f04efd2605caa1a6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Caca丶陪你 · 2022-02-23"
+    }
+  ],
+  "updated": "2022-02-23"
+}

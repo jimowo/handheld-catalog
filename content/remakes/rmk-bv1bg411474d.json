@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1bg411474d",
+  "title": "Keno's Default 重制版发布",
+  "originalTitle": "Keno's Default 重制版发布",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "YvouueZ",
+  "summary": "B 站公开视频记录了《Keno's Default 重制版发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bg411474d",
+      "title": "Keno's Default 重制版发布！【16x&32x】",
+      "author": "YvouueZ",
+      "published": "2022-12-28",
+      "url": "https://www.bilibili.com/video/BV1bg411474d/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e05460dcdc1424cd9de5a254a4ee1b27cdfbe7e0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "YvouueZ · 2022-12-28"
+    }
+  ],
+  "updated": "2022-12-28"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1u5cezoera",
+  "title": "民间大佬自制暗黑1高清重制版来了，风格和暗黑2一样",
+  "originalTitle": "民间大佬自制暗黑1高清重制版来了，风格和暗黑2一样",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "SniperJie",
+  "summary": "B 站公开视频记录了《民间大佬自制暗黑1高清重制版来了，风格和暗黑2一样》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1U5CEzoErA",
+      "title": "民间大佬自制暗黑1高清重制版来了，风格和暗黑2一样",
+      "author": "SniperJie",
+      "published": "2026-12-10",
+      "url": "https://www.bilibili.com/video/BV1U5CEzoErA/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f155d92640f6f2053407490869fae503209b70f0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "SniperJie · 2026-12-10"
+    }
+  ],
+  "updated": "2026-12-10"
+}

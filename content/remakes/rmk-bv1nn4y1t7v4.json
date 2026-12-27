@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1nn4y1t7v4",
+  "title": "开源游戏 金庸群侠传3D重制版的正确食用方法 —— 战斗配置篇",
+  "originalTitle": "开源游戏 金庸群侠传3D重制版的正确食用方法 —— 战斗配置篇",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "息风谷小鹿鹿",
+  "summary": "B 站公开视频记录了《开源游戏 金庸群侠传3D重制版的正确食用方法 —— 战斗配置篇》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NN4y1T7v4",
+      "title": "开源游戏 金庸群侠传3D重制版的正确食用方法 —— 战斗配置篇",
+      "author": "息风谷小鹿鹿",
+      "published": "2022-07-13",
+      "url": "https://www.bilibili.com/video/BV1NN4y1T7v4/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e74b0d4b1edfe6b7d0ad199803a7cb04e8c0cf30.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "息风谷小鹿鹿 · 2022-07-13"
+    }
+  ],
+  "updated": "2022-07-13"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ut411n7tn",
+  "title": "妖怪手表1 重制版",
+  "originalTitle": "妖怪手表1 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "玖尾丷猫Yuki",
+  "summary": "B 站公开视频记录了《妖怪手表1 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ut411N7TN",
+      "title": "回归原点Switch《妖怪手表1》高清重制版发布首个预告",
+      "author": "玖尾丷猫Yuki",
+      "published": "2019-08-08",
+      "url": "https://www.bilibili.com/video/BV1Ut411N7TN/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7074d716c1f9fb107d1b9d1a6da6accb7874fe0c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玖尾丷猫Yuki · 2019-08-08"
+    }
+  ],
+  "updated": "2019-08-08"
+}

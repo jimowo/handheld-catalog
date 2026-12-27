@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1jjbyzse4o",
+  "title": "辐射3：重制版",
+  "originalTitle": "辐射3：重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "灯歌i",
+  "summary": "B 站公开视频记录了《辐射3：重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JJbYzSE4o",
+      "title": "曝《辐射3：重制版》将在明年发布 有望4月亮相",
+      "author": "灯歌i",
+      "published": "2025-08-13",
+      "url": "https://www.bilibili.com/video/BV1JJbYzSE4o/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a0eba4dabf85102dc405cad82a5155ad31442686.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "灯歌i · 2025-08-13"
+    }
+  ],
+  "updated": "2025-08-13"
+}

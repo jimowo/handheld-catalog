@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1t3nf6ael7",
+  "title": "海外博主用PS5重制PS2复古游戏",
+  "originalTitle": "海外博主用PS5重制PS2复古游戏",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "深学纪元",
+  "summary": "B 站公开视频记录了《海外博主用PS5重制PS2复古游戏》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1t3nf6aEL7",
+      "title": "【中字】海外博主用PS5重制PS2复古游戏",
+      "author": "深学纪元",
+      "published": "2026-10-27",
+      "url": "https://www.bilibili.com/video/BV1t3nf6aEL7/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5fc91fa30344f1a8df2de16649e5da378da29148.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "深学纪元 · 2026-10-27"
+    }
+  ],
+  "updated": "2026-10-27"
+}

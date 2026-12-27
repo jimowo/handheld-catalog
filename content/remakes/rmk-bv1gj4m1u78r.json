@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1gj4m1u78r",
+  "title": "蚁国征程重制测试版",
+  "originalTitle": "蚁国征程重制测试版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "宁管这叫名字",
+  "summary": "B 站公开视频记录了《蚁国征程重制测试版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GJ4m1u78R",
+      "title": "蚁国征程重制测试版正式发布！0.1试玩",
+      "author": "宁管这叫名字",
+      "published": "2024-06-23",
+      "url": "https://www.bilibili.com/video/BV1GJ4m1u78R/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b6864c1d18d8310f9a68c7678d0ea177d90dc6ce.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "宁管这叫名字 · 2024-06-23"
+    }
+  ],
+  "updated": "2024-06-23"
+}

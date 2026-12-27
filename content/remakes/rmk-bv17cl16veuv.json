@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv17cl16veuv",
+  "title": "最终幻想16 重制版",
+  "originalTitle": "最终幻想16 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "厨16君",
+  "summary": "B 站公开视频记录了《最终幻想16 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17CL16vEUv",
+      "title": "反向升级？《最终幻想16》“重制版”发布！免费体验已开启",
+      "author": "厨16君",
+      "published": "2026-05-20",
+      "url": "https://www.bilibili.com/video/BV17CL16vEUv/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/20517f3831643c61a943072b543035bf2562f61d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "厨16君 · 2026-05-20"
+    }
+  ],
+  "updated": "2026-05-20"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1b64y1m7rk",
+  "title": "重制继续！Sonic After The Sequel '23试玩",
+  "originalTitle": "重制继续！Sonic After The Sequel '23试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "这是一位B站用户",
+  "summary": "B 站公开视频记录了《重制继续！Sonic After The Sequel '23试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1b64y1M7RK",
+      "title": "【同人2D】#83 重制继续！Sonic After The Sequel '23试玩",
+      "author": "这是一位B站用户",
+      "published": "2020-04-30",
+      "url": "https://www.bilibili.com/video/BV1b64y1M7RK/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/966405b8693e6c789d230a4f22768dd972a515df.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "这是一位B站用户 · 2020-04-30"
+    }
+  ],
+  "updated": "2020-04-30"
+}

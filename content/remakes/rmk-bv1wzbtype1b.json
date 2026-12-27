@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wzbtype1b",
+  "title": "巫师3 重制版",
+  "originalTitle": "巫师3 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "赛博传媒环球服务组",
+  "summary": "B 站公开视频记录了《巫师3 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wZBtYpE1B",
+      "title": "《巫师3》高清重制项目次世代版MOD现已正式发布",
+      "author": "赛博传媒环球服务组",
+      "published": "2024-11-24",
+      "url": "https://www.bilibili.com/video/BV1wZBtYpE1B/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bc40ea23816dd87fc276d39593b3d5ca73b59d02.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "赛博传媒环球服务组 · 2024-11-24"
+    }
+  ],
+  "updated": "2024-11-24"
+}

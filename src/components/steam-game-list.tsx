@@ -5,7 +5,7 @@ import { useState } from "react";
 import { ExternalLink, Play, Tv } from "lucide-react";
 import { CoverImage } from "@/components/cover-image";
 import { StatusBadge } from "@/components/status-badge";
-import { getDevice, type HansStatus, type PortStatus } from "@/data/catalog";
+import { getDevice, type HansStatus, type PortStatus, type RemakeStatus } from "@/data/catalog";
 import { openBilibiliVideo } from "@/lib/toy";
 
 export type SteamListItem = {
@@ -14,7 +14,7 @@ export type SteamListItem = {
   title: string;
   subtitle?: string;
   sourceBadge: string;
-  status: PortStatus | HansStatus;
+  status: PortStatus | HansStatus | RemakeStatus;
   genres: string[];
   systems: string[];
   deviceSlugs: string[];

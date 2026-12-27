@@ -20,7 +20,7 @@ export function ToyHomePage() {
   } = homeSummary;
   const spotlight = featured[0];
   const queue = featured.slice(1);
-  const totalEntries = counts.ports + counts.hansEntries;
+  const totalEntries = counts.ports + counts.hansEntries + (counts.remakes ?? 0);
 
   return (
     <div className="space-y-6 lg:space-y-8">
@@ -34,7 +34,7 @@ export function ToyHomePage() {
           </span>
           <span className="hidden text-border sm:inline">|</span>
           <span className="text-muted-foreground">
-            共收录 <strong className="text-foreground">{totalEntries}</strong> 款掌机移植与汉化 ·{" "}
+            共收录 <strong className="text-foreground">{totalEntries}</strong> 款掌机移植、汉化与重制 ·{" "}
             <strong className="text-foreground">{counts.videos}</strong> 条 B 站实测视频 ·{" "}
             <strong className="text-foreground">{counts.devices}</strong> 款机型
           </span>
@@ -122,10 +122,10 @@ export function ToyHomePage() {
 
       {/* 4 Quick Entry Hub Cards */}
       <section className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <HubCard href="/ports" title="移植区" count={`${counts.ports} 条`} text="PortMaster、原厂移植与 PC 重制" />
+        <HubCard href="/ports" title="移植区" count={`${counts.ports} 条`} text="PortMaster、原厂移植与 PC 掌机" />
         <HubCard href="/hans" title="汉化组" count={`${counts.hansEntries} 条`} text={`${counts.hansGroups} 个组别与多平台汉化`} />
+        <HubCard href="/remakes" title="重制区" count={`${counts.remakes ?? 0} 条`} text="民间重制、HD-2D 与高清纹理翻新" />
         <HubCard href="/devices" title="机型库" count={`${counts.devices} 台`} text="按系统与双屏对比选机" />
-        <HubCard href="/search" title="全站搜索" count={`${totalEntries} 条`} text={`${counts.videos} 个 B 站实测视频可检索`} />
       </section>
 
       {/* Steam-style Browse by Genre */}

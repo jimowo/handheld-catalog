@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vk421x7km",
+  "title": "FNATAS重制版试玩",
+  "originalTitle": "FNATAS重制版试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "一只来自DANGER的ALICE",
+  "summary": "B 站公开视频记录了《FNATAS重制版试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1VK421x7kM",
+      "title": "FNATAS重制版试玩",
+      "author": "一只来自DANGER的ALICE",
+      "published": "2024-03-10",
+      "url": "https://www.bilibili.com/video/BV1VK421x7kM/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b6dcac01801e28dfcaee9603cdfde70b3af4e371.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一只来自DANGER的ALICE · 2024-03-10"
+    }
+  ],
+  "updated": "2024-03-10"
+}

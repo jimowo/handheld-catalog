@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1fppb6eeup",
+  "title": "战神3重制版",
+  "originalTitle": "战神3重制版",
+  "kind": "民间/同人重制",
+  "status": "更新维护",
+  "creator": "林克那个小孩",
+  "summary": "B 站公开视频记录了《战神3重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FPpB6eEup",
+      "title": "AI是第一生产力《战神3重制版》PC编译版发布，中低配电脑全程4K60帧爽玩，已更新到10月18号V2.5.0版修复图形错误和闪退",
+      "author": "林克那个小孩",
+      "published": "2026-10-13",
+      "url": "https://www.bilibili.com/video/BV1FPpB6eEup/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f05d0634d1981bc12b3c42dce903a2dc4bdcc612.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "林克那个小孩 · 2026-10-13"
+    }
+  ],
+  "updated": "2026-10-13"
+}

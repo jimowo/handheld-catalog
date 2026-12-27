@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1jb4y127rw",
+  "title": "开源游戏引擎 Godot-第三人称射击游戏系列教程-5.反向运动学-",
+  "originalTitle": "开源游戏引擎 Godot-第三人称射击游戏系列教程-5.反向运动学-",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "爱分享而已",
+  "summary": "B 站公开视频记录了《开源游戏引擎 Godot-第三人称射击游戏系列教程-5.反向运动学-》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Jb4y127rw",
+      "title": "【中文重制】开源游戏引擎 Godot-第三人称射击游戏系列教程-5.反向运动学-瞄准-肩负-倾斜",
+      "author": "爱分享而已",
+      "published": "2021-09-09",
+      "url": "https://www.bilibili.com/video/BV1Jb4y127rw/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c81f101aa6aa0264ed9708b1bf2282d98849b6a6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱分享而已 · 2021-09-09"
+    }
+  ],
+  "updated": "2021-09-09"
+}

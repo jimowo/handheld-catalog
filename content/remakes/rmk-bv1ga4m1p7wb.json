@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ga4m1p7wb",
+  "title": "黑暗幻灭重制版试玩",
+  "originalTitle": "黑暗幻灭重制版试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "明光能量",
+  "summary": "B 站公开视频记录了《黑暗幻灭重制版试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GA4m1P7wB",
+      "title": "黑暗幻灭重制版试玩",
+      "author": "明光能量",
+      "published": "2024-03-23",
+      "url": "https://www.bilibili.com/video/BV1GA4m1P7wB/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8bfc498cf5ab5234fb6ad9d2880ffd15bb27d679.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "明光能量 · 2024-03-23"
+    }
+  ],
+  "updated": "2024-03-23"
+}

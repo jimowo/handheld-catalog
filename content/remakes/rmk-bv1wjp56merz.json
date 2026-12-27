@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wjp56merz",
+  "title": "手机移植版暗黑2重制版演示",
+  "originalTitle": "手机移植版暗黑2重制版演示",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "pandaZzzzzzzzzzz",
+  "summary": "B 站公开视频记录了《手机移植版暗黑2重制版演示》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Wjp56MErZ",
+      "title": "手机移植版暗黑2重制版演示",
+      "author": "pandaZzzzzzzzzzz",
+      "published": "2026-10-10",
+      "url": "https://www.bilibili.com/video/BV1Wjp56MErZ/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5f76ebf0bf2127d947da9dfeb52b7d96dc7ea1be.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "pandaZzzzzzzzzzz · 2026-10-10"
+    }
+  ],
+  "updated": "2026-10-10"
+}

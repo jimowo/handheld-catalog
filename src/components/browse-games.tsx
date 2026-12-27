@@ -15,14 +15,16 @@ import {
   hansEntries,
   portCover,
   ports,
+  remakeCover,
+  remakes,
 } from "@/data/catalog";
 
 const pageSize = 30;
-type SourceTab = "全部" | "移植" | "汉化";
+type SourceTab = "全部" | "移植" | "汉化" | "重制";
 type StoreSort = "实测优先" | "最新更新" | "名称排序";
 
 type UnifiedItem = SteamListItem & {
-  source: "移植" | "汉化";
+  source: "移植" | "汉化" | "重制";
   hasVideo: boolean;
   favKey: string;
   searchHay: string;
@@ -73,6 +75,28 @@ const unifiedCatalog: UnifiedItem[] = [
     favKey: `hans:${h.slug}`,
     searchHay: `${h.title} ${h.summary} ${h.systems.join(" ")} ${(h.genres ?? []).join(" ")}`.toLowerCase(),
   })),
+  ...remakes.map((r) => ({
+    id: `remake:${r.slug}`,
+    href: `/remakes/${r.slug}`,
+    title: r.title,
+    subtitle: `重制 · ${r.systems[0] || r.kind}`,
+    sourceBadge: `重制 · ${r.kind.replace("重制", "").trim() || "民间"}`,
+    source: "重制" as const,
+    status: r.status,
+    systems: r.systems,
+    deviceSlugs: r.deviceSlugs,
+    genres: r.genres ?? ["其他佳作"],
+    summary: r.summary,
+    hasVideo: (r.videos?.length ?? 0) > 0,
+    videoCount: r.videos?.length ?? 0,
+    bvid: r.videos?.[0]?.bvid,
+    videoTitle: r.videos?.[0]?.title,
+    videoAuthor: r.videos?.[0]?.author || r.creator,
+    coverUrl: remakeCover(r),
+    updated: r.updated || "",
+    favKey: `remake:${r.slug}`,
+    searchHay: `${r.title} ${r.originalTitle} ${r.summary} ${r.creator} ${r.systems.join(" ")} ${(r.genres ?? []).join(" ")}`.toLowerCase(),
+  })),
 ];
 
 export function BrowseGames() {
@@ -84,7 +108,7 @@ export function BrowseGames() {
 
   const [genre, setGenre] = useState<string>(genreParam);
   const [source, setSource] = useState<SourceTab>(
-    sourceParam === "移植" || sourceParam === "汉化" ? sourceParam : "全部",
+    sourceParam === "移植" || sourceParam === "汉化" || sourceParam === "重制" ? sourceParam : "全部",
   );
   const [deviceFilter, setDeviceFilter] = useState("全部");
   const [query, setQuery] = useState("");
@@ -176,7 +200,7 @@ export function BrowseGames() {
 
           <FilterBlock title="来源">
             <div className="flex flex-wrap gap-1.5">
-              {(["全部", "移植", "汉化"] as SourceTab[]).map((tab) => (
+              {(["全部", "移植", "汉化", "重制"] as SourceTab[]).map((tab) => (
                 <button
                   key={tab}
                   type="button"

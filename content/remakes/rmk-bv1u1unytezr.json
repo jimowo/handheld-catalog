@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1u1unytezr",
+  "title": "安卓switch模拟器测试勇者斗恶龙3重制版HD2D",
+  "originalTitle": "安卓switch模拟器测试勇者斗恶龙3重制版HD2D",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "大头雀游戏屋",
+  "summary": "B 站公开视频记录了《安卓switch模拟器测试勇者斗恶龙3重制版HD2D》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1u1UNYtEzr",
+      "title": "安卓switch模拟器测试勇者斗恶龙3重制版HD2D",
+      "author": "大头雀游戏屋",
+      "published": "2024-11-13",
+      "url": "https://www.bilibili.com/video/BV1u1UNYtEzr/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2b515121f867623fdbf5f66b8c649d8b1537b526.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大头雀游戏屋 · 2024-11-13"
+    }
+  ],
+  "updated": "2024-11-13"
+}

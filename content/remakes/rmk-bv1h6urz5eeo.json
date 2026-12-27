@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1h6urz5eeo",
+  "title": "天之痕重制版",
+  "originalTitle": "天之痕重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "杏雨浩",
+  "summary": "B 站公开视频记录了《天之痕重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1h6URz5EEo",
+      "title": "【PC／安卓发布】《天之痕重制版》试玩版发布！全新战斗与神秘分支，能否改变当年的遗憾？",
+      "author": "杏雨浩",
+      "published": "2026-12-20",
+      "url": "https://www.bilibili.com/video/BV1h6URz5EEo/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b630d5825a10c1825f4e41fde8ba7dbfacdc0620.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "杏雨浩 · 2026-12-20"
+    }
+  ],
+  "updated": "2026-12-20"
+}

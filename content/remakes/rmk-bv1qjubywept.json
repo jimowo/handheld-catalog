@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1qjubywept",
+  "title": "FlatMC",
+  "originalTitle": "FlatMC",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "薄言EZ",
+  "summary": "B 站公开视频记录了《FlatMC》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QJUBYWEPt",
+      "title": "FlatMC | 我的世界2D联机重制版发布，手机电脑互通！",
+      "author": "薄言EZ",
+      "published": "2024-11-17",
+      "url": "https://www.bilibili.com/video/BV1QJUBYWEPt/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/432d3004019c4a0b52a0d47ea566afe0a9921c04.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "薄言EZ · 2024-11-17"
+    }
+  ],
+  "updated": "2024-11-17"
+}

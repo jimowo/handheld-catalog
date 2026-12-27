@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1hp411n7rw",
+  "title": "试玩生化危机1粉丝重制版",
+  "originalTitle": "试玩生化危机1粉丝重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "轻烟弹语",
+  "summary": "B 站公开视频记录了《试玩生化危机1粉丝重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hP411N7rw",
+      "title": "试玩生化危机1粉丝重制版",
+      "author": "轻烟弹语",
+      "published": "2022-10-19",
+      "url": "https://www.bilibili.com/video/BV1hP411N7rw/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f577eca3bc3167e9523af15e9239b48dc0779253.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "轻烟弹语 · 2022-10-19"
+    }
+  ],
+  "updated": "2022-10-19"
+}

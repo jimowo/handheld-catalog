@@ -316,9 +316,10 @@ fs.mkdirSync(outDir, { recursive: true });
 const newBatchPath = path.join(root, "content/new-batch.json");
 const newBatch = fs.existsSync(newBatchPath)
   ? JSON.parse(fs.readFileSync(newBatchPath, "utf8"))
-  : { ports: [], hans: [] };
+  : { ports: [], hans: [], remakes: [] };
 const newPortSlugs = new Set(newBatch.ports ?? []);
 const newHansSlugs = new Set(newBatch.hans ?? []);
+const newRemakeSlugs = new Set(newBatch.remakes ?? []);
 
 const allPorts = readDir("content/ports").map((entry) => ({
   ...entry,
@@ -366,16 +367,69 @@ const allHansEntries = readDir("content/hans").map((entry) => ({
   genres: inferGenres(entry),
 }));
 
+function expandRemakeDeviceSlugs(entry) {
+  const systems = entry.systems ?? [];
+  const sysSet = new Set(systems);
+  const out = new Set(entry.deviceSlugs ?? []);
+  if (sysSet.has("PC") || sysSet.has("PS3")) {
+    for (const s of pcHandhelds) out.add(s);
+  }
+  if (sysSet.has("Android")) {
+    for (const s of androidHandhelds) out.add(s);
+  }
+  if (sysSet.has("Switch")) {
+    out.add("nintendo-switch");
+    for (const s of pcHandhelds) out.add(s);
+  }
+  if (sysSet.has("3DS")) {
+    out.add("nintendo-3ds");
+    for (const s of androidHandhelds) out.add(s);
+  }
+  if (sysSet.has("NDS")) {
+    out.add("nintendo-ds");
+    out.add("nintendo-3ds");
+    for (const s of androidHandhelds) out.add(s);
+  }
+  if (sysSet.has("PSV")) {
+    out.add("ps-vita");
+    for (const s of androidHandhelds) out.add(s);
+  }
+  if (sysSet.has("PS2") || sysSet.has("PSP")) {
+    for (const s of androidHandhelds) out.add(s);
+    for (const s of pcHandhelds) out.add(s);
+  }
+  if (systems.some((s) => linuxRetroSystems.has(s))) {
+    for (const s of linuxRetroHandhelds) out.add(s);
+    for (const s of androidHandhelds) out.add(s);
+  }
+  if (out.size === 0) {
+    for (const s of pcHandhelds) out.add(s);
+  }
+  return [...out];
+}
+
+const remakesDir = path.join(root, "content/remakes");
+const allRemakes = fs.existsSync(remakesDir)
+  ? readDir("content/remakes").map((entry) => ({
+      ...entry,
+      deviceSlugs: expandRemakeDeviceSlugs(entry),
+      genres: inferGenres(entry),
+    }))
+  : [];
+
 const ports = allPorts.filter((p) => !newPortSlugs.has(p.slug));
 const newPorts = allPorts.filter((p) => newPortSlugs.has(p.slug));
 const hansEntries = allHansEntries.filter((h) => !newHansSlugs.has(h.slug));
 const newHansEntries = allHansEntries.filter((h) => newHansSlugs.has(h.slug));
+const remakes = allRemakes.filter((r) => !newRemakeSlugs.has(r.slug));
+const newRemakes = allRemakes.filter((r) => newRemakeSlugs.has(r.slug));
 
 const devices = readDir("content/devices").map(normalizeDevice);
 const meta = JSON.parse(fs.readFileSync(path.join(root, "content/meta.json"), "utf8"));
 
 const PORT_SHARDS = 6;
 const HANS_SHARDS = 10;
+const REMAKE_SHARDS = 6;
 
 function shardList(list, count) {
   const size = Math.ceil(list.length / count);
@@ -384,6 +438,7 @@ function shardList(list, count) {
 
 const portShards = shardList(newPorts, PORT_SHARDS);
 const hansShards = shardList(newHansEntries, HANS_SHARDS);
+const remakeShards = shardList(newRemakes, REMAKE_SHARDS);
 
 writeJson("ports.json", ports);
 writeJson("new-ports.json", newPorts);
@@ -391,10 +446,13 @@ portShards.forEach((chunk, i) => writeJson(`new-ports-${i + 1}.json`, chunk));
 writeJson("hans-entries.json", hansEntries);
 writeJson("new-hans.json", newHansEntries);
 hansShards.forEach((chunk, i) => writeJson(`new-hans-${i + 1}.json`, chunk));
+writeJson("remakes.json", remakes);
+writeJson("new-remakes.json", newRemakes);
+remakeShards.forEach((chunk, i) => writeJson(`new-remakes-${i + 1}.json`, chunk));
 writeJson("hans-groups.json", hansGroups);
 writeJson("devices.json", devices);
 writeJson("meta.json", meta);
 
 console.log(
-  `catalog built: ${ports.length} ports (+${newPorts.length} new: ${portShards.map((c) => c.length).join("/")}), ${hansEntries.length} hans (+${newHansEntries.length} new: ${hansShards.map((c) => c.length).join("/")}), ${hansGroups.length} groups, ${devices.length} devices`,
+  `catalog built: ${ports.length} ports (+${newPorts.length} new: ${portShards.map((c) => c.length).join("/")}), ${hansEntries.length} hans (+${newHansEntries.length} new: ${hansShards.map((c) => c.length).join("/")}), ${remakes.length} remakes (+${newRemakes.length} new: ${remakeShards.map((c) => c.length).join("/")}), ${hansGroups.length} groups, ${devices.length} devices`,
 );

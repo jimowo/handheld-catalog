@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1sfhhenebh",
+  "title": "勇者斗恶龙3 传说的起点 HD-2D重制版",
+  "originalTitle": "勇者斗恶龙3 传说的起点 HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "A9VG",
+  "summary": "B 站公开视频记录了《勇者斗恶龙3 传说的起点 HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SfHhenEBH",
+      "title": "《勇者斗恶龙3 传说的起点 HD-2D重制版》先行试玩：FAMI通",
+      "author": "A9VG",
+      "published": "2024-09-04",
+      "url": "https://www.bilibili.com/video/BV1SfHhenEBH/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c38d3063abae8368559aba3f61fec49b37ba3adb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "A9VG · 2024-09-04"
+    }
+  ],
+  "updated": "2024-09-04"
+}

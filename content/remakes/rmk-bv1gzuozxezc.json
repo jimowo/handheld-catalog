@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1gzuozxezc",
+  "title": "轩辕剑之天之痕 重制版",
+  "originalTitle": "轩辕剑之天之痕 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "游戏懂弟",
+  "summary": "B 站公开视频记录了《轩辕剑之天之痕 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GzUozXEZc",
+      "title": "【安卓+PC】《轩辕剑之天之痕》3D高清重制版发布",
+      "author": "游戏懂弟",
+      "published": "2026-12-21",
+      "url": "https://www.bilibili.com/video/BV1GzUozXEZc/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ebfee61df5565f68269408983872bfeb79410a22.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游戏懂弟 · 2026-12-21"
+    }
+  ],
+  "updated": "2026-12-21"
+}

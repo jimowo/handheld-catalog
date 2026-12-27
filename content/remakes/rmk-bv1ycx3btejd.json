@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ycx3btejd",
+  "title": "Brutal Doom v22 候选发布版6 高清重制更新 - 午夜",
+  "originalTitle": "Brutal Doom v22 候选发布版6 高清重制更新 - 午夜",
+  "kind": "HD-2D/高清3D重制",
+  "status": "更新维护",
+  "creator": "MisterMMMMYeah",
+  "summary": "B 站公开视频记录了《Brutal Doom v22 候选发布版6 高清重制更新 - 午夜》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yCX3BTEJD",
+      "title": "Brutal Doom v22 候选发布版6 高清重制更新 - 午夜发布地图",
+      "author": "MisterMMMMYeah",
+      "published": "2026-03-27",
+      "url": "https://www.bilibili.com/video/BV1yCX3BTEJD/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5dcc34f490b629a2589e40eb8bc5852491c924da.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "MisterMMMMYeah · 2026-03-27"
+    }
+  ],
+  "updated": "2026-03-27"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1v9nazieat",
+  "title": "demo试玩实况！（您还别说，真有搞头~）",
+  "originalTitle": "demo试玩实况！（您还别说，真有搞头~）",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "李旋仙",
+  "summary": "B 站公开视频记录了《demo试玩实况！（您还别说，真有搞头~）》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1V9nAziEAT",
+      "title": "【吞食天地 HD2D版】demo试玩实况！（您还别说，真有搞头~）",
+      "author": "李旋仙",
+      "published": "2025-09-22",
+      "url": "https://www.bilibili.com/video/BV1V9nAziEAT/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/94aa7418acea2db38580d4b08082ce91483ce0ce.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "李旋仙 · 2025-09-22"
+    }
+  ],
+  "updated": "2025-09-22"
+}

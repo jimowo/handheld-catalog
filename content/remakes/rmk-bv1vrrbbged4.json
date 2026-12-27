@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vrrbbged4",
+  "title": "生化危机2 重制版",
+  "originalTitle": "生化危机2 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "咸梅干超超人",
+  "summary": "B 站公开视频记录了《生化危机2 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vrrbBGEd4",
+      "title": "原版《生化危机2》终极重制版发布了！",
+      "author": "咸梅干超超人",
+      "published": "2026-01-12",
+      "url": "https://www.bilibili.com/video/BV1vrrbBGEd4/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/08ef917820fdd006e05460029c891e01b9a5f545.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "咸梅干超超人 · 2026-01-12"
+    }
+  ],
+  "updated": "2026-01-12"
+}

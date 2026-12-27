@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1tbznyoerb",
+  "title": "2022年在西瓜发布的视频（1）",
+  "originalTitle": "2022年在西瓜发布的视频（1）",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "呵呵我怒了",
+  "summary": "B 站公开视频记录了《2022年在西瓜发布的视频（1）》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TbZnYoERB",
+      "title": "2022年在西瓜发布的视频（1）[2025高清重制版]",
+      "author": "呵呵我怒了",
+      "published": "2025-03-31",
+      "url": "https://www.bilibili.com/video/BV1TbZnYoERB/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e183bc1c2acbf8c3fb5fe06ab73e32a0beda311f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "呵呵我怒了 · 2025-03-31"
+    }
+  ],
+  "updated": "2025-03-31"
+}

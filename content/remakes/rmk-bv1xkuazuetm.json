@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1xkuazuetm",
+  "title": "吞食天地 HD-2D 重制",
+  "originalTitle": "吞食天地 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "摸鱼游研",
+  "summary": "B 站公开视频记录了《吞食天地 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xKUazuETM",
+      "title": "安卓手游《吞食天地》HD2D重制版，经典FC三国角色扮演游戏！",
+      "author": "摸鱼游研",
+      "published": "2026-12-18",
+      "url": "https://www.bilibili.com/video/BV1xKUazuETM/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bc48904395d3767c0005e6473f7cdd78b2126d81.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "摸鱼游研 · 2026-12-18"
+    }
+  ],
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1q3pezpeua",
+  "title": "战地风云2142：重制版",
+  "originalTitle": "战地风云2142：重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "律舞诗音",
+  "summary": "B 站公开视频记录了《战地风云2142：重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Q3pezpEuA",
+      "title": "《战地风云2142：重制版 》新发布2个内测新图体验",
+      "author": "律舞诗音",
+      "published": "2025-09-18",
+      "url": "https://www.bilibili.com/video/BV1Q3pezpEuA/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/dc793a985d9def2ba1aed053a2f71dbaeb77aea6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "律舞诗音 · 2025-09-18"
+    }
+  ],
+  "updated": "2025-09-18"
+}

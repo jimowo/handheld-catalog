@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1k1uayseqq",
+  "title": "勇者斗恶龙3：HD-2D 重制版",
+  "originalTitle": "勇者斗恶龙3：HD-2D 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "dreamboyn81",
+  "summary": "B 站公开视频记录了《勇者斗恶龙3：HD-2D 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1K1UAYSEqQ",
+      "title": "安卓Sudachi模拟器，NS游戏《勇者斗恶龙3：HD-2D 重制版》试玩，870",
+      "author": "dreamboyn81",
+      "published": "2024-11-13",
+      "url": "https://www.bilibili.com/video/BV1K1UAYSEqQ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4b0d7dbf7511e8a14bef3c53ebec1bc7e774a8ad.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "dreamboyn81 · 2024-11-13"
+    }
+  ],
+  "updated": "2024-11-13"
+}

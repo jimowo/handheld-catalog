@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1ya9ebrejg",
+  "title": "PC《PS3模拟器v0.0.40整合",
+  "originalTitle": "PC《PS3模拟器v0.0.40整合",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "鱼生初号机",
+  "summary": "B 站公开视频记录了《PC《PS3模拟器v0.0.40整合》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YA9EBrEjG",
+      "title": "PC《PS3模拟器v0.0.40整合|战神1民间高清重制版|真高清精修纹理|中文粤语国语配音|全新汉化|真宽屏|60帧CG",
+      "author": "鱼生初号机",
+      "published": "2026-04-01",
+      "url": "https://www.bilibili.com/video/BV1YA9EBrEjG/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c44fca3c6ef845bf8ce1a8ef6c161212473d82d6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "鱼生初号机 · 2026-04-01"
+    }
+  ],
+  "updated": "2026-04-01"
+}

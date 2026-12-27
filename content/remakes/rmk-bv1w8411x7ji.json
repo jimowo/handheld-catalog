@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1w8411x7ji",
+  "title": "2022的三晚DEMO版本",
+  "originalTitle": "2022的三晚DEMO版本",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "DarkTaurus",
+  "summary": "B 站公开视频记录了《2022的三晚DEMO版本》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1w8411X7Ji",
+      "title": "【DORMITABIS 重制版】2022的三晚DEMO版本",
+      "author": "DarkTaurus",
+      "published": "2023-08-24",
+      "url": "https://www.bilibili.com/video/BV1w8411X7Ji/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1884052dd912dbf11c97769554c4eac9e2e7200e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "DarkTaurus · 2023-08-24"
+    }
+  ],
+  "updated": "2023-08-24"
+}

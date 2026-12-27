@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1oouuzmep7",
+  "title": "SD快打旋风HD-2D重制版",
+  "originalTitle": "SD快打旋风HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "单机小钻风",
+  "summary": "B 站公开视频记录了《SD快打旋风HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ooUUzMEP7",
+      "title": "《SD快打旋风HD-2D重制版》安卓 这游戏太好了",
+      "author": "单机小钻风",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1ooUUzMEP7/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c4b32083c3402ef0ab7a2735fadf42c93ea116f0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "单机小钻风 · 2026-12-23"
+    }
+  ],
+  "updated": "2026-12-23"
+}

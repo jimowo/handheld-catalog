@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1nhsczyeag",
+  "title": "SD快打旋风HD-2D重制版",
+  "originalTitle": "SD快打旋风HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "犯困柠檬茶",
+  "summary": "B 站公开视频记录了《SD快打旋风HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nhSczyEaG",
+      "title": "安卓《SD快打旋风HD-2D重制版》游戏介绍：经典FC横版动作闯关游戏的同人HD-2D风格3D重制版-",
+      "author": "犯困柠檬茶",
+      "published": "2026-12-21",
+      "url": "https://www.bilibili.com/video/BV1nhSczyEaG/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f8a691eca570555f8cb5b58b265d8437fe6dedb6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "犯困柠檬茶 · 2026-12-21"
+    }
+  ],
+  "updated": "2026-12-21"
+}

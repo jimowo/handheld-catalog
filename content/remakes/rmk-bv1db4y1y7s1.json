@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1db4y1y7s1",
+  "title": "个人汉化发布 星际争霸1重制版战役 Dominion - The K",
+  "originalTitle": "个人汉化发布 星际争霸1重制版战役 Dominion - The K",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "大师级维京人",
+  "summary": "B 站公开视频记录了《个人汉化发布 星际争霸1重制版战役 Dominion - The K》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DB4y1y7s1",
+      "title": "个人汉化发布 星际争霸1重制版战役 Dominion - The Koprulu Crisis",
+      "author": "大师级维京人",
+      "published": "2022-05-15",
+      "url": "https://www.bilibili.com/video/BV1DB4y1y7s1/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b379b48392549dcdfff286f99f33f35ff08e67cd.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大师级维京人 · 2022-05-15"
+    }
+  ],
+  "updated": "2022-05-15"
+}

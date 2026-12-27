@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1gq4y137en",
+  "title": "生化危机4重制版",
+  "originalTitle": "生化危机4重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "小陌ou",
+  "summary": "B 站公开视频记录了《生化危机4重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gQ4y137eN",
+      "title": "【4K】民间大神自制改版《生化危机4重制版》Berserker试玩第二章",
+      "author": "小陌ou",
+      "published": "2023-12-17",
+      "url": "https://www.bilibili.com/video/BV1gQ4y137eN/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/012c570d59bcf2ef784ce5a479f529ecb39b4f51.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小陌ou · 2023-12-17"
+    }
+  ],
+  "updated": "2023-12-17"
+}

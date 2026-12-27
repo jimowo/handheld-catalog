@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1bdpqemet7",
+  "title": "MMHF开发日志40——钻石人关卡重制 预览",
+  "originalTitle": "MMHF开发日志40——钻石人关卡重制 预览",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "NetAlterant_",
+  "summary": "B 站公开视频记录了《MMHF开发日志40——钻石人关卡重制 预览》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BDPqeMET7",
+      "title": "【原创同人】MMHF开发日志40——钻石人关卡重制 预览",
+      "author": "NetAlterant_",
+      "published": "2025-02-04",
+      "url": "https://www.bilibili.com/video/BV1BDPqeMET7/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/059920ead17134b3a4f2924b013edb68829efcba.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NetAlterant_ · 2025-02-04"
+    }
+  ],
+  "updated": "2025-02-04"
+}

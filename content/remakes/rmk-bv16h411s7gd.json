@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv16h411s7gd",
+  "title": "仙剑4 同人高清重制版",
+  "originalTitle": "仙剑4 同人高清重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "霸者一方",
+  "summary": "B 站公开视频记录了《仙剑4 同人高清重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16h411S7Gd",
+      "title": "电脑游戏《仙剑4 同人高清重制版 》，下载，(试玩版)，15年前的电脑果然扛不住了。。。仙剑奇侠传，经典游戏，同人游戏",
+      "author": "霸者一方",
+      "published": "2021-03-16",
+      "url": "https://www.bilibili.com/video/BV16h411S7Gd/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/99c3a5ea12f17038b11c38264141a9ab057fe300.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "霸者一方 · 2021-03-16"
+    }
+  ],
+  "updated": "2021-03-16"
+}

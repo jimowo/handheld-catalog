@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ko4y1w7yt",
+  "title": "上古卷轴 天风 任务试玩 - 萨雷恩萨杜斯的委托书Skywind G",
+  "originalTitle": "上古卷轴 天风 任务试玩 - 萨雷恩萨杜斯的委托书Skywind G",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "Oreman",
+  "summary": "B 站公开视频记录了《上古卷轴 天风 任务试玩 - 萨雷恩萨杜斯的委托书Skywind G》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ko4y1w7yt",
+      "title": "【转/民间重制MOD】上古卷轴 天风 任务试玩 - 萨雷恩萨杜斯的委托书Skywind Gameplay Demo-Writ for Sarayn Sadus",
+      "author": "Oreman",
+      "published": "2023-05-01",
+      "url": "https://www.bilibili.com/video/BV1ko4y1w7yt/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dc5793048171b93565bb513edd98004cc2e1e0e0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Oreman · 2023-05-01"
+    }
+  ],
+  "updated": "2023-05-01"
+}

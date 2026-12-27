@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1yrhw6becm",
+  "title": "锈湖：天堂岛3D重制版",
+  "originalTitle": "锈湖：天堂岛3D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "肥鱼大卫袋",
+  "summary": "B 站公开视频记录了《锈湖：天堂岛3D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yrHw6BEcm",
+      "title": "《锈湖：天堂岛3D重制版》第三、四、五灾已发布",
+      "author": "肥鱼大卫袋",
+      "published": "2026-10-24",
+      "url": "https://www.bilibili.com/video/BV1yrHw6BEcm/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/570727f535b7800c22caee207ac6be57ac123b06.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "肥鱼大卫袋 · 2026-10-24"
+    }
+  ],
+  "updated": "2026-10-24"
+}

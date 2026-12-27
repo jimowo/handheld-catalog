@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1uget6cezc",
+  "title": "EAC重制版个人汉化发布",
+  "originalTitle": "EAC重制版个人汉化发布",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "游言顶针",
+  "summary": "B 站公开视频记录了《EAC重制版个人汉化发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uGEt6CEzC",
+      "title": "EAC重制版个人汉化发布",
+      "author": "游言顶针",
+      "published": "2026-06-07",
+      "url": "https://www.bilibili.com/video/BV1uGEt6CEzC/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4be718ef080c32b185a838fd73cc93f168a46c9c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游言顶针 · 2026-06-07"
+    }
+  ],
+  "updated": "2026-06-07"
+}

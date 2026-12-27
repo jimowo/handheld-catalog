@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv18a4114737",
+  "title": "ink!sans fight 0.6666重制版发布(带地址)",
+  "originalTitle": "ink!sans fight 0.6666重制版发布(带地址)",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "拼图方块",
+  "summary": "B 站公开视频记录了《ink!sans fight 0.6666重制版发布(带地址)》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18a4114737",
+      "title": "【重置版完整版】ink!sans fight 0.6666重制版发布(带地址)",
+      "author": "拼图方块",
+      "published": "2022-04-01",
+      "url": "https://www.bilibili.com/video/BV18a4114737/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/0f8cba737e0bc2ed47f5354591c23cddf35331bb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "拼图方块 · 2022-04-01"
+    }
+  ],
+  "updated": "2022-04-01"
+}

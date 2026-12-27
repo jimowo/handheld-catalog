@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv15xtw6uebc",
+  "title": "RG477M、RG477V运行PS2高清纹理包脚本分享",
+  "originalTitle": "RG477M、RG477V运行PS2高清纹理包脚本分享",
+  "kind": "高清纹理重制",
+  "status": "已发布",
+  "creator": "千夏的铲子",
+  "summary": "B 站公开视频记录了《RG477M、RG477V运行PS2高清纹理包脚本分享》的高清纹理重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15xTw6UEbC",
+      "title": "RG477M、RG477V运行PS2高清纹理包脚本分享",
+      "author": "千夏的铲子",
+      "published": "2026-06-30",
+      "url": "https://www.bilibili.com/video/BV15xTw6UEbC/",
+      "why": "高清纹理重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/352dd9839d05d1f62b10827af18e22f85fbe7d43.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "千夏的铲子 · 2026-06-30"
+    }
+  ],
+  "updated": "2026-06-30"
+}

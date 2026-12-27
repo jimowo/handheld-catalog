@@ -113,11 +113,12 @@ function recordNewBatch(kind, slug) {
 function cmdPromote() {
   const batch = fs.existsSync(newBatchPath)
     ? JSON.parse(fs.readFileSync(newBatchPath, "utf8"))
-    : { ports: [], hans: [] };
+    : { ports: [], hans: [], remakes: [] };
   const pCount = (batch.ports ?? []).length;
   const hCount = (batch.hans ?? []).length;
-  fs.writeFileSync(newBatchPath, `${JSON.stringify({ ports: [], hans: [] }, null, 2)}\n`);
-  console.log(`✅ 已将本批新增（${pCount} 条移植 + ${hCount} 条汉化）合并回总表，content/new-batch.json 已清空，可开始下一轮新增。`);
+  const rCount = (batch.remakes ?? []).length;
+  fs.writeFileSync(newBatchPath, `${JSON.stringify({ ports: [], hans: [], remakes: [] }, null, 2)}\n`);
+  console.log(`✅ 已将本批新增（${pCount} 条移植 + ${hCount} 条汉化 + ${rCount} 条重制）合并回总表，content/new-batch.json 已清空，可开始下一轮新增。`);
 }
 
 async function getBilibiliCookie() {

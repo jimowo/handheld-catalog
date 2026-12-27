@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv151umzsexr",
+  "title": "超级机器人大战Z1(高清纹理) 字库重制调整 测试",
+  "originalTitle": "超级机器人大战Z1(高清纹理) 字库重制调整 测试",
+  "kind": "高清纹理重制",
+  "status": "已发布",
+  "creator": "最初的初衷か",
+  "summary": "B 站公开视频记录了《超级机器人大战Z1(高清纹理) 字库重制调整 测试》的高清纹理重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV151UMzsEXr",
+      "title": "[PS2]超级机器人大战Z1(高清纹理) 字库重制调整 测试",
+      "author": "最初的初衷か",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV151UMzsEXr/",
+      "why": "高清纹理重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/494e27eab47ce69bcb728142c2e14bbf9ca507ca.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "最初的初衷か · 2026-12-15"
+    }
+  ],
+  "updated": "2026-12-15"
+}

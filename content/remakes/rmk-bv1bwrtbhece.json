@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1bwrtbhece",
+  "title": "花粉-狂热者/同人重制",
+  "originalTitle": "花粉-狂热者/同人重制",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "系小饿鱼吖awa",
+  "summary": "B 站公开视频记录了《花粉-狂热者/同人重制》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1BWRTBHEce",
+      "title": "[FNF/烂梗]花粉-狂热者/同人重制正式发布！！！",
+      "author": "系小饿鱼吖awa",
+      "published": "2026-05-01",
+      "url": "https://www.bilibili.com/video/BV1BWRTBHEce/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/fdc008ec9d38803b16e94b179f654fc7bcf792d2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "系小饿鱼吖awa · 2026-05-01"
+    }
+  ],
+  "updated": "2026-05-01"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1bpqebuekz",
+  "title": "失败之作 重制版",
+  "originalTitle": "失败之作 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "九尾GMOD",
+  "summary": "B 站公开视频记录了《失败之作 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bPQeBuEkz",
+      "title": "SFM 《失败之作》同人系统重制版预告 好看的事物并非安全，但不好看的事物也不一定安全",
+      "author": "九尾GMOD",
+      "published": "2026-04-14",
+      "url": "https://www.bilibili.com/video/BV1bPQeBuEkz/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/586ca62ec9168554c85a772b659a91c1447a2779.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "九尾GMOD · 2026-04-14"
+    }
+  ],
+  "updated": "2026-04-14"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1zds3zmebj",
+  "title": "PS2Recomp 重制版静态重编译！加保姆教程 PS2 原生搬上",
+  "originalTitle": "PS2Recomp 重制版静态重编译！加保姆教程 PS2 原生搬上",
+  "kind": "民间/同人重制",
+  "status": "更新维护",
+  "creator": "大全魔改工坊",
+  "summary": "B 站公开视频记录了《PS2Recomp 重制版静态重编译！加保姆教程 PS2 原生搬上》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZdS3zMEBj",
+      "title": "PS2Recomp 重制版静态重编译！加保姆教程 PS2 原生搬上 PC，老电脑深度优化｜全开源",
+      "author": "大全魔改工坊",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1ZdS3zMEBj/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2b590c19249cde3bd6a354742550d06b21c7fbf5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大全魔改工坊 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

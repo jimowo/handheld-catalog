@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1zgqly6eek",
+  "title": "勇者斗恶龙3 HD-2D重制版 试玩",
+  "originalTitle": "勇者斗恶龙3 HD-2D重制版 试玩",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "惨拜",
+  "summary": "B 站公开视频记录了《勇者斗恶龙3 HD-2D重制版 试玩》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zGqLY6Eek",
+      "title": "勇者斗恶龙3 HD-2D重制版 试玩",
+      "author": "惨拜",
+      "published": "2024-12-07",
+      "url": "https://www.bilibili.com/video/BV1zGqLY6Eek/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4beef3c3ecd160e228208e0e14e32fa92a4eaf31.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "惨拜 · 2024-12-07"
+    }
+  ],
+  "updated": "2024-12-07"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1rt411j79a",
+  "title": "龙珠 重制版",
+  "originalTitle": "龙珠 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "M仔B",
+  "summary": "B 站公开视频记录了《龙珠 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Rt411J79A",
+      "title": "【M仔】PC上超爽快的《龙珠》同人游戏！龙珠z传奇重制版？居然还有3D剧情动画！",
+      "author": "M仔B",
+      "published": "2019-07-19",
+      "url": "https://www.bilibili.com/video/BV1Rt411J79A/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/027953efffbd026cab249fa1b0c3748f6f5d97be.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "M仔B · 2019-07-19"
+    }
+  ],
+  "updated": "2019-07-19"
+}

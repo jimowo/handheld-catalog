@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1sy4y157wq",
+  "title": "时空勇士 HD-2D 重制",
+  "originalTitle": "时空勇士 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "白河愁ACE",
+  "summary": "B 站公开视频记录了《时空勇士 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sY4y157wQ",
+      "title": "《时空勇士》HD-2D重制版 520 生放送以及实机试玩全程  白河愁ACE直播间弹幕互动实况【影山和下村阳子登场】SE-LIVE A LIVE",
+      "author": "白河愁ACE",
+      "published": "2022-05-20",
+      "url": "https://www.bilibili.com/video/BV1sY4y157wQ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cb9ef2b7420ab67fc5401772a6be97d9c8fff9f9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白河愁ACE · 2022-05-20"
+    }
+  ],
+  "updated": "2022-05-20"
+}

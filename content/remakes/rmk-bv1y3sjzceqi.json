@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1y3sjzceqi",
+  "title": "黄金太阳1 高清重制版",
+  "originalTitle": "黄金太阳1 高清重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "未来的我2982",
+  "summary": "B 站公开视频记录了《黄金太阳1 高清重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Y3SjzCEQi",
+      "title": "安卓《黄金太阳1 高清重制版》游戏介绍：经典GBA角色扮演游戏的民间高清重制版",
+      "author": "未来的我2982",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1Y3SjzCEQi/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/603eaeb4f1037ff007df9d309baeaf2709a0c6d5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "未来的我2982 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

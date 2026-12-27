@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1cuzybmev6",
+  "title": "P.T. 寂静岭 重制版",
+  "originalTitle": "P.T. 寂静岭 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "Deck_HQ",
+  "summary": "B 站公开视频记录了《P.T. 寂静岭 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1cuZyBMEV6",
+      "title": "《P.T. 寂静岭》Steam Deck：街道地图探索 + Unreal 粉丝重制版展示",
+      "author": "Deck_HQ",
+      "published": "2026-02-17",
+      "url": "https://www.bilibili.com/video/BV1cuZyBMEV6/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c01d86522d8f538dd087fd2587cbf51c957aad64.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Deck_HQ · 2026-02-17"
+    }
+  ],
+  "updated": "2026-02-17"
+}

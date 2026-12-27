@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1aznh6vena",
+  "title": "寂静岭3 HD-2D像素重制版",
+  "originalTitle": "寂静岭3 HD-2D像素重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "咪果君",
+  "summary": "B 站公开视频记录了《寂静岭3 HD-2D像素重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aZnH6vENA",
+      "title": "《寂静岭3 HD-2D像素重制版》，这经典的BGM你熟悉吗？【bilibilionly同人扶持计划】",
+      "author": "咪果君",
+      "published": "2026-10-22",
+      "url": "https://www.bilibili.com/video/BV1aZnH6vENA/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c0ffca23b96228efe86e2d34967a07a984db6575.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "咪果君 · 2026-10-22"
+    }
+  ],
+  "updated": "2026-10-22"
+}

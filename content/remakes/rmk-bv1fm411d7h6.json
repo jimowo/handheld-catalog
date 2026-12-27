@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1fm411d7h6",
+  "title": "暗黑2民间重制版 电法试玩超市",
+  "originalTitle": "暗黑2民间重制版 电法试玩超市",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "铁拳安迪",
+  "summary": "B 站公开视频记录了《暗黑2民间重制版 电法试玩超市》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FM411d7H6",
+      "title": "暗黑2民间重制版 电法试玩超市",
+      "author": "铁拳安迪",
+      "published": "2023-12-02",
+      "url": "https://www.bilibili.com/video/BV1FM411d7H6/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8b99fc2a4211181fd0efd9632d2ffd1fab3893e5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "铁拳安迪 · 2023-12-02"
+    }
+  ],
+  "updated": "2023-12-02"
+}

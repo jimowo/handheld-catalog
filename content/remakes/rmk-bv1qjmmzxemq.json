@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1qjmmzxemq",
+  "title": "吞食天地HD2D重制版",
+  "originalTitle": "吞食天地HD2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "小风游戏库",
+  "summary": "B 站公开视频记录了《吞食天地HD2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QjmmzXEMQ",
+      "title": "《吞食天地HD2D重制版》被大佬移植到手机上，而且还有PC端！流畅到像原生 | 游戏试玩！",
+      "author": "小风游戏库",
+      "published": "2026-12-16",
+      "url": "https://www.bilibili.com/video/BV1QjmmzXEMQ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/70dbfd38643dc2ed63af0a64869ea20b6cda5723.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小风游戏库 · 2026-12-16"
+    }
+  ],
+  "updated": "2026-12-16"
+}

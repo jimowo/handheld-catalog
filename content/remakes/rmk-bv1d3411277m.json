@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1d3411277m",
+  "title": "Five Nights at Maggie's重制版试玩",
+  "originalTitle": "Five Nights at Maggie's重制版试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "奇卡与她的搭档蛋糕",
+  "summary": "B 站公开视频记录了《Five Nights at Maggie's重制版试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1d3411277M",
+      "title": "Five Nights at Maggie's重制版试玩",
+      "author": "奇卡与她的搭档蛋糕",
+      "published": "2021-09-21",
+      "url": "https://www.bilibili.com/video/BV1d3411277M/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0cc86c48175c0c206021d03f4ba7f2ac81789c30.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "奇卡与她的搭档蛋糕 · 2021-09-21"
+    }
+  ],
+  "updated": "2021-09-21"
+}

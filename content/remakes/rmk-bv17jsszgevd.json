@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv17jsszgevd",
+  "title": "高清背景+人物重制",
+  "originalTitle": "高清背景+人物重制",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "混沌騎士霍克",
+  "summary": "B 站公开视频记录了《高清背景+人物重制》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17jSszGEvd",
+      "title": "龙骑士传说 断链《高清背景+人物重制》 中文版 发布了",
+      "author": "混沌騎士霍克",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV17jSszGEvd/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/590a809222aacf8c1c64eae2ae6162d93b0eac80.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "混沌騎士霍克 · 2026-12-24"
+    }
+  ],
+  "updated": "2026-12-24"
+}

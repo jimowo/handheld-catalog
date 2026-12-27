@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv189cezcerz",
+  "title": "勇者斗恶龙1+2 HD-2D重制版",
+  "originalTitle": "勇者斗恶龙1+2 HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "千三游戏推荐",
+  "summary": "B 站公开视频记录了《勇者斗恶龙1+2 HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV189CEzcErZ",
+      "title": "安卓游戏《勇者斗恶龙1+2 HD-2D重制版》介绍：以HD-2D画面重塑经典",
+      "author": "千三游戏推荐",
+      "published": "2026-12-10",
+      "url": "https://www.bilibili.com/video/BV189CEzcErZ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a919bd73d8f4632e9d838abf53793586f6fe26c0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "千三游戏推荐 · 2026-12-10"
+    }
+  ],
+  "updated": "2026-12-10"
+}

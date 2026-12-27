@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1uurab3ecd",
+  "title": "创伤后 国人制作组重制实机预告",
+  "originalTitle": "创伤后 国人制作组重制实机预告",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "邪恶天才儿童Stewie",
+  "summary": "B 站公开视频记录了《创伤后 国人制作组重制实机预告》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1UURaB3ECD",
+      "title": "【Meekmix系列】创伤后 国人制作组重制实机预告",
+      "author": "邪恶天才儿童Stewie",
+      "published": "2026-05-04",
+      "url": "https://www.bilibili.com/video/BV1UURaB3ECD/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/eb44c2b76cd4b9142e40bcf19d966daefd28b615.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "邪恶天才儿童Stewie · 2026-05-04"
+    }
+  ],
+  "updated": "2026-05-04"
+}

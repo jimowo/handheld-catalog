@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ay4y1z7ms",
+  "title": "上古卷轴 天灭 The Elder Scrolls Skyblivi",
+  "originalTitle": "上古卷轴 天灭 The Elder Scrolls Skyblivi",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "Oreman",
+  "summary": "B 站公开视频记录了《上古卷轴 天灭 The Elder Scrolls Skyblivi》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aY4y1Z7ms",
+      "title": "【转/民间重制MOD】上古卷轴 天灭 The Elder Scrolls Skyblivion 官方公布发布时间预告",
+      "author": "Oreman",
+      "published": "2023-01-15",
+      "url": "https://www.bilibili.com/video/BV1aY4y1Z7ms/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/75c9c1d3b66ef94aff4e524bcf8e2cb4a888a2cd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Oreman · 2023-01-15"
+    }
+  ],
+  "updated": "2023-01-15"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv12f1vbfeb7",
+  "title": "勇者斗恶龙1&2 HD-2D 重制版",
+  "originalTitle": "勇者斗恶龙1&2 HD-2D 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "梵天之美梦",
+  "summary": "B 站公开视频记录了《勇者斗恶龙1&2 HD-2D 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12F1VBfEB7",
+      "title": "情怀暴击！安卓手机《勇者斗恶龙1&2 HD-2D 重制版》Eden 实测：丝滑到起飞～",
+      "author": "梵天之美梦",
+      "published": "2025-11-01",
+      "url": "https://www.bilibili.com/video/BV12F1VBfEB7/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/76dd80228b3167ad6b1418ce8c9b9b337d388b3d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "梵天之美梦 · 2025-11-01"
+    }
+  ],
+  "updated": "2025-11-01"
+}

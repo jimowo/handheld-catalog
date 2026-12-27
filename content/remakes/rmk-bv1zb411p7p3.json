@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1zb411p7p3",
+  "title": "开场动画民间高清重制(Remastered via AI Machi",
+  "originalTitle": "开场动画民间高清重制(Remastered via AI Machi",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "DarTharpsEal",
+  "summary": "B 站公开视频记录了《开场动画民间高清重制(Remastered via AI Machi》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Zb411p7p3",
+      "title": "[暗黑破坏神2] 开场动画民间高清重制(Remastered via AI Machine Learning at 4K 60 FPS)",
+      "author": "DarTharpsEal",
+      "published": "2019-04-02",
+      "url": "https://www.bilibili.com/video/BV1Zb411p7p3/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/771f061fe8098c058b66cc305c5fd70fef7715c8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "DarTharpsEal · 2019-04-02"
+    }
+  ],
+  "updated": "2019-04-02"
+}

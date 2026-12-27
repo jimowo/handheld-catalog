@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1nt11znevl",
+  "title": "开源绝地风暴3D（OpenKKND 3D） 重制版",
+  "originalTitle": "开源绝地风暴3D（OpenKKND 3D） 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "KKND",
+  "summary": "B 站公开视频记录了《开源绝地风暴3D（OpenKKND 3D） 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NT11zNEvL",
+      "title": "粉丝重制版绝地风暴《开源绝地风暴3D（OpenKKND 3D）》体验视频",
+      "author": "KKND",
+      "published": "2026-11-29",
+      "url": "https://www.bilibili.com/video/BV1NT11zNEvL/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/091b0a58e715e603480d5252f1c788152348c246.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "KKND · 2026-11-29"
+    }
+  ],
+  "updated": "2026-11-29"
+}

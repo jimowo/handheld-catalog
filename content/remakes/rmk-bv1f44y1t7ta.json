@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1f44y1t7ta",
+  "title": "Baldi's Basics Fun New School 重制版",
+  "originalTitle": "Baldi's Basics Fun New School 重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "ThisIsLaman28",
+  "summary": "B 站公开视频记录了《Baldi's Basics Fun New School 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1F44y1t7tA",
+      "title": "[Baldi's Basics] Baldi's Basics Fun New School 重制版 试玩",
+      "author": "ThisIsLaman28",
+      "published": "2021-09-29",
+      "url": "https://www.bilibili.com/video/BV1F44y1t7tA/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/88de3ffe8288b94b0c6139844e1244dcb0dc6d3e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ThisIsLaman28 · 2021-09-29"
+    }
+  ],
+  "updated": "2021-09-29"
+}

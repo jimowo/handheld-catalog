@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv18x4y1r7gi",
+  "title": "TRTF2重制版试玩",
+  "originalTitle": "TRTF2重制版试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "一只来自DANGER的ABBIE",
+  "summary": "B 站公开视频记录了《TRTF2重制版试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18x4y1r7Gi",
+      "title": "TRTF2重制版试玩",
+      "author": "一只来自DANGER的ABBIE",
+      "published": "2024-02-29",
+      "url": "https://www.bilibili.com/video/BV18x4y1r7Gi/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/dcb4a483607b16f47b1bb3d3278926217c9a1ed0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一只来自DANGER的ABBIE · 2024-02-29"
+    }
+  ],
+  "updated": "2024-02-29"
+}

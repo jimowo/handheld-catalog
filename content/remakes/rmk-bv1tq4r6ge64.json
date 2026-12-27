@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1tq4r6ge64",
+  "title": "同人3d重制进度/这个是移动与普通攻击演示",
+  "originalTitle": "同人3d重制进度/这个是移动与普通攻击演示",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "宠物王国-埃索斯",
+  "summary": "B 站公开视频记录了《同人3d重制进度/这个是移动与普通攻击演示》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tQ4R6gE64",
+      "title": "[宠物王国4]同人3d重制进度/这个是移动与普通攻击演示",
+      "author": "宠物王国-埃索斯",
+      "published": "2026-08-27",
+      "url": "https://www.bilibili.com/video/BV1tQ4R6gE64/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1410589224e0960eadb1673ec33380f42499e124.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "宠物王国-埃索斯 · 2026-08-27"
+    }
+  ],
+  "updated": "2026-08-27"
+}

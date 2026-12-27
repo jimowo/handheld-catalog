@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1zp411v7tk",
+  "title": "测试Demo发布",
+  "originalTitle": "测试Demo发布",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "NoobPlayer_Nore",
+  "summary": "B 站公开视频记录了《测试Demo发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZP411V7TK",
+      "title": "【同人】【红魔乡重制版】测试Demo发布",
+      "author": "NoobPlayer_Nore",
+      "published": "2022-09-02",
+      "url": "https://www.bilibili.com/video/BV1ZP411V7TK/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/731db62c39b6dfd7bc198ea2e006221b0baa0d34.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NoobPlayer_Nore · 2022-09-02"
+    }
+  ],
+  "updated": "2022-09-02"
+}

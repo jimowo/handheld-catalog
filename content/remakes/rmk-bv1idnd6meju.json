@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1idnd6meju",
+  "title": "黑神话悟空2 HD-2D重制版",
+  "originalTitle": "黑神话悟空2 HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "咪果君",
+  "summary": "B 站公开视频记录了《黑神话悟空2 HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1iDnd6MEjU",
+      "title": "《黑神话悟空2 HD-2D重制版》官方不出，我出个预告骗！【bilibilionly同人扶持计划】",
+      "author": "咪果君",
+      "published": "2026-10-26",
+      "url": "https://www.bilibili.com/video/BV1iDnd6MEjU/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ff2f976a49056456ee3529e8a06fdd020d89af8f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "咪果君 · 2026-10-26"
+    }
+  ],
+  "updated": "2026-10-26"
+}

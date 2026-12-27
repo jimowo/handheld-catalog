@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1yp411t7gt",
+  "title": "星之海洋2：第二个故事R 重制版 体验版",
+  "originalTitle": "星之海洋2：第二个故事R 重制版 体验版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "dreamboyn81",
+  "summary": "B 站公开视频记录了《星之海洋2：第二个故事R 重制版 体验版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yP411t7gt",
+      "title": "安卓yuzu模拟器，NS游戏《星之海洋2：第二个故事R 重制版 体验版》试玩",
+      "author": "dreamboyn81",
+      "published": "2023-09-15",
+      "url": "https://www.bilibili.com/video/BV1yP411t7gt/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3bf7884806f22455eaceb1db4967064b5f040b52.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "dreamboyn81 · 2023-09-15"
+    }
+  ],
+  "updated": "2023-09-15"
+}

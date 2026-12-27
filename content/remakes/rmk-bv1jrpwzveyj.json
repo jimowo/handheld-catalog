@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1jrpwzveyj",
+  "title": "刺客信条：黑旗 重制版",
+  "originalTitle": "刺客信条：黑旗 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "YONG好玩",
+  "summary": "B 站公开视频记录了《刺客信条：黑旗 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JRpWzVEYJ",
+      "title": "【Y译】《刺客信条：黑旗》重制版泄露：2026年发布，现代剧情被移除，RPG元素大增",
+      "author": "YONG好玩",
+      "published": "2025-09-18",
+      "url": "https://www.bilibili.com/video/BV1JRpWzVEYJ/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f82edda081b6508eb1ecb70c2c07634d937755e8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "YONG好玩 · 2025-09-18"
+    }
+  ],
+  "updated": "2025-09-18"
+}

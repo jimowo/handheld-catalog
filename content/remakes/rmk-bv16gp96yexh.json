@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv16gp96yexh",
+  "title": "战神3重制版",
+  "originalTitle": "战神3重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "厨16君",
+  "summary": "B 站公开视频记录了《战神3重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16gp96yExH",
+      "title": "民间大移植时代？《战神3重制版》非官方PC移植版发布：Windows原生运行 1080p平均144帧",
+      "author": "厨16君",
+      "published": "2026-10-12",
+      "url": "https://www.bilibili.com/video/BV16gp96yExH/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dc5e0a6e668bb634a7fd630fc2063217b0a33c82.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "厨16君 · 2026-10-12"
+    }
+  ],
+  "updated": "2026-10-12"
+}

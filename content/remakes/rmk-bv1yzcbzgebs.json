@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1yzcbzgebs",
+  "title": "重装机兵2r重制版 PC测试版0.1发布",
+  "originalTitle": "重装机兵2r重制版 PC测试版0.1发布",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "抽象小豆",
+  "summary": "B 站公开视频记录了《重装机兵2r重制版 PC测试版0.1发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yzCBzGEBS",
+      "title": "【PC版·Unity移植】重装机兵2r重制版 PC测试版0.1发布",
+      "author": "抽象小豆",
+      "published": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV1yzCBzGEBS/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/84054dfaa0e72ed6f3cdc54d13212fdb5145bfa3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "抽象小豆 · 2026-12-09"
+    }
+  ],
+  "updated": "2026-12-09"
+}

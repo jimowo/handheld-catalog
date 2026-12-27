@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vc411b7fp",
+  "title": "我们在 2023 年玩过的游戏 - 新发布游戏、重制版游戏和经典复古",
+  "originalTitle": "我们在 2023 年玩过的游戏 - 新发布游戏、重制版游戏和经典复古",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "灵魂pneuma",
+  "summary": "B 站公开视频记录了《我们在 2023 年玩过的游戏 - 新发布游戏、重制版游戏和经典复古》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vc411b7Fp",
+      "title": "我们在 2023 年玩过的游戏 - 新发布游戏、重制版游戏和经典复古游戏",
+      "author": "灵魂pneuma",
+      "published": "2024-01-01",
+      "url": "https://www.bilibili.com/video/BV1vc411b7Fp/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cd90fc3f50d9754dfa6d6eecf0a59188c785a212.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "灵魂pneuma · 2024-01-01"
+    }
+  ],
+  "updated": "2024-01-01"
+}

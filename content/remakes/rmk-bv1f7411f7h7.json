@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1f7411f7h7",
+  "title": "肖申克的救赎 重制版",
+  "originalTitle": "肖申克的救赎 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "jshigan",
+  "summary": "B 站公开视频记录了《肖申克的救赎 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1f7411F7H7",
+      "title": "时隔25年 经典重映《肖申克的救赎》HD高清重制版 发布中字预告",
+      "author": "jshigan",
+      "published": "2020-02-22",
+      "url": "https://www.bilibili.com/video/BV1f7411F7H7/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/20eeb6b2f9c72377a057fab2e15851aff397d7bf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "jshigan · 2020-02-22"
+    }
+  ],
+  "updated": "2020-02-22"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1aeuhzge3o",
+  "title": "SD快打旋风HD-2D重制版",
+  "originalTitle": "SD快打旋风HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "K说数码游戏推荐",
+  "summary": "B 站公开视频记录了《SD快打旋风HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1AeUHzgE3o",
+      "title": "安卓《SD快打旋风HD-2D重制版》游戏介绍：经典FC横版动作闯关游戏的同人HD-2D风格3D重制版",
+      "author": "K说数码游戏推荐",
+      "published": "2026-12-20",
+      "url": "https://www.bilibili.com/video/BV1AeUHzgE3o/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7b34488a6702983019867f184d59ba7da291c5e4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "K说数码游戏推荐 · 2026-12-20"
+    }
+  ],
+  "updated": "2026-12-20"
+}

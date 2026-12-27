@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1zh411w7ta",
+  "title": "开源游戏引擎 Godot 第三人称射击系列教程-1.简介",
+  "originalTitle": "开源游戏引擎 Godot 第三人称射击系列教程-1.简介",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "爱分享而已",
+  "summary": "B 站公开视频记录了《开源游戏引擎 Godot 第三人称射击系列教程-1.简介》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zh411W7Ta",
+      "title": "【中文重制】开源游戏引擎 Godot 第三人称射击系列教程-1.简介",
+      "author": "爱分享而已",
+      "published": "2021-09-01",
+      "url": "https://www.bilibili.com/video/BV1zh411W7Ta/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a82b2f287ae86548722bc9b66106d7f964bbf919.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱分享而已 · 2021-09-01"
+    }
+  ],
+  "updated": "2021-09-01"
+}

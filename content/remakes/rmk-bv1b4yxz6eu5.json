@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1b4yxz6eu5",
+  "title": "塞尔达传说：时之笛重制版",
+  "originalTitle": "塞尔达传说：时之笛重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "游戏老酱",
+  "summary": "B 站公开视频记录了《塞尔达传说：时之笛重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1B4yXz6Eu5",
+      "title": "美到窒息！跨越28年的神作重生！《塞尔达传说：时之笛重制版》立体3D补丁发布",
+      "author": "游戏老酱",
+      "published": "2026-11-23",
+      "url": "https://www.bilibili.com/video/BV1B4yXz6Eu5/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0e096beaf34a9ff07b04ba6d84d8317c6995a5f7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游戏老酱 · 2026-11-23"
+    }
+  ],
+  "updated": "2026-11-23"
+}

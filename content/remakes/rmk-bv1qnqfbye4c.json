@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1qnqfbye4c",
+  "title": "安卓开源重制版 塞尔达 织梦岛",
+  "originalTitle": "安卓开源重制版 塞尔达 织梦岛",
+  "kind": "开源重制/复刻",
+  "status": "已发布",
+  "creator": "大水杯",
+  "summary": "B 站公开视频记录了《安卓开源重制版 塞尔达 织梦岛》的开源重制/复刻实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QNQfByE4C",
+      "title": "安卓开源重制版 塞尔达 织梦岛",
+      "author": "大水杯",
+      "published": "2026-03-23",
+      "url": "https://www.bilibili.com/video/BV1QNQfByE4C/",
+      "why": "开源重制/复刻实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d09774538a4b24ede491243d971518fd8ec671fb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大水杯 · 2026-03-23"
+    }
+  ],
+  "updated": "2026-03-23"
+}

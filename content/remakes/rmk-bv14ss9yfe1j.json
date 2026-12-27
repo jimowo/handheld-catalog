@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv14ss9yfe1j",
+  "title": "勇者鬥惡龍3 HD-2D 重製版",
+  "originalTitle": "勇者鬥惡龍3 HD-2D 重製版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "anfengren",
+  "summary": "B 站公开视频记录了《勇者鬥惡龍3 HD-2D 重製版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14sS9YFE1J",
+      "title": "11月《勇者鬥惡龍3 HD-2D 重製版》發佈的最新預告片",
+      "author": "anfengren",
+      "published": "2024-11-01",
+      "url": "https://www.bilibili.com/video/BV14sS9YFE1J/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/67f7e3e34694c8c92d93d72271e14b525955623d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "anfengren · 2024-11-01"
+    }
+  ],
+  "updated": "2024-11-01"
+}

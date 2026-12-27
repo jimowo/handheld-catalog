@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1sn8g6pejf",
+  "title": "金庸群侠传3D重制版",
+  "originalTitle": "金庸群侠传3D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "摸鱼游研",
+  "summary": "B 站公开视频记录了《金庸群侠传3D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sN8G6pEjf",
+      "title": "安卓手游《金庸群侠传3D重制版》实机演示，apk直装，铁杆粉丝用爱发电致敬经典！",
+      "author": "摸鱼游研",
+      "published": "2026-08-18",
+      "url": "https://www.bilibili.com/video/BV1sN8G6pEjf/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e85a436af375aad9e0e32c0e4d5ced0e0f43bd1b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "摸鱼游研 · 2026-08-18"
+    }
+  ],
+  "updated": "2026-08-18"
+}

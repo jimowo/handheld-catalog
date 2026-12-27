@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1bi421x7ws",
+  "title": "JOJO的奇妙冒险：群星之战重制版",
+  "originalTitle": "JOJO的奇妙冒险：群星之战重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "阿伙的老爸",
+  "summary": "B 站公开视频记录了《JOJO的奇妙冒险：群星之战重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Bi421X7ws",
+      "title": "XSS试玩：《JOJO的奇妙冒险：群星之战重制版》",
+      "author": "阿伙的老爸",
+      "published": "2024-05-17",
+      "url": "https://www.bilibili.com/video/BV1Bi421X7ws/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d7b292311a48ec1caf7f000892e4c6f9e7f04212.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "阿伙的老爸 · 2024-05-17"
+    }
+  ],
+  "updated": "2024-05-17"
+}

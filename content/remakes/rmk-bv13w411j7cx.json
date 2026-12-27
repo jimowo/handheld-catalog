@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv13w411j7cx",
+  "title": "劫后余生重制版 实机 同人还原",
+  "originalTitle": "劫后余生重制版 实机 同人还原",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "持枪的屑蝙蝠",
+  "summary": "B 站公开视频记录了《劫后余生重制版 实机 同人还原》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13w411J7cx",
+      "title": "劫后余生重制版 实机 同人还原",
+      "author": "持枪的屑蝙蝠",
+      "published": "2024-01-13",
+      "url": "https://www.bilibili.com/video/BV13w411J7cx/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/04cdaa3af0f4daa7da40b4861932abc3ff22db45.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "持枪的屑蝙蝠 · 2024-01-13"
+    }
+  ],
+  "updated": "2024-01-13"
+}

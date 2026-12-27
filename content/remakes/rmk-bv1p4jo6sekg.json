@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1p4jo6sekg",
+  "title": "试玩一下vera20k感觉比Windows的问题少",
+  "originalTitle": "试玩一下vera20k感觉比Windows的问题少",
+  "kind": "开源重制/复刻",
+  "status": "试玩版",
+  "creator": "兰德里奥_HaoJun0823",
+  "summary": "B 站公开视频记录了《试玩一下vera20k感觉比Windows的问题少》的开源重制/复刻实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1p4Jo6SEKG",
+      "title": "【RA2:YR-Rust开源重制版】试玩一下vera20k感觉比Windows的问题少",
+      "author": "兰德里奥_HaoJun0823",
+      "published": "2026-10-19",
+      "url": "https://www.bilibili.com/video/BV1p4Jo6SEKG/",
+      "why": "开源重制/复刻实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/97ae25b2b3297e6ebeedc9f6dc6ac2add661aa68.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "兰德里奥_HaoJun0823 · 2026-10-19"
+    }
+  ],
+  "updated": "2026-10-19"
+}

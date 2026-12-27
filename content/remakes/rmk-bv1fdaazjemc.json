@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1fdaazjemc",
+  "title": "报道称索尼本期望发布血源重制版，但遭宫崎英高拒绝",
+  "originalTitle": "报道称索尼本期望发布血源重制版，但遭宫崎英高拒绝",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "嘿猫玩游戏",
+  "summary": "B 站公开视频记录了《报道称索尼本期望发布血源重制版，但遭宫崎英高拒绝》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FDAazJEmc",
+      "title": "报道称索尼本期望发布血源重制版，但遭宫崎英高拒绝",
+      "author": "嘿猫玩游戏",
+      "published": "2026-02-28",
+      "url": "https://www.bilibili.com/video/BV1FDAazJEmc/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d3b3429d86fed5d8b87e2e2aa08303d6b1780ce0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "嘿猫玩游戏 · 2026-02-28"
+    }
+  ],
+  "updated": "2026-02-28"
+}

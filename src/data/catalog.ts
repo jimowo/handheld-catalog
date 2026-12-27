@@ -19,7 +19,14 @@ import newPorts3Json from "./generated/new-ports-3.json";
 import newPorts4Json from "./generated/new-ports-4.json";
 import newPorts5Json from "./generated/new-ports-5.json";
 import newPorts6Json from "./generated/new-ports-6.json";
-import type { Device, HansEntry, HansGroup, PortEntry, SearchHit, VideoRef } from "./types";
+import remakesJson from "./generated/remakes.json";
+import newRemakes1Json from "./generated/new-remakes-1.json";
+import newRemakes2Json from "./generated/new-remakes-2.json";
+import newRemakes3Json from "./generated/new-remakes-3.json";
+import newRemakes4Json from "./generated/new-remakes-4.json";
+import newRemakes5Json from "./generated/new-remakes-5.json";
+import newRemakes6Json from "./generated/new-remakes-6.json";
+import type { Device, HansEntry, HansGroup, PortEntry, RemakeEntry, SearchHit, VideoRef } from "./types";
 
 export { GAME_GENRES } from "./types";
 export type {
@@ -34,6 +41,9 @@ export type {
   OsFamily,
   PortEntry,
   PortStatus,
+  RemakeEntry,
+  RemakeKind,
+  RemakeStatus,
   SearchHit,
   SectionId,
   VideoRef,
@@ -63,6 +73,15 @@ export const ports = [
   ...(newPorts6Json as PortEntry[]),
   ...(portsJson as PortEntry[]),
 ];
+export const remakes = [
+  ...(newRemakes1Json as RemakeEntry[]),
+  ...(newRemakes2Json as RemakeEntry[]),
+  ...(newRemakes3Json as RemakeEntry[]),
+  ...(newRemakes4Json as RemakeEntry[]),
+  ...(newRemakes5Json as RemakeEntry[]),
+  ...(newRemakes6Json as RemakeEntry[]),
+  ...(remakesJson as RemakeEntry[]),
+];
 
 export const collectedOn = metaJson.collectedOn;
 
@@ -71,6 +90,7 @@ const backgroundVideos = metaJson.backgroundVideos as VideoRef[];
 export const videos: VideoRef[] = dedupeVideos([
   ...ports.flatMap((port) => port.videos),
   ...hansEntries.flatMap((entry) => entry.videos),
+  ...remakes.flatMap((entry) => entry.videos),
   ...backgroundVideos,
 ]);
 
@@ -113,6 +133,23 @@ export function hansForDevice(slug: string) {
 
 export function hansForGroup(slug: string) {
   return hansEntries.filter((entry) => entry.groupSlug === slug);
+}
+
+export function getRemake(slug: string) {
+  return remakes.find((entry) => entry.slug === slug);
+}
+
+export function remakesForDevice(slug: string) {
+  return remakes.filter((entry) => entry.deviceSlugs.includes(slug));
+}
+
+export function remakeTags(entry: RemakeEntry) {
+  return [
+    entry.kind,
+    entry.status,
+    ...(entry.dualScreenRelevant ? ["双屏"] : ["单屏"]),
+    ...entry.systems,
+  ];
 }
 
 export function portTags(port: PortEntry) {
@@ -165,6 +202,10 @@ export function portCover(port: PortEntry) {
 
 export function hansCover(entry: HansEntry) {
   return firstVideoCover(entry.videos);
+}
+
+export function remakeCover(entry: RemakeEntry) {
+  return entry.coverUrl ?? firstVideoCover(entry.videos);
 }
 
 export function deviceCover(device: Device) {
@@ -227,6 +268,22 @@ export function relatedCrossEntries(title: string, excludeHref: string, limit = 
       if (out.length >= limit) return out;
     }
   }
+  for (const r of remakes) {
+    const href = `/remakes/${r.slug}`;
+    if (href === excludeHref) continue;
+    const norm = `${r.title} ${r.originalTitle}`.replace(/[\s·\-—:：!！?？~～+]+/g, "").toLowerCase();
+    if (norm.includes(prefix)) {
+      out.push({
+        href,
+        title: r.title,
+        badge: "重制",
+        sub: r.systems[0] || r.kind,
+        coverUrl: remakeCover(r),
+        artKey: r.slug,
+      });
+      if (out.length >= limit) return out;
+    }
+  }
   return out;
 }
 
@@ -256,6 +313,18 @@ export function searchCatalog(query: string): SearchHit[] {
         href: `/hans/${entry.slug}`,
         title: entry.title,
         kind: "汉化组",
+        summary: entry.summary,
+      });
+    }
+  }
+
+  for (const entry of remakes) {
+    const hay = `${entry.title} ${entry.originalTitle} ${entry.summary} ${entry.creator} ${entry.kind}`.toLowerCase();
+    if (hay.includes(q)) {
+      hits.push({
+        href: `/remakes/${entry.slug}`,
+        title: entry.title,
+        kind: "重制区",
         summary: entry.summary,
       });
     }

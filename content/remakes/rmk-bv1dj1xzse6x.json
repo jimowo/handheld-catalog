@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1dj1xzse6x",
+  "title": "天地劫：神魔至尊传 重制版",
+  "originalTitle": "天地劫：神魔至尊传 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "不成长又何妨",
+  "summary": "B 站公开视频记录了《天地劫：神魔至尊传 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DJ1xzsE6x",
+      "title": "《天地劫：神魔至尊传》高清版本分享,民间大神经典重制",
+      "author": "不成长又何妨",
+      "published": "2026-11-27",
+      "url": "https://www.bilibili.com/video/BV1DJ1xzsE6x/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/e8b2a639bd4a307e2e051d1f575f1eb40ca49062.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "不成长又何妨 · 2026-11-27"
+    }
+  ],
+  "updated": "2026-11-27"
+}

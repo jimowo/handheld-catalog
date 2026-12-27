@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1f9qnbgecf",
+  "title": "超级机器人大战OG外传(高清纹理) 重制版 参战 机体 PV",
+  "originalTitle": "超级机器人大战OG外传(高清纹理) 重制版 参战 机体 PV",
+  "kind": "高清纹理重制",
+  "status": "已发布",
+  "creator": "最初的初衷か",
+  "summary": "B 站公开视频记录了《超级机器人大战OG外传(高清纹理) 重制版 参战 机体 PV》的高清纹理重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1F9qNBGECF",
+      "title": "[PS2]超级机器人大战OG外传(高清纹理) 重制版 参战 机体 PV",
+      "author": "最初的初衷か",
+      "published": "2026-01-06",
+      "url": "https://www.bilibili.com/video/BV1F9qNBGECF/",
+      "why": "高清纹理重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6121b801888ad9e67eb87bf943a14e9c3bd25e1d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "最初的初衷か · 2026-01-06"
+    }
+  ],
+  "updated": "2026-01-06"
+}

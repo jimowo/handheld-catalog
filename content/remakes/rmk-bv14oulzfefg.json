@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv14oulzfefg",
+  "title": "全五线高清重制，新增大量配音，站内 @拟古喵缪 开源本地离线部署，苹",
+  "originalTitle": "全五线高清重制，新增大量配音，站内 @拟古喵缪 开源本地离线部署，苹",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "召段织袁晴搀",
+  "summary": "B 站公开视频记录了《全五线高清重制，新增大量配音，站内 @拟古喵缪 开源本地离线部署，苹》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14oULzFEFG",
+      "title": "【月姬：重制版】全五线高清重制，新增大量配音，站内 @拟古喵缪 开源本地离线部署，苹果IOS安装使用教程qpdy",
+      "author": "召段织袁晴搀",
+      "published": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV14oULzFEFG/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/03a983268b5e8608588329197c3d3d7f64c8f53a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "召段织袁晴搀 · 2026-12-19"
+    }
+  ],
+  "updated": "2026-12-19"
+}

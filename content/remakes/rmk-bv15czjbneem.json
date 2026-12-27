@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv15czjbneem",
+  "title": "索尼克与黑骑士 Steam Deck：全新 2026 粉丝重制项目",
+  "originalTitle": "索尼克与黑骑士 Steam Deck：全新 2026 粉丝重制项目",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "Deck_HQ",
+  "summary": "B 站公开视频记录了《索尼克与黑骑士 Steam Deck：全新 2026 粉丝重制项目》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15czjBNEem",
+      "title": "索尼克与黑骑士 Steam Deck：全新 2026 粉丝重制项目 Reforged",
+      "author": "Deck_HQ",
+      "published": "2026-01-21",
+      "url": "https://www.bilibili.com/video/BV15czjBNEem/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3ef7331b9f59427fc7cd0c20d1bb35450d040b64.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Deck_HQ · 2026-01-21"
+    }
+  ],
+  "updated": "2026-01-21"
+}

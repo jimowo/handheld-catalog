@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv176agzseth",
+  "title": "上古卷轴天风C3",
+  "originalTitle": "上古卷轴天风C3",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "驮鼠汉化组",
+  "summary": "B 站公开视频记录了《上古卷轴天风C3》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV176AGzsETh",
+      "title": "【老滚3民间重制2026最新直播演示】 上古卷轴天风C3【驮鼠汉化组独家，授权宣发】",
+      "author": "驮鼠汉化组",
+      "published": "2026-03-22",
+      "url": "https://www.bilibili.com/video/BV176AGzsETh/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c5512c8910f59e994a2387797f91dc644b0c6bea.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "驮鼠汉化组 · 2026-03-22"
+    }
+  ],
+  "updated": "2026-03-22"
+}

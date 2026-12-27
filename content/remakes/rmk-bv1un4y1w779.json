@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1un4y1w779",
+  "title": "生化危机1 重制版",
+  "originalTitle": "生化危机1 重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "ps5kstuffjb",
+  "summary": "B 站公开视频记录了《生化危机1 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uN4y1w779",
+      "title": "《生化危机1》粉丝重制版demo PC 4K60fps试玩",
+      "author": "ps5kstuffjb",
+      "published": "2022-10-19",
+      "url": "https://www.bilibili.com/video/BV1uN4y1w779/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8301351da8ec6047f379c4199d0a0b346b5069cb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ps5kstuffjb · 2022-10-19"
+    }
+  ],
+  "updated": "2022-10-19"
+}

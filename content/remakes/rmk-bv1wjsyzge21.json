@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wjsyzge21",
+  "title": "HD-2D 重制",
+  "originalTitle": "HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "安静宅女36",
+  "summary": "B 站公开视频记录了《HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1WJSYzGE21",
+      "title": "【吞食天地Ⅱ】HD-2D 重制实机演示！三国山河 四季光影",
+      "author": "安静宅女36",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1WJSYzGE21/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/19441f99b1516676208087e72ab928753da1c9a1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "安静宅女36 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

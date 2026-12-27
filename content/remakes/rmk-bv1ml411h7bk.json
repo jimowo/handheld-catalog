@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ml411h7bk",
+  "title": "王牌机师ACE3：机体出击动画（高清纹理）",
+  "originalTitle": "王牌机师ACE3：机体出击动画（高清纹理）",
+  "kind": "高清纹理重制",
+  "status": "已发布",
+  "creator": "哈迪斯MKII",
+  "summary": "B 站公开视频记录了《王牌机师ACE3：机体出击动画（高清纹理）》的高清纹理重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ML411h7Bk",
+      "title": "王牌机师ACE3：机体出击动画（高清纹理）",
+      "author": "哈迪斯MKII",
+      "published": "2023-05-08",
+      "url": "https://www.bilibili.com/video/BV1ML411h7Bk/",
+      "why": "高清纹理重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ed6bdf1a877cef055db8d8a6719dc9711665805a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "哈迪斯MKII · 2023-05-08"
+    }
+  ],
+  "updated": "2023-05-08"
+}

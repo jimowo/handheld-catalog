@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1gjsjzgeev",
+  "title": "吞食天地2 HD2D重制（",
+  "originalTitle": "吞食天地2 HD2D重制（",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "jason268258",
+  "summary": "B 站公开视频记录了《吞食天地2 HD2D重制（》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gjSjzgEeV",
+      "title": "吞食天地2 HD2D重制（发布预告）",
+      "author": "jason268258",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1gjSjzgEeV/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/85653c8ada8449790e09dccd9fa2ef20681e76bf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "jason268258 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -14,6 +14,7 @@ const nav = [
   { href: "/games", label: "按类型逛" },
   { href: "/ports", label: "移植区" },
   { href: "/hans", label: "汉化组" },
+  { href: "/remakes", label: "重制区" },
   { href: "/devices", label: "机型库" },
   { href: "/author", label: "作者" },
 ];

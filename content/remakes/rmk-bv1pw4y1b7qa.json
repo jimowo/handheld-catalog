@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1pw4y1b7qa",
+  "title": "逃离后室同人游戏：旧片重制",
+  "originalTitle": "逃离后室同人游戏：旧片重制",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "KnifeOf_Dunwall",
+  "summary": "B 站公开视频记录了《逃离后室同人游戏：旧片重制》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pW4y1b7qA",
+      "title": "逃离后室同人游戏：旧片重制【试玩】",
+      "author": "KnifeOf_Dunwall",
+      "published": "2022-09-03",
+      "url": "https://www.bilibili.com/video/BV1pW4y1b7qA/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bb0f4969f21a149c6f6066e432373def78cf6c09.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "KnifeOf_Dunwall · 2022-09-03"
+    }
+  ],
+  "updated": "2022-09-03"
+}

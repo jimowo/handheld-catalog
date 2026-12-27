@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1s4ji6fefc",
+  "title": "宝可梦竞技场3D 3D 重制",
+  "originalTitle": "宝可梦竞技场3D 3D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "十一游戏屋",
+  "summary": "B 站公开视频记录了《宝可梦竞技场3D 3D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1s4Ji6FEFC",
+      "title": "2D版宝可梦对战过时了!现在朝你走来的3D重制版《宝可梦竞技场3D》#宝可梦竞技场3D #宝可梦 #宝可梦对战 #宝可梦游戏",
+      "author": "十一游戏屋",
+      "published": "2026-10-17",
+      "url": "https://www.bilibili.com/video/BV1s4Ji6FEFC/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/47b81ef4fcd73758774c2207e337e8f95b1d1e68.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "十一游戏屋 · 2026-10-17"
+    }
+  ],
+  "updated": "2026-10-17"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wpe56iedw",
+  "title": "幽暗森林光照. 3D同人重制开发",
+  "originalTitle": "幽暗森林光照. 3D同人重制开发",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "宠物王国-埃索斯",
+  "summary": "B 站公开视频记录了《幽暗森林光照. 3D同人重制开发》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1WPe56iEdw",
+      "title": "幽暗森林光照.[宠物王国白金4 ]3D同人重制开发实机演示",
+      "author": "宠物王国-埃索斯",
+      "published": "2026-09-14",
+      "url": "https://www.bilibili.com/video/BV1WPe56iEdw/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/12690fdd7622c35b612dc1cedd5e231c2f4390b4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "宠物王国-埃索斯 · 2026-09-14"
+    }
+  ],
+  "updated": "2026-09-14"
+}

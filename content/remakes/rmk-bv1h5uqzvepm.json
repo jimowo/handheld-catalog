@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1h5uqzvepm",
+  "title": "新版本",
+  "originalTitle": "新版本",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "攻略喵",
+  "summary": "B 站公开视频记录了《新版本》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1h5UQzvEPm",
+      "title": "【大富翁4+世纪大富翁】新版本免费发布！自带联机功能+新地图+4K高清画质重置⚡西游记版大富翁【免费联机】【局域网联机】【多人开黑】",
+      "author": "攻略喵",
+      "published": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1h5UQzvEPm/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c175eb21b793dd6ef0c58f06df874c7244487226.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "攻略喵 · 2026-12-23"
+    }
+  ],
+  "updated": "2026-12-23"
+}

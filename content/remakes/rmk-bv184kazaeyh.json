@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv184kazaeyh",
+  "title": "赤色要塞 重制版",
+  "originalTitle": "赤色要塞 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "Leon2023X",
+  "summary": "B 站公开视频记录了《赤色要塞 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV184kazAEyh",
+      "title": "一款非常棒的开源小游戏《赤色要塞》3D中文重制版，网页可玩，还支持手机，关注获取！",
+      "author": "Leon2023X",
+      "published": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV184kazAEyh/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d4d17c606e95669fc3546a528dd3157db53cd038.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Leon2023X · 2026-12-05"
+    }
+  ],
+  "updated": "2026-12-05"
+}

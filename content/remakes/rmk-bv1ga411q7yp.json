@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ga411q7yp",
+  "title": "善良的夏吾冬 重制版",
+  "originalTitle": "善良的夏吾冬 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "尹蕴月",
+  "summary": "B 站公开视频记录了《善良的夏吾冬 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ga411Q7YP",
+      "title": "【高清重制】维吾尔族民间故事《善良的夏吾冬》（1981）",
+      "author": "尹蕴月",
+      "published": "2022-07-10",
+      "url": "https://www.bilibili.com/video/BV1ga411Q7YP/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2104260b0003e975395df372d3018ffb6bbf259b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "尹蕴月 · 2022-07-10"
+    }
+  ],
+  "updated": "2022-07-10"
+}

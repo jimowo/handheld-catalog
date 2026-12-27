@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1spuj6heks",
+  "title": "OP画面替换成空条Q太郎（3D重制版）",
+  "originalTitle": "OP画面替换成空条Q太郎（3D重制版）",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "超级无敌郭宇航",
+  "summary": "B 站公开视频记录了《OP画面替换成空条Q太郎（3D重制版）》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SpuJ6hEKs",
+      "title": "【尼古乔乔】OP画面替换成空条Q太郎（3D重制版）！【bilibilionly同人扶持计划】",
+      "author": "超级无敌郭宇航",
+      "published": "2026-08-06",
+      "url": "https://www.bilibili.com/video/BV1SpuJ6hEKs/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1e165f3ba6037a03901639ab261128ee6a544e27.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "超级无敌郭宇航 · 2026-08-06"
+    }
+  ],
+  "updated": "2026-08-06"
+}

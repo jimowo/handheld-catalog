@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1fr4y1h7q8",
+  "title": "生化危机4:HD",
+  "originalTitle": "生化危机4:HD",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "NEXTMIND2",
+  "summary": "B 站公开视频记录了《生化危机4:HD》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Fr4y1h7Q8",
+      "title": "民间大神发布《生化危机4:HD》重制版",
+      "author": "NEXTMIND2",
+      "published": "2022-02-02",
+      "url": "https://www.bilibili.com/video/BV1Fr4y1h7Q8/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/1a4aecb7115457ff7f845a2286539bc9bf7db2aa.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NEXTMIND2 · 2022-02-02"
+    }
+  ],
+  "updated": "2022-02-02"
+}

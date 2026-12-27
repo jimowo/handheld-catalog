@@ -100,6 +100,7 @@ fs.mkdirSync(outDir, { recursive: true });
 
 const PORT_SHARDS = 6;
 const HANS_SHARDS = 10;
+const REMAKE_SHARDS = 6;
 
 const ports = readJson("ports.json");
 const newPortShardsRaw = Array.from({ length: PORT_SHARDS }, (_, i) => {
@@ -109,6 +110,11 @@ const newPortShardsRaw = Array.from({ length: PORT_SHARDS }, (_, i) => {
 const hansEntries = readJson("hans-entries.json");
 const newHansShardsRaw = Array.from({ length: HANS_SHARDS }, (_, i) => {
   const f = `new-hans-${i + 1}.json`;
+  return fs.existsSync(path.join(sourceDir, f)) ? readJson(f) : [];
+});
+const remakes = fs.existsSync(path.join(sourceDir, "remakes.json")) ? readJson("remakes.json") : [];
+const newRemakeShardsRaw = Array.from({ length: REMAKE_SHARDS }, (_, i) => {
+  const f = `new-remakes-${i + 1}.json`;
   return fs.existsSync(path.join(sourceDir, f)) ? readJson(f) : [];
 });
 const hansGroups = readJson("hans-groups.json");
@@ -125,6 +131,11 @@ const keptNewHansShards = newHansShardsRaw.map((chunk) =>
   chunk.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry),
 );
 const keptNewHans = keptNewHansShards.flat();
+const keptRemakes = remakes.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry);
+const keptNewRemakeShards = newRemakeShardsRaw.map((chunk) =>
+  chunk.filter((entry) => !dropPattern.test(entryBlob(entry))).map(sanitizeEntry),
+);
+const keptNewRemakes = keptNewRemakeShards.flat();
 
 writeJson("ports.json", keptPorts);
 writeJson("new-ports.json", keptNewPorts);
@@ -132,12 +143,16 @@ keptNewPortShards.forEach((chunk, i) => writeJson(`new-ports-${i + 1}.json`, chu
 writeJson("hans-entries.json", keptHans);
 writeJson("new-hans.json", keptNewHans);
 keptNewHansShards.forEach((chunk, i) => writeJson(`new-hans-${i + 1}.json`, chunk));
+writeJson("remakes.json", keptRemakes);
+writeJson("new-remakes.json", keptNewRemakes);
+keptNewRemakeShards.forEach((chunk, i) => writeJson(`new-remakes-${i + 1}.json`, chunk));
 writeJson("hans-groups.json", hansGroups.map(sanitizeEntry));
 writeJson("devices.json", devices.map(sanitizeEntry));
 writeJson("meta.json", sanitizeEntry(meta));
 
 const allKeptPorts = [...keptNewPorts, ...keptPorts];
 const allKeptHans = [...keptNewHans, ...keptHans];
+const allKeptRemakes = [...keptNewRemakes, ...keptRemakes];
 
 const cleanGroups = hansGroups.map(sanitizeEntry);
 const groupNameMap = new Map(cleanGroups.map((g) => [g.slug, g.name]));
@@ -203,10 +218,11 @@ const recent = [...allKeptPorts, ...allKeptHans]
 const videoSet = new Set();
 for (const p of allKeptPorts) for (const v of p.videos ?? []) videoSet.add(v.bvid);
 for (const h of allKeptHans) for (const v of h.videos ?? []) videoSet.add(v.bvid);
+for (const r of allKeptRemakes) for (const v of r.videos ?? []) videoSet.add(v.bvid);
 for (const v of meta.backgroundVideos ?? []) videoSet.add(v.bvid);
 
 const genreCountMap = new Map();
-for (const item of [...allKeptPorts, ...allKeptHans]) {
+for (const item of [...allKeptPorts, ...allKeptHans, ...allKeptRemakes]) {
   for (const g of item.genres ?? ["其他佳作"]) {
     genreCountMap.set(g, (genreCountMap.get(g) || 0) + 1);
   }
@@ -255,6 +271,7 @@ writeJson("home-summary.json", {
     ports: allKeptPorts.length,
     hansGroups: cleanGroups.length,
     hansEntries: allKeptHans.length,
+    remakes: allKeptRemakes.length,
     devices: devices.length,
     videos: videoSet.size,
   },
@@ -296,5 +313,5 @@ writeJson("home-summary.json", {
 });
 
 console.log(
-  `toy catalog sanitized: ${keptPorts.length}/${ports.length} ports, ${keptHans.length}/${hansEntries.length} hans, dropped ${ports.length - keptPorts.length + hansEntries.length - keptHans.length}`,
+  `toy catalog sanitized: ${keptPorts.length}/${ports.length} ports, ${keptHans.length}/${hansEntries.length} hans, ${keptRemakes.length}+${keptNewRemakes.length} remakes, dropped ${ports.length - keptPorts.length + hansEntries.length - keptHans.length + (remakes.length - keptRemakes.length)}`,
 );

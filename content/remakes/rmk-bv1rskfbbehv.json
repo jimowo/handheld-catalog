@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1rskfbbehv",
+  "title": "TRTF 2 REMASTERED试玩（另外一个重制版）",
+  "originalTitle": "TRTF 2 REMASTERED试玩（另外一个重制版）",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "一只来自DANGER的ABBIE",
+  "summary": "B 站公开视频记录了《TRTF 2 REMASTERED试玩（另外一个重制版）》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1RskfBbEhv",
+      "title": "TRTF 2 REMASTERED试玩（另外一个重制版）",
+      "author": "一只来自DANGER的ABBIE",
+      "published": "2025-11-10",
+      "url": "https://www.bilibili.com/video/BV1RskfBbEhv/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/24f8c9add785eeb02a8000d02ef400070a54220d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一只来自DANGER的ABBIE · 2025-11-10"
+    }
+  ],
+  "updated": "2025-11-10"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1agr1bbema",
+  "title": "Turnip开源驱动 A8XX v20.1-完全重制版发布",
+  "originalTitle": "Turnip开源驱动 A8XX v20.1-完全重制版发布",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "dreamboyn81",
+  "summary": "B 站公开视频记录了《Turnip开源驱动 A8XX v20.1-完全重制版发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Agr1BBEma",
+      "title": "Turnip开源驱动 A8XX v20.1-完全重制版发布",
+      "author": "dreamboyn81",
+      "published": "2026-01-16",
+      "url": "https://www.bilibili.com/video/BV1Agr1BBEma/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8ea82999d7e31d484fecec06e8959e87e95fb7b2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "dreamboyn81 · 2026-01-16"
+    }
+  ],
+  "updated": "2026-01-16"
+}

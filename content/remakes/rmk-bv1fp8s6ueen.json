@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1fp8s6ueen",
+  "title": "同人3d重制进度",
+  "originalTitle": "同人3d重制进度",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "XO酱o_O",
+  "summary": "B 站公开视频记录了《同人3d重制进度》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FP8S6UEEn",
+      "title": "[宠物王国4]同人3d重制进度",
+      "author": "XO酱o_O",
+      "published": "2026-08-22",
+      "url": "https://www.bilibili.com/video/BV1FP8S6UEEn/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ac5c430ec20d97f2bbd58c6d5436754de569f4ca.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "XO酱o_O · 2026-08-22"
+    }
+  ],
+  "updated": "2026-08-22"
+}

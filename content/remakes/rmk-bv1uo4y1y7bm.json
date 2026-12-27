@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1uo4y1y7bm",
+  "title": "街霸2 粉丝重制版",
+  "originalTitle": "街霸2 粉丝重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "dreamboyn81",
+  "summary": "B 站公开视频记录了《街霸2 粉丝重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uo4y1y7BM",
+      "title": "安卓nes模拟器，试玩FC《街霸2 粉丝重制版》",
+      "author": "dreamboyn81",
+      "published": "2021-06-11",
+      "url": "https://www.bilibili.com/video/BV1uo4y1y7BM/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dcd6e160f209d459de3d92a748b02fb55043c80d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "dreamboyn81 · 2021-06-11"
+    }
+  ],
+  "updated": "2021-06-11"
+}

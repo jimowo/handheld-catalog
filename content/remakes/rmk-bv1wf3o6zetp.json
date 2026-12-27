@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wf3o6zetp",
+  "title": "生化危机：维罗妮卡重制版",
+  "originalTitle": "生化危机：维罗妮卡重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "GamerWhale",
+  "summary": "B 站公开视频记录了《生化危机：维罗妮卡重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wF3o6ZETP",
+      "title": "《生化危机：维罗妮卡重制版》克里斯实机演示与阿什福德洋馆展示 | 虚幻5概念",
+      "author": "GamerWhale",
+      "published": "2026-08-02",
+      "url": "https://www.bilibili.com/video/BV1wF3o6ZETP/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/930e86b003f59143591f29ea2298b7a1f77a2cb7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "GamerWhale · 2026-08-02"
+    }
+  ],
+  "updated": "2026-08-02"
+}

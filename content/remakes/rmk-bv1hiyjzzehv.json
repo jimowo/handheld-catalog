@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1hiyjzzehv",
+  "title": "梦幻之星4再次重制HD2D化",
+  "originalTitle": "梦幻之星4再次重制HD2D化",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "电玩李主任",
+  "summary": "B 站公开视频记录了《梦幻之星4再次重制HD2D化》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hiyjzZEhv",
+      "title": "梦幻之星4再次重制HD2D化",
+      "author": "电玩李主任",
+      "published": "2026-11-22",
+      "url": "https://www.bilibili.com/video/BV1hiyjzZEhv/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8f4a159bec2420396cddb21192b046936d81623a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "电玩李主任 · 2026-11-22"
+    }
+  ],
+  "updated": "2026-11-22"
+}

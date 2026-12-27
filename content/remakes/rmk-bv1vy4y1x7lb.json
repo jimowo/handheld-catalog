@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vy4y1x7lb",
+  "title": "生化危机1重制版",
+  "originalTitle": "生化危机1重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "千夏的铲子",
+  "summary": "B 站公开视频记录了《生化危机1重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vy4y1X7Lb",
+      "title": "RG505运行NGC《生化危机1重制版》《生化危机：维罗妮卡完全版》",
+      "author": "千夏的铲子",
+      "published": "2023-02-01",
+      "url": "https://www.bilibili.com/video/BV1vy4y1X7Lb/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/378599b0824da0d3f92c31ec0b171fbfdf048738.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "千夏的铲子 · 2023-02-01"
+    }
+  ],
+  "updated": "2023-02-01"
+}

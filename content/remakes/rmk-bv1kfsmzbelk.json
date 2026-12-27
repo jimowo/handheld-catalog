@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1kfsmzbelk",
+  "title": "忍者神龟格斗 重制版",
+  "originalTitle": "忍者神龟格斗 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "L2xAI",
+  "summary": "B 站公开视频记录了《忍者神龟格斗 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kfSMzBELk",
+      "title": "【圣诞献礼】《忍者神龟格斗》重制版安卓端发布 | 安卓端上手指南",
+      "author": "L2xAI",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1kfSMzBELk/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f9c61cd602f6d8c8cbc93262927a459ba06c933e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "L2xAI · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

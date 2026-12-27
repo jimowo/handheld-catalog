@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1nzc1zxeqd",
+  "title": "吞食天地 HD-2D 重制",
+  "originalTitle": "吞食天地 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "林克斯的奇妙冒险",
+  "summary": "B 站公开视频记录了《吞食天地 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nzC1zxEQd",
+      "title": "还记得楼桑村那座桥吗？《吞食天地》HD-2D 同人重制｜FC 原版与新版实机对比",
+      "author": "林克斯的奇妙冒险",
+      "published": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1nzC1zxEQd/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/615d07a8beb231a9cd9947f968178a4a15236303.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "林克斯的奇妙冒险 · 2026-12-13"
+    }
+  ],
+  "updated": "2026-12-13"
+}

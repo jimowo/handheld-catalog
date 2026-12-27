@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1zkwy6je9s",
+  "title": "三十年后，在掌心",
+  "originalTitle": "三十年后，在掌心",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "Hamber_L",
+  "summary": "B 站公开视频记录了《三十年后，在掌心》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZKWy6JE9s",
+      "title": "【梦幻模拟战 II】三十年后，在掌心｜GBA 重制 1.0 发布",
+      "author": "Hamber_L",
+      "published": "2026-11-14",
+      "url": "https://www.bilibili.com/video/BV1ZKWy6JE9s/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b8ee8d5c2efce2a3b966a675d556146f17afacf3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Hamber_L · 2026-11-14"
+    }
+  ],
+  "updated": "2026-11-14"
+}

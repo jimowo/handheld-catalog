@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv189ev6veku",
+  "title": "「你好邻居-DevGamm」可游玩版+同人重制版",
+  "originalTitle": "「你好邻居-DevGamm」可游玩版+同人重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "榜之魔",
+  "summary": "B 站公开视频记录了《「你好邻居-DevGamm」可游玩版+同人重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV189eV6VEkU",
+      "title": "「你好邻居-DevGamm」可游玩版+同人重制版!",
+      "author": "榜之魔",
+      "published": "2026-09-14",
+      "url": "https://www.bilibili.com/video/BV189eV6VEkU/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b61a854113dd6753ab8e8ec16d84e788968f179c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "榜之魔 · 2026-09-14"
+    }
+  ],
+  "updated": "2026-09-14"
+}

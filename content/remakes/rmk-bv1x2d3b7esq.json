@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1x2d3b7esq",
+  "title": "塞尔达传说：梦见岛DX 开源高清重制HD版试玩",
+  "originalTitle": "塞尔达传说：梦见岛DX 开源高清重制HD版试玩",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "爱玩的烤肉先生",
+  "summary": "B 站公开视频记录了《塞尔达传说：梦见岛DX 开源高清重制HD版试玩》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1X2D3B7ESQ",
+      "title": "塞尔达传说：梦见岛DX 开源高清重制HD版试玩",
+      "author": "爱玩的烤肉先生",
+      "published": "2026-04-04",
+      "url": "https://www.bilibili.com/video/BV1X2D3B7ESQ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d25d8f33a324526ced15298ef3a2ddef0a4077f8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱玩的烤肉先生 · 2026-04-04"
+    }
+  ],
+  "updated": "2026-04-04"
+}

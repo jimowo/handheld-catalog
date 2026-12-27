@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv18fwc6veus",
+  "title": "黑暗之魂1：重制版",
+  "originalTitle": "黑暗之魂1：重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "虾咪爱推游戏",
+  "summary": "B 站公开视频记录了《黑暗之魂1：重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18FWC6vEus",
+      "title": "安卓《黑暗之魂1：重制版》v0.0.1实机！AI助力民间原生移植，60帧挑战不死院，手柄直接开玩！",
+      "author": "虾咪爱推游戏",
+      "published": "2026-11-14",
+      "url": "https://www.bilibili.com/video/BV18FWC6vEus/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4f7dd9e185d1499729465a793cb1eb479e7e692c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "虾咪爱推游戏 · 2026-11-14"
+    }
+  ],
+  "updated": "2026-11-14"
+}

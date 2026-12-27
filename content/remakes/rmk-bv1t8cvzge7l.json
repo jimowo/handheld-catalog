@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1t8cvzge7l",
+  "title": "仙剑奇侠传 HD-2D 重制",
+  "originalTitle": "仙剑奇侠传 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "colajay",
+  "summary": "B 站公开视频记录了《仙剑奇侠传 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1T8CVzGE7L",
+      "title": "《仙剑奇侠传》HD-2D实机重制水墨风实验及试玩版第四章放出！",
+      "author": "colajay",
+      "published": "2026-12-07",
+      "url": "https://www.bilibili.com/video/BV1T8CVzGE7L/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5ae443b3cdea4ef731d5375ceb86e7155a661ddf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "colajay · 2026-12-07"
+    }
+  ],
+  "updated": "2026-12-07"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1dd4y1r7ba",
+  "title": "试玩demo 下",
+  "originalTitle": "试玩demo 下",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "水果硬糖LYNK",
+  "summary": "B 站公开视频记录了《试玩demo 下》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DD4y1r7bA",
+      "title": "【生化危机初代粉丝重制版】试玩demo 下",
+      "author": "水果硬糖LYNK",
+      "published": "2022-10-22",
+      "url": "https://www.bilibili.com/video/BV1DD4y1r7bA/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cf6a22029efcb648048bba65614718f6e0fa97db.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "水果硬糖LYNK · 2022-10-22"
+    }
+  ],
+  "updated": "2022-10-22"
+}

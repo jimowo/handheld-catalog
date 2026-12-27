@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wmzsbzewj",
+  "title": "炎龙骑士团2Unity重制",
+  "originalTitle": "炎龙骑士团2Unity重制",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "松哥哥爱咸鱼",
+  "summary": "B 站公开视频记录了《炎龙骑士团2Unity重制》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wMzSBzEWj",
+      "title": "炎龙骑士团2Unity重制试玩版发布",
+      "author": "松哥哥爱咸鱼",
+      "published": "2026-01-25",
+      "url": "https://www.bilibili.com/video/BV1wMzSBzEWj/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a81874b12e8d5289888bff87fb89d499c634fa85.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "松哥哥爱咸鱼 · 2026-01-25"
+    }
+  ],
+  "updated": "2026-01-25"
+}

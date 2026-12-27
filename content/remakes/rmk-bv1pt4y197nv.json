@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1pt4y197nv",
+  "title": "金庸群侠传 3D 重制版",
+  "originalTitle": "金庸群侠传 3D 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "霸者一方",
+  "summary": "B 站公开视频记录了《金庸群侠传 3D 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pT4y197Nv",
+      "title": "安卓《金庸群侠传 3D 重制版》下载，同人游戏，unity，画面看上去不错。",
+      "author": "霸者一方",
+      "published": "2021-11-06",
+      "url": "https://www.bilibili.com/video/BV1pT4y197Nv/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5d094c9d72a8dc525ea69c8542e0d8edd04c591c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "霸者一方 · 2021-11-06"
+    }
+  ],
+  "updated": "2021-11-06"
+}

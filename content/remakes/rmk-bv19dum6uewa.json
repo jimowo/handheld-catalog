@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv19dum6uewa",
+  "title": "MGS1民间重制发布（作者不打算做完整，包含三个关卡和全部boss）",
+  "originalTitle": "MGS1民间重制发布（作者不打算做完整，包含三个关卡和全部boss）",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "CataBridge",
+  "summary": "B 站公开视频记录了《MGS1民间重制发布（作者不打算做完整，包含三个关卡和全部boss）》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19duM6uEwa",
+      "title": "【转载】MGS1民间重制发布（作者不打算做完整，包含三个关卡和全部boss）",
+      "author": "CataBridge",
+      "published": "2026-08-08",
+      "url": "https://www.bilibili.com/video/BV19duM6uEwa/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/872650c6c09f0c46671e6f4edffa174175097186.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "CataBridge · 2026-08-08"
+    }
+  ],
+  "updated": "2026-08-08"
+}

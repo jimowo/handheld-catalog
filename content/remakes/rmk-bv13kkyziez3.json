@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv13kkyziez3",
+  "title": "『游戏发布/dusttale』DESPAIR SYNDROME非官方",
+  "originalTitle": "『游戏发布/dusttale』DESPAIR SYNDROME非官方",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "阿杨不是艺术",
+  "summary": "B 站公开视频记录了《『游戏发布/dusttale』DESPAIR SYNDROME非官方》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13KkYziEZ3",
+      "title": "『游戏发布/dusttale』DESPAIR SYNDROME非官方绝望综合症重制版游戏发布",
+      "author": "阿杨不是艺术",
+      "published": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV13KkYziEZ3/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/18d8bfcd6ac2380379e6e90e1f9e96065017587b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "阿杨不是艺术 · 2026-12-05"
+    }
+  ],
+  "updated": "2026-12-05"
+}

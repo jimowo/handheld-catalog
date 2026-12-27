@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1kspk6eeyp",
+  "title": "我叫MT崛起 HD-2D重制版",
+  "originalTitle": "我叫MT崛起 HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "咪果君",
+  "summary": "B 站公开视频记录了《我叫MT崛起 HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1kSpk6EEYp",
+      "title": "⭐️同人二创⭐️《我叫MT崛起 HD-2D重制版》，这样的画风你喜欢吗？",
+      "author": "咪果君",
+      "published": "2026-10-14",
+      "url": "https://www.bilibili.com/video/BV1kSpk6EEYp/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/16a1e65f249fdee5af74b5170dd82029fb42d2f1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "咪果君 · 2026-10-14"
+    }
+  ],
+  "updated": "2026-10-14"
+}

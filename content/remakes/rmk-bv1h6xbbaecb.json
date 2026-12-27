@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1h6xbbaecb",
+  "title": "生化危机1重制版",
+  "originalTitle": "生化危机1重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "GamerWhale",
+  "summary": "B 站公开视频记录了《生化危机1重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1h6XbBAEcB",
+      "title": "《生化危机1重制版》克里斯 4K实机演示（虚幻引擎5）",
+      "author": "GamerWhale",
+      "published": "2026-03-27",
+      "url": "https://www.bilibili.com/video/BV1h6XbBAEcB/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/95a86c2e290222fb8d2c58da24cda7045e9dadf0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "GamerWhale · 2026-03-27"
+    }
+  ],
+  "updated": "2026-03-27"
+}

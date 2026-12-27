@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv12umc6eemg",
+  "title": "Skibidi Toilet 6009",
+  "originalTitle": "Skibidi Toilet 6009",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "YouTube动画精选师",
+  "summary": "B 站公开视频记录了《Skibidi Toilet 6009》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12uMc6eEMg",
+      "title": "【Skibidi Toilet 同人宇宙】Skibidi Toilet 6009 [重制版]",
+      "author": "YouTube动画精选师",
+      "published": "2026-07-04",
+      "url": "https://www.bilibili.com/video/BV12uMc6eEMg/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2be9b5fc32f71da7df51b811ad5b65b4fa9e4b37.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "YouTube动画精选师 · 2026-07-04"
+    }
+  ],
+  "updated": "2026-07-04"
+}

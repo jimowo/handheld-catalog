@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1hd4y127aj",
+  "title": "生化危机1（Resident Evil）HD-民间重制版-测玩报告",
+  "originalTitle": "生化危机1（Resident Evil）HD-民间重制版-测玩报告",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "专业游戏观察员",
+  "summary": "B 站公开视频记录了《生化危机1（Resident Evil）HD-民间重制版-测玩报告》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1hd4y127aJ",
+      "title": "生化危机1（Resident Evil）HD-民间重制版-测玩报告",
+      "author": "专业游戏观察员",
+      "published": "2022-10-21",
+      "url": "https://www.bilibili.com/video/BV1hd4y127aJ/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/eee19f4561e6ea95d1b3a34dca87fed7a219b965.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "专业游戏观察员 · 2022-10-21"
+    }
+  ],
+  "updated": "2022-10-21"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1hz4y1q7av",
+  "title": "街霸2 REMASTERD",
+  "originalTitle": "街霸2 REMASTERD",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "满PING都是马赛克",
+  "summary": "B 站公开视频记录了《街霸2 REMASTERD》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Hz4y1Q7Av",
+      "title": "远古游戏大赏：MD《街霸2 REMASTERD》第二春30周年粉丝重制版原声试玩",
+      "author": "满PING都是马赛克",
+      "published": "2020-07-29",
+      "url": "https://www.bilibili.com/video/BV1Hz4y1Q7Av/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/201a4abc6cf0441d964a4fec7e43deadae5617bc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "满PING都是马赛克 · 2020-07-29"
+    }
+  ],
+  "updated": "2020-07-29"
+}

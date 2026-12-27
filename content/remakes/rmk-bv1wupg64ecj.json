@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wupg64ecj",
+  "title": "辐射3 全DLC中文版 发布",
+  "originalTitle": "辐射3 全DLC中文版 发布",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "薄荷小丐",
+  "summary": "B 站公开视频记录了《辐射3 全DLC中文版 发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wupg64EcJ",
+      "title": "【Xbox360汉化2.0】辐射3 全DLC中文版 发布 | 变长译文重制 · 界面文本补齐",
+      "author": "薄荷小丐",
+      "published": "2026-10-10",
+      "url": "https://www.bilibili.com/video/BV1wupg64EcJ/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1f0c69ce15e2a61c0a7b373bb44c0dad443918e2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "薄荷小丐 · 2026-10-10"
+    }
+  ],
+  "updated": "2026-10-10"
+}

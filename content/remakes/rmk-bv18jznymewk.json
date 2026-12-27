@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv18jznymewk",
+  "title": "虚幻引擎打造 饭制版 试玩DEMO流程解说",
+  "originalTitle": "虚幻引擎打造 饭制版 试玩DEMO流程解说",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "爱吃花生的大虾仁",
+  "summary": "B 站公开视频记录了《虚幻引擎打造 饭制版 试玩DEMO流程解说》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18JZNYmEWk",
+      "title": "虚幻引擎打造 饭制版【恐龙危机：重制版】试玩DEMO流程解说",
+      "author": "爱吃花生的大虾仁",
+      "published": "2025-03-26",
+      "url": "https://www.bilibili.com/video/BV18JZNYmEWk/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/54f8b4a91f23d7a0058572f6c577319c13e8e77f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱吃花生的大虾仁 · 2025-03-26"
+    }
+  ],
+  "updated": "2025-03-26"
+}

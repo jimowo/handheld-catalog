@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv19bmzzse3h",
+  "title": "热血格斗传说HD-2D",
+  "originalTitle": "热血格斗传说HD-2D",
+  "kind": "HD-2D/高清3D重制",
+  "status": "更新维护",
+  "creator": "像素_拾荒者",
+  "summary": "B 站公开视频记录了《热血格斗传说HD-2D》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19bmZzsE3H",
+      "title": "《热血格斗传说HD-2D》安卓v1.0发布！FC四人格斗经典高清重制，3D场景还能旋转视角！",
+      "author": "像素_拾荒者",
+      "published": "2026-12-17",
+      "url": "https://www.bilibili.com/video/BV19bmZzsE3H/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/28a8f6faade7869c286456ebd4514a72fc01a304.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "像素_拾荒者 · 2026-12-17"
+    }
+  ],
+  "updated": "2026-12-17"
+}

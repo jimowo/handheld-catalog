@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1etuuzree9",
+  "title": "吞食天地 HD-2D 重制",
+  "originalTitle": "吞食天地 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "爱玩游戏的渝欢",
+  "summary": "B 站公开视频记录了《吞食天地 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1etUuzREE9",
+      "title": "《吞食天地》手机HD-2D重制版，经典FC三国游戏高清重制，画质高清流畅，小白也能轻松游玩。",
+      "author": "爱玩游戏的渝欢",
+      "published": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1etUuzREE9/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bfa02b66218c53ce0a12e67b0df025e2f44c98e7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "爱玩游戏的渝欢 · 2026-12-15"
+    }
+  ],
+  "updated": "2026-12-15"
+}

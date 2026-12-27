@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1dq4y1s7ji",
+  "title": "暗黑2：重制版",
+  "originalTitle": "暗黑2：重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "账号已注销",
+  "summary": "B 站公开视频记录了《暗黑2：重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DQ4y1S7Ji",
+      "title": "【呼噜牛牛】《暗黑2：重制版》（刷爆皮机器人，脚本）基于免费开源爆皮联合收割机上线啦！ 第一期 测试版展示",
+      "author": "账号已注销",
+      "published": "2021-11-06",
+      "url": "https://www.bilibili.com/video/BV1DQ4y1S7Ji/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cb1ba704bbfe70f9be13c1ae7dc28f4e2dde0488.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "账号已注销 · 2021-11-06"
+    }
+  ],
+  "updated": "2021-11-06"
+}

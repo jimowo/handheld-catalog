@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1qt421k7jv",
+  "title": "东方红魔乡高清重制版-红雾异变 正式版v1.0",
+  "originalTitle": "东方红魔乡高清重制版-红雾异变 正式版v1.0",
+  "kind": "HD-2D/高清3D重制",
+  "status": "更新维护",
+  "creator": "NoobPlayer_Nore",
+  "summary": "B 站公开视频记录了《东方红魔乡高清重制版-红雾异变 正式版v1.0》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Qt421K7jv",
+      "title": "【东方同人二创】东方红魔乡高清重制版-红雾异变 正式版v1.0发布预告",
+      "author": "NoobPlayer_Nore",
+      "published": "2024-05-20",
+      "url": "https://www.bilibili.com/video/BV1Qt421K7jv/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5eab2c59a03ccd22b802ee0c3d1d0e5d58f83320.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NoobPlayer_Nore · 2024-05-20"
+    }
+  ],
+  "updated": "2024-05-20"
+}

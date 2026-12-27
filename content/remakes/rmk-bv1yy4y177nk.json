@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1yy4y177nk",
+  "title": "先驱者 重制版",
+  "originalTitle": "先驱者 重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "ATK科技",
+  "summary": "B 站公开视频记录了《先驱者 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yy4y177NK",
+      "title": "免费试玩SE新作《先驱者》；《沉没之城》上架，开发商：别买！粉丝用虚幻引擎重制《仙剑奇侠传4》",
+      "author": "ATK科技",
+      "published": "2021-03-01",
+      "url": "https://www.bilibili.com/video/BV1yy4y177NK/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9994ea075938d9c55bd69cffcec844cedd511e58.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ATK科技 · 2021-03-01"
+    }
+  ],
+  "updated": "2021-03-01"
+}

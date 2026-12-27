@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1rp4y1h7lw",
+  "title": "遇见核心 第三集 传送门同人动画系列",
+  "originalTitle": "遇见核心 第三集 传送门同人动画系列",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "Marquc",
+  "summary": "B 站公开视频记录了《遇见核心 第三集 传送门同人动画系列》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rP4y1h7LW",
+      "title": "【传送门】遇见核心 第三集 传送门同人动画系列 | 60帧 AI补帧重制版 自制AI补帧软件",
+      "author": "Marquc",
+      "published": "2021-09-22",
+      "url": "https://www.bilibili.com/video/BV1rP4y1h7LW/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8a5261b73a3316ca4bbfd015c3a0044c59ca9762.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Marquc · 2021-09-22"
+    }
+  ],
+  "updated": "2021-09-22"
+}

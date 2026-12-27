@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1askneqepz",
+  "title": "同人游戏枫之舞重制版：41大战蜀桑子",
+  "originalTitle": "同人游戏枫之舞重制版：41大战蜀桑子",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "机甲动漫老顽家",
+  "summary": "B 站公开视频记录了《同人游戏枫之舞重制版：41大战蜀桑子》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1aSKneQEpz",
+      "title": "同人游戏枫之舞重制版：41大战蜀桑子",
+      "author": "机甲动漫老顽家",
+      "published": "2025-02-13",
+      "url": "https://www.bilibili.com/video/BV1aSKneQEpz/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d72f1321cddf1f05fd9b2e7d65d96752b095c5b1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "机甲动漫老顽家 · 2025-02-13"
+    }
+  ],
+  "updated": "2025-02-13"
+}

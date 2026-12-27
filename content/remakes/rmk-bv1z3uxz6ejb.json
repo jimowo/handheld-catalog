@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1z3uxz6ejb",
+  "title": "第七封印：魔神苏醒 重制版",
+  "originalTitle": "第七封印：魔神苏醒 重制版",
+  "kind": "民间/同人重制",
+  "status": "更新维护",
+  "creator": "凌风郎少",
+  "summary": "B 站公开视频记录了《第七封印：魔神苏醒 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Z3Uxz6EJB",
+      "title": "《第七封印：魔神苏醒》重制版v1.1发布，新增BOSS挑战、小地图，任务指引",
+      "author": "凌风郎少",
+      "published": "2026-12-20",
+      "url": "https://www.bilibili.com/video/BV1Z3Uxz6EJB/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c903cc33661d2973358fec35df30acef594f0e21.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "凌风郎少 · 2026-12-20"
+    }
+  ],
+  "updated": "2026-12-20"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1uu4y1o7gh",
+  "title": "（重制）飞龙骑士的传说",
+  "originalTitle": "（重制）飞龙骑士的传说",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "子烨紫冶籽",
+  "summary": "B 站公开视频记录了《（重制）飞龙骑士的传说》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uu4y1o7Gh",
+      "title": "【羊游同人展示】（重制）飞龙骑士的传说",
+      "author": "子烨紫冶籽",
+      "published": "2023-06-11",
+      "url": "https://www.bilibili.com/video/BV1uu4y1o7Gh/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8233dfc63d461362c7f10b77c69a86dd19cfc67e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "子烨紫冶籽 · 2023-06-11"
+    }
+  ],
+  "updated": "2023-06-11"
+}

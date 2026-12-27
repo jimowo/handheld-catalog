@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1yrfzyse2k",
+  "title": "梦幻之星4 重制版",
+  "originalTitle": "梦幻之星4 重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "白河愁ACE",
+  "summary": "B 站公开视频记录了《梦幻之星4 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YrfzYsE2k",
+      "title": "《梦幻之星4》PC版-同人重制版  超早期DEMO体验实况",
+      "author": "白河愁ACE",
+      "published": "2025-01-26",
+      "url": "https://www.bilibili.com/video/BV1YrfzYsE2k/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/547fc07ce636a5114f08a5c3e8538d8b3211f6db.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白河愁ACE · 2025-01-26"
+    }
+  ],
+  "updated": "2025-01-26"
+}

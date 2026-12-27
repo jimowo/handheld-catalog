@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1xj411z79d",
+  "title": "红白机FC游戏 SD快打旋风重制版（可双人）Mighty Final",
+  "originalTitle": "红白机FC游戏 SD快打旋风重制版（可双人）Mighty Final",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "游小熊rein1",
+  "summary": "B 站公开视频记录了《红白机FC游戏 SD快打旋风重制版（可双人）Mighty Final》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xJ411z79D",
+      "title": "红白机FC游戏 SD快打旋风重制版（可双人）Mighty Final Fight Rebirth V0.3玩家实际试玩3",
+      "author": "游小熊rein1",
+      "published": "2019-12-01",
+      "url": "https://www.bilibili.com/video/BV1xJ411z79D/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/71b8f3872f313793f44b27fab284fbe728ccd0a6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游小熊rein1 · 2019-12-01"
+    }
+  ],
+  "updated": "2019-12-01"
+}

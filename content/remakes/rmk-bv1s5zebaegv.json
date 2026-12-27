@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1s5zebaegv",
+  "title": "ESPE官方二阶段重制版发布",
+  "originalTitle": "ESPE官方二阶段重制版发布",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "龙彦_Official",
+  "summary": "B 站公开视频记录了《ESPE官方二阶段重制版发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1S5zEBAEGV",
+      "title": "[复活的老同人!]ESPE官方二阶段重制版发布【附带源文件链接】",
+      "author": "龙彦_Official",
+      "published": "2026-02-01",
+      "url": "https://www.bilibili.com/video/BV1S5zEBAEGV/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9d26be355e18181f780a3631f173322d2b55128f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "龙彦_Official · 2026-02-01"
+    }
+  ],
+  "updated": "2026-02-01"
+}

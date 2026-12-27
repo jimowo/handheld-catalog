@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1vb4y1f7bp",
+  "title": "PS2OG高清纹理更新包",
+  "originalTitle": "PS2OG高清纹理更新包",
+  "kind": "高清纹理重制",
+  "status": "更新维护",
+  "creator": "love18dmkj",
+  "summary": "B 站公开视频记录了《PS2OG高清纹理更新包》的高清纹理重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Vb4y1F7BP",
+      "title": "PS2OG高清纹理更新包 [20231231]",
+      "author": "love18dmkj",
+      "published": "2023-12-31",
+      "url": "https://www.bilibili.com/video/BV1Vb4y1F7BP/",
+      "why": "高清纹理重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7b23af28689542492883e8276c47fddc2cd6dc5f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "love18dmkj · 2023-12-31"
+    }
+  ],
+  "updated": "2023-12-31"
+}

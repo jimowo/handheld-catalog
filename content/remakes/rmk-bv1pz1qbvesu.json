@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1pz1qbvesu",
+  "title": "勇者斗恶龙1&2 HD-2D 重制版",
+  "originalTitle": "勇者斗恶龙1&2 HD-2D 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "鱼哥游戏解说",
+  "summary": "B 站公开视频记录了《勇者斗恶龙1&2 HD-2D 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PZ1QBvEsU",
+      "title": "【pc/switch】勇者斗恶龙1&2 HD-2D 重制版【免费获取】|本体+1.0.1补丁+6DLC|中文|NSZ【送模拟器】",
+      "author": "鱼哥游戏解说",
+      "published": "2025-11-08",
+      "url": "https://www.bilibili.com/video/BV1PZ1QBvEsU/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/140cf3e0b943d65973e54bda8cd0516139b82a0e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "鱼哥游戏解说 · 2025-11-08"
+    }
+  ],
+  "updated": "2025-11-08"
+}

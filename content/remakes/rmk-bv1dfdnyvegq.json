@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1dfdnyvegq",
+  "title": "2K高清纹理重置！！！ 汉化版发布",
+  "originalTitle": "2K高清纹理重置！！！ 汉化版发布",
+  "kind": "高清纹理重制",
+  "status": "已发布",
+  "creator": "demo尘",
+  "summary": "B 站公开视频记录了《2K高清纹理重置！！！ 汉化版发布》的高清纹理重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DfDNYvEgq",
+      "title": "[极品飞车9安卓版] 2K高清纹理重置！！！ 汉化版发布",
+      "author": "demo尘",
+      "published": "2024-11-05",
+      "url": "https://www.bilibili.com/video/BV1DfDNYvEgq/",
+      "why": "高清纹理重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cb1d1a3d101a4425be6005c22647a4302773a99c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "demo尘 · 2024-11-05"
+    }
+  ],
+  "updated": "2024-11-05"
+}

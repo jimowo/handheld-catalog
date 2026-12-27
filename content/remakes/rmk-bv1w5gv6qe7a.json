@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1w5gv6qe7a",
+  "title": "手机 HD2D立体画质 自由转职经典回合冒险游戏",
+  "originalTitle": "手机 HD2D立体画质 自由转职经典回合冒险游戏",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "故障的机器人",
+  "summary": "B 站公开视频记录了《手机 HD2D立体画质 自由转职经典回合冒险游戏》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1w5gV6qE7A",
+      "title": "手机【勇者斗恶龙3 HD2D重制版】HD2D立体画质 自由转职经典回合冒险游戏",
+      "author": "故障的机器人",
+      "published": "2026-08-12",
+      "url": "https://www.bilibili.com/video/BV1w5gV6qE7A/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/682c30160da60435784caf03851bbc4aee4bed88.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "故障的机器人 · 2026-08-12"
+    }
+  ],
+  "updated": "2026-08-12"
+}

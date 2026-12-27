@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1fh4y1975p",
+  "title": "最终幻想9 重制版",
+  "originalTitle": "最终幻想9 重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "Aerithbot",
+  "summary": "B 站公开视频记录了《最终幻想9 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1fh4y1975P",
+      "title": "【非官方/搬运】粉丝用虚幻5重制《最终幻想9》|Demo试玩录像",
+      "author": "Aerithbot",
+      "published": "2023-06-08",
+      "url": "https://www.bilibili.com/video/BV1fh4y1975P/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6aa953a2915ba8faa2467bdd9c85b7055890aeee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Aerithbot · 2023-06-08"
+    }
+  ],
+  "updated": "2023-06-08"
+}

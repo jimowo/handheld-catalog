@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv126896zejc",
+  "title": "巫师3：狂猎重制版",
+  "originalTitle": "巫师3：狂猎重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "奶牛品游",
+  "summary": "B 站公开视频记录了《巫师3：狂猎重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV126896zEJC",
+      "title": "全部免费升！《巫师3：狂猎重制版》9.29震撼发布！",
+      "author": "奶牛品游",
+      "published": "2026-08-26",
+      "url": "https://www.bilibili.com/video/BV126896zEJC/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d7debcc73b0c5b1d3edf1a44055770f48466e77c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "奶牛品游 · 2026-08-26"
+    }
+  ],
+  "updated": "2026-08-26"
+}

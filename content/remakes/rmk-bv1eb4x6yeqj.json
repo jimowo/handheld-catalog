@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1eb4x6yeqj",
+  "title": "风色幻想 重制版",
+  "originalTitle": "风色幻想 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "杏雨浩",
+  "summary": "B 站公开视频记录了《风色幻想 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eb4x6YEQj",
+      "title": "【MOD发布】《风色幻想》重制MOD发布！还有风7同人序章，今年见！",
+      "author": "杏雨浩",
+      "published": "2026-11-08",
+      "url": "https://www.bilibili.com/video/BV1eb4x6YEQj/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d102031998429c31b803e67632de59d82a4e707f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "杏雨浩 · 2026-11-08"
+    }
+  ],
+  "updated": "2026-11-08"
+}

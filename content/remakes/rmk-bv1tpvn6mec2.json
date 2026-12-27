@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1tpvn6mec2",
+  "title": "试玩两个关于重制版的同人游戏",
+  "originalTitle": "试玩两个关于重制版的同人游戏",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "极端分子-160",
+  "summary": "B 站公开视频记录了《试玩两个关于重制版的同人游戏》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TPVn6MEC2",
+      "title": "【GoreBox】试玩两个关于重制版的同人游戏",
+      "author": "极端分子-160",
+      "published": "2026-05-31",
+      "url": "https://www.bilibili.com/video/BV1TPVn6MEC2/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/bc0e96ff69193c0a9018f907eceac7f7673f63eb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "极端分子-160 · 2026-05-31"
+    }
+  ],
+  "updated": "2026-05-31"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1tr4y1a7ib",
+  "title": "暗黑2重制版发布！我的童年回来辣",
+  "originalTitle": "暗黑2重制版发布！我的童年回来辣",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "左進_Don",
+  "summary": "B 站公开视频记录了《暗黑2重制版发布！我的童年回来辣》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Tr4y1A7iB",
+      "title": "【暴雪嘉年华】暗黑2重制版发布！我的童年回来辣！",
+      "author": "左進_Don",
+      "published": "2021-02-20",
+      "url": "https://www.bilibili.com/video/BV1Tr4y1A7iB/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d7a16d7c2e81cee627a4daab18d6f3233c28a3b8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "左進_Don · 2021-02-20"
+    }
+  ],
+  "updated": "2021-02-20"
+}

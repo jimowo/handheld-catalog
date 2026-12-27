@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1mt4y1m74x",
+  "title": "生化危机1粉丝重制版(Resident Evil Remake Re",
+  "originalTitle": "生化危机1粉丝重制版(Resident Evil Remake Re",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "Cmdr二汪",
+  "summary": "B 站公开视频记录了《生化危机1粉丝重制版(Resident Evil Remake Re》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mt4y1M74x",
+      "title": "【实况】生化危机1粉丝重制版(Resident Evil Remake Remake)Demo随便玩玩",
+      "author": "Cmdr二汪",
+      "published": "2022-10-20",
+      "url": "https://www.bilibili.com/video/BV1mt4y1M74x/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a5a876630369794ffe0e80027f9918e7194bea87.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Cmdr二汪 · 2022-10-20"
+    }
+  ],
+  "updated": "2022-10-20"
+}

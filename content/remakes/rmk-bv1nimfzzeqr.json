@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1nimfzzeqr",
+  "title": "荣誉勋章：复古重制版（2026）",
+  "originalTitle": "荣誉勋章：复古重制版（2026）",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "阿Kidding-",
+  "summary": "B 站公开视频记录了《荣誉勋章：复古重制版（2026）》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nimfzzEqR",
+      "title": "【汉化发布】荣誉勋章：复古重制版（2026）| 开创二战FPS浪潮的开山之作！",
+      "author": "阿Kidding-",
+      "published": "2026-12-17",
+      "url": "https://www.bilibili.com/video/BV1nimfzzEqR/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/bf91018c574b01ae6748f74fdacfa07c9d9b8995.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "阿Kidding- · 2026-12-17"
+    }
+  ],
+  "updated": "2026-12-17"
+}

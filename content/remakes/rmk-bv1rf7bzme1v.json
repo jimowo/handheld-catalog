@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1rf7bzme1v",
+  "title": "勇者斗恶龙I & II HD-2D 重制版",
+  "originalTitle": "勇者斗恶龙I & II HD-2D 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "KG-Area21",
+  "summary": "B 站公开视频记录了《勇者斗恶龙I & II HD-2D 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rf7BzME1v",
+      "title": "【GameSpot】《勇者斗恶龙I & II HD-2D 重制版》实机体验报告 | 机翻中文",
+      "author": "KG-Area21",
+      "published": "2025-06-04",
+      "url": "https://www.bilibili.com/video/BV1rf7BzME1v/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9a31f37756d395e803f56f77b97eca7d4811c652.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "KG-Area21 · 2025-06-04"
+    }
+  ],
+  "updated": "2025-06-04"
+}

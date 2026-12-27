@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1eu421o7zf",
+  "title": "FNAB 3重制版试玩",
+  "originalTitle": "FNAB 3重制版试玩",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "一只来自DANGER的ABBIE",
+  "summary": "B 站公开视频记录了《FNAB 3重制版试玩》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eU421o7ZF",
+      "title": "FNAB 3重制版试玩",
+      "author": "一只来自DANGER的ABBIE",
+      "published": "2024-02-17",
+      "url": "https://www.bilibili.com/video/BV1eU421o7ZF/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bcd22dd80a4364c1925bb1d1265a6ce180bb9f7c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一只来自DANGER的ABBIE · 2024-02-17"
+    }
+  ],
+  "updated": "2024-02-17"
+}

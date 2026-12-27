@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1gvbxzxevc",
+  "title": "Wither: Reincarnated-凋零重制",
+  "originalTitle": "Wither: Reincarnated-凋零重制",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "Cedrrriiiccc",
+  "summary": "B 站公开视频记录了《Wither: Reincarnated-凋零重制》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gVbXzxEvC",
+      "title": "Wither: Reincarnated-凋零重制 发布预告",
+      "author": "Cedrrriiiccc",
+      "published": "2025-07-25",
+      "url": "https://www.bilibili.com/video/BV1gVbXzxEvC/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7a4b48f5115ad43ade5b6eb3748857de3a373310.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Cedrrriiiccc · 2025-07-25"
+    }
+  ],
+  "updated": "2025-07-25"
+}

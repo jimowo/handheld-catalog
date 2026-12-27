@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1xr4y1g7vl",
+  "title": "自制仙剑忆如传—重制土灵仙法",
+  "originalTitle": "自制仙剑忆如传—重制土灵仙法",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "ACG自制机",
+  "summary": "B 站公开视频记录了《自制仙剑忆如传—重制土灵仙法》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XR4y1G7VL",
+      "title": "自制仙剑忆如传—重制土灵仙法",
+      "author": "ACG自制机",
+      "published": "2022-03-14",
+      "url": "https://www.bilibili.com/video/BV1XR4y1G7VL/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6edacf0ce1b810af99d6a13e635540c3df39b902.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ACG自制机 · 2022-03-14"
+    }
+  ],
+  "updated": "2022-03-14"
+}

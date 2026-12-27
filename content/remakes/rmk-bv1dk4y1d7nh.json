@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1dk4y1d7nh",
+  "title": "拜年祭游戏 重制版",
+  "originalTitle": "拜年祭游戏 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "ランヨムのチャララ",
+  "summary": "B 站公开视频记录了《拜年祭游戏 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DK4y1D7NH",
+      "title": "《拜年祭游戏》经典underswap papyrus1阶段重制版正式发布！",
+      "author": "ランヨムのチャララ",
+      "published": "2021-02-10",
+      "url": "https://www.bilibili.com/video/BV1DK4y1D7NH/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b587035e8998801a47bc6ad7b69c993b216e698d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ランヨムのチャララ · 2021-02-10"
+    }
+  ],
+  "updated": "2021-02-10"
+}

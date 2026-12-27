@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1tqja61enw",
+  "title": "勇者斗恶龙3 HD-2D重制版",
+  "originalTitle": "勇者斗恶龙3 HD-2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "kasimling",
+  "summary": "B 站公开视频记录了《勇者斗恶龙3 HD-2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TQja61ENw",
+      "title": "RK3588用panvk驱动玩《勇者斗恶龙3 HD-2D重制版》",
+      "author": "kasimling",
+      "published": "2026-06-18",
+      "url": "https://www.bilibili.com/video/BV1TQja61ENw/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dade807d55ca1194e80d52a9ac0d6ef53c3389fc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "kasimling · 2026-06-18"
+    }
+  ],
+  "updated": "2026-06-18"
+}

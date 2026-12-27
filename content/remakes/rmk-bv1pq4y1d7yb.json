@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1pq4y1d7yb",
+  "title": "地平線：西方禁地 HD-2D 重制",
+  "originalTitle": "地平線：西方禁地 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "VOCALOIDの生放送",
+  "summary": "B 站公开视频记录了《地平線：西方禁地 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PQ4y1d7YB",
+      "title": "20210528 電玩瘋《地平線：西方禁地》《勇者鬥惡龍 3 HD-2D 重製版》《魔物獵人 崛起》",
+      "author": "VOCALOIDの生放送",
+      "published": "2021-05-28",
+      "url": "https://www.bilibili.com/video/BV1PQ4y1d7YB/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f14882679fdfa388d0739cf8e7144859a1901af2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "VOCALOIDの生放送 · 2021-05-28"
+    }
+  ],
+  "updated": "2021-05-28"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1ee411l7eo",
+  "title": "命令与征服 重制版",
+  "originalTitle": "命令与征服 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "账号已注销",
+  "summary": "B 站公开视频记录了《命令与征服 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eE411L7Eo",
+      "title": "经典即时战略游戏《命令与征服》重制典藏版发布官方预告！",
+      "author": "账号已注销",
+      "published": "2020-03-12",
+      "url": "https://www.bilibili.com/video/BV1eE411L7Eo/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b65296f3640345dea602f1604a0bdf28142c18be.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "账号已注销 · 2020-03-12"
+    }
+  ],
+  "updated": "2020-03-12"
+}

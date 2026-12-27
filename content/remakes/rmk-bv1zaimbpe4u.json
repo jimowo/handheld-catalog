@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1zaimbpe4u",
+  "title": "勇者斗恶龙7：重制版",
+  "originalTitle": "勇者斗恶龙7：重制版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "叫我王美丽",
+  "summary": "B 站公开视频记录了《勇者斗恶龙7：重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1zAimBpE4U",
+      "title": "【新游试玩】看看NS2版的画面表现《勇者斗恶龙7：重制版》Dragon Quest VII Reimagined DQ7re",
+      "author": "叫我王美丽",
+      "published": "2026-01-07",
+      "url": "https://www.bilibili.com/video/BV1zAimBpE4U/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ffcdfb097c8d60cf6998e41d5c7e3b242b5351a6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "叫我王美丽 · 2026-01-07"
+    }
+  ],
+  "updated": "2026-01-07"
+}

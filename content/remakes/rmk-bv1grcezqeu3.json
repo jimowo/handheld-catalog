@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1grcezqeu3",
+  "title": "巫师1™重制版（PS5）",
+  "originalTitle": "巫师1™重制版（PS5）",
+  "kind": "民间/同人重制",
+  "status": "更新维护",
+  "creator": "香蕉配音君",
+  "summary": "B 站公开视频记录了《巫师1™重制版（PS5）》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GRcezqEu3",
+      "title": "[中配]《巫师1™重制版（PS5）》迎来重大更新！ - Balboa Insider",
+      "author": "香蕉配音君",
+      "published": "2026-02-12",
+      "url": "https://www.bilibili.com/video/BV1GRcezqEu3/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/284e877dac6d1843528fe25aef9b0ed42cafb5e8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "香蕉配音君 · 2026-02-12"
+    }
+  ],
+  "updated": "2026-02-12"
+}

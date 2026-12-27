@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1nfkdzeeyt",
+  "title": "重装机兵 重制版",
+  "originalTitle": "重装机兵 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "嗨呦菌",
+  "summary": "B 站公开视频记录了《重装机兵 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nFkDzeEYt",
+      "title": "官方不出 有人出 民间《重装机兵》高清重制来了  试玩",
+      "author": "嗨呦菌",
+      "published": "2026-12-07",
+      "url": "https://www.bilibili.com/video/BV1nFkDzeEYt/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2a2644f8d3d230b4662ab4567ae67f759a69cf67.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "嗨呦菌 · 2026-12-07"
+    }
+  ],
+  "updated": "2026-12-07"
+}

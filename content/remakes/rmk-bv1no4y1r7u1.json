@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1no4y1r7u1",
+  "title": "暴雪官方发布 (重制版)",
+  "originalTitle": "暴雪官方发布 (重制版)",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "Mr大萌神",
+  "summary": "B 站公开视频记录了《暴雪官方发布 (重制版)》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1No4y1R7U1",
+      "title": "暴雪官方发布【暗黑破坏神2：浴火重生】(重制版)实机演示，我不允许还有暗黑粉没看过",
+      "author": "Mr大萌神",
+      "published": "2021-02-20",
+      "url": "https://www.bilibili.com/video/BV1No4y1R7U1/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/02ed81277ef085623364786f2159c3f4dba83f3a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Mr大萌神 · 2021-02-20"
+    }
+  ],
+  "updated": "2021-02-20"
+}

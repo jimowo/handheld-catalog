@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1dzvobkeik",
+  "title": "启示录：Z 重制版",
+  "originalTitle": "启示录：Z 重制版",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "蟹饭团CC",
+  "summary": "B 站公开视频记录了《启示录：Z 重制版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1dZvoBkEiK",
+      "title": "Minidayz重制版第一次测试发布！！《启示录：Z》兄弟们速速来测！！！",
+      "author": "蟹饭团CC",
+      "published": "2026-01-02",
+      "url": "https://www.bilibili.com/video/BV1dZvoBkEiK/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/212746bff7eb295ac22a7aeff650a4fafcb28d5b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "蟹饭团CC · 2026-01-02"
+    }
+  ],
+  "updated": "2026-01-02"
+}

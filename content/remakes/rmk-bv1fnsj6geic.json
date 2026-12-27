@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1fnsj6geic",
+  "title": "爆肝一个月用开源引擎重制了大航海时代4HD",
+  "originalTitle": "爆肝一个月用开源引擎重制了大航海时代4HD",
+  "kind": "开源重制/复刻",
+  "status": "已发布",
+  "creator": "LinuxYes",
+  "summary": "B 站公开视频记录了《爆肝一个月用开源引擎重制了大航海时代4HD》的开源重制/复刻实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1fNsj6gEic",
+      "title": "爆肝一个月用开源引擎重制了大航海时代4HD",
+      "author": "LinuxYes",
+      "published": "2026-11-14",
+      "url": "https://www.bilibili.com/video/BV1fNsj6gEic/",
+      "why": "开源重制/复刻实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/77c9935fb9c970825313ab73fc306909dad4db29.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "LinuxYes · 2026-11-14"
+    }
+  ],
+  "updated": "2026-11-14"
+}

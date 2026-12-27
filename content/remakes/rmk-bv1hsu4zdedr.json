@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1hsu4zdedr",
+  "title": "夜影侠重制版（Shadow Man Remastered）汉化发布",
+  "originalTitle": "夜影侠重制版（Shadow Man Remastered）汉化发布",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "網遊从者",
+  "summary": "B 站公开视频记录了《夜影侠重制版（Shadow Man Remastered）汉化发布》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1HsU4zDEDR",
+      "title": "【汉化发布】夜影侠重制版（Shadow Man Remastered）汉化发布",
+      "author": "網遊从者",
+      "published": "2026-12-17",
+      "url": "https://www.bilibili.com/video/BV1HsU4zDEDR/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6915e490b1029ff060acd8bc588f5f7c90ec437c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "網遊从者 · 2026-12-17"
+    }
+  ],
+  "updated": "2026-12-17"
+}

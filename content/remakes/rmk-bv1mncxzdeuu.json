@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1mncxzdeuu",
+  "title": "仙剑奇侠传 HD-2D 重制",
+  "originalTitle": "仙剑奇侠传 HD-2D 重制",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "colajay",
+  "summary": "B 站公开视频记录了《仙剑奇侠传 HD-2D 重制》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mnCXzDEuu",
+      "title": "我们也有自己的鹈鹕骑车！《仙剑奇侠传》HD-2D实机重制风格测试及试玩版第五章放出！",
+      "author": "colajay",
+      "published": "2026-12-14",
+      "url": "https://www.bilibili.com/video/BV1mnCXzDEuu/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4c9466177f4908e33f19783e2aea2aaa3fd4340a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "colajay · 2026-12-14"
+    }
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wh411q7et",
+  "title": "仙剑四同人制作重制试玩版",
+  "originalTitle": "仙剑四同人制作重制试玩版",
+  "kind": "民间/同人重制",
+  "status": "试玩版",
+  "creator": "SniperD1不坏",
+  "summary": "B 站公开视频记录了《仙剑四同人制作重制试玩版》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wh411Q7eT",
+      "title": "仙剑四同人制作重制试玩版",
+      "author": "SniperD1不坏",
+      "published": "2021-03-02",
+      "url": "https://www.bilibili.com/video/BV1wh411Q7eT/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/33f92cc9f2e0171d065b1f90523ff562118ff9ba.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "SniperD1不坏 · 2021-03-02"
+    }
+  ],
+  "updated": "2021-03-02"
+}

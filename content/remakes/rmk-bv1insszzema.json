@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1insszzema",
+  "title": "高清重制 手机直装版+PC整合包 完整版发布",
+  "originalTitle": "高清重制 手机直装版+PC整合包 完整版发布",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "超级光影33",
+  "summary": "B 站公开视频记录了《高清重制 手机直装版+PC整合包 完整版发布》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1inSszzEMa",
+      "title": "【黄金太阳】高清重制 手机直装版+PC整合包 完整版发布",
+      "author": "超级光影33",
+      "published": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1inSszzEMa/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/09a69a0fd078a2a3f6b7fa7c63313a4f6e446078.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "超级光影33 · 2026-12-24"
+    }
+  ],
+  "updated": "2026-12-24"
+}

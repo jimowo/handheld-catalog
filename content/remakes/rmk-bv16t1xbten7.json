@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv16t1xbten7",
+  "title": "Notch发布的第一个版本(重制版)",
+  "originalTitle": "Notch发布的第一个版本(重制版)",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "MC_234919643_",
+  "summary": "B 站公开视频记录了《Notch发布的第一个版本(重制版)》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV16T1XBtEn7",
+      "title": "Notch发布的第一个版本(重制版)",
+      "author": "MC_234919643_",
+      "published": "2025-11-08",
+      "url": "https://www.bilibili.com/video/BV16T1XBtEn7/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a154d83d8af2f3c957ff50294d4fd715575e9237.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "MC_234919643_ · 2025-11-08"
+    }
+  ],
+  "updated": "2025-11-08"
+}
