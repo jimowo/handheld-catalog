@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Lock } from "lucide-react";
+import { FilterAside, FilterBlock, FilterSelect, Pager } from "@/components/browse-ports";
 import { FollowUnlockHint } from "@/components/follow-unlock-banner";
 import { SteamGameList, type SteamListItem } from "@/components/steam-game-list";
 import { useToyRuntime } from "@/components/toy-runtime";
@@ -79,6 +80,7 @@ export function BrowseGames() {
   const searchParams = useSearchParams();
   const genreParam = searchParams.get("genre") || "全部";
   const sourceParam = (searchParams.get("source") as SourceTab) || "全部";
+  const sortParam = searchParams.get("sort") as StoreSort | null;
 
   const [genre, setGenre] = useState<string>(genreParam);
   const [source, setSource] = useState<SourceTab>(
@@ -86,7 +88,9 @@ export function BrowseGames() {
   );
   const [deviceFilter, setDeviceFilter] = useState("全部");
   const [query, setQuery] = useState("");
-  const [sortBy, setSortBy] = useState<StoreSort>("实测优先");
+  const [sortBy, setSortBy] = useState<StoreSort>(
+    sortParam === "最新更新" || sortParam === "名称排序" ? sortParam : "实测优先",
+  );
   const [onlyMyDevices, setOnlyMyDevices] = useState(false);
   const [onlyWithVideo, setOnlyWithVideo] = useState(false);
   const [onlyFavorites, setOnlyFavorites] = useState(false);
@@ -97,6 +101,13 @@ export function BrowseGames() {
     setGenre(genreParam);
     setPage(1);
   }, [genreParam]);
+
+  useEffect(() => {
+    if (sortParam === "最新更新" || sortParam === "名称排序" || sortParam === "实测优先") {
+      setSortBy(sortParam);
+      setPage(1);
+    }
+  }, [sortParam]);
 
   const genreCounts = useMemo(() => {
     const map = new Map<string, number>();
@@ -148,190 +159,169 @@ export function BrowseGames() {
   }
 
   return (
-    <div className="space-y-5">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <p className="text-xs font-medium tracking-wide text-primary">按游戏类型逛 · Steam 风格商店</p>
-          <h1 className="mt-1 text-2xl font-semibold text-foreground">
-            {genre === "全部" ? "全部游戏库" : genre}
-          </h1>
-          <p className="mt-1 text-sm text-muted-foreground">
-            合并浏览移植与汉化作品，共匹配 {filtered.length} 条记录
-          </p>
-        </div>
-        <div className="inline-flex self-start rounded-lg border border-border bg-card p-1 text-xs">
-          {(["全部", "移植", "汉化"] as SourceTab[]).map((tab) => (
-            <button
-              key={tab}
-              type="button"
-              onClick={() => {
-                setSource(tab);
+    <div className="grid gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
+      <FilterAside>
+        <div className="space-y-5">
+          <FilterBlock title="搜索">
+            <Input
+              value={query}
+              onChange={(e) => {
+                setQuery(e.target.value);
                 setPage(1);
               }}
-              className={`rounded-md px-3 py-1.5 font-medium transition ${
-                source === tab
-                  ? "bg-primary text-primary-foreground"
-                  : "text-muted-foreground hover:text-foreground"
-              }`}
-            >
-              {tab}
-            </button>
-          ))}
-        </div>
-      </div>
+              placeholder="游戏名、平台或 UP 主"
+              className="rounded-md"
+            />
+          </FilterBlock>
 
-      {/* Horizontal Steam Genre Pills */}
-      <div className="flex gap-2 overflow-x-auto pb-1">
-        <button
-          type="button"
-          onClick={() => {
-            setGenre("全部");
-            setPage(1);
+          <FilterBlock title="来源">
+            <div className="flex flex-wrap gap-1.5">
+              {(["全部", "移植", "汉化"] as SourceTab[]).map((tab) => (
+                <button
+                  key={tab}
+                  type="button"
+                  onClick={() => {
+                    setSource(tab);
+                    setPage(1);
+                  }}
+                  className={`rounded-md px-2.5 py-1 text-xs ${
+                    source === tab
+                      ? "bg-primary text-primary-foreground font-medium"
+                      : "bg-secondary text-foreground hover:bg-secondary/80"
+                  }`}
+                >
+                  {tab}
+                </button>
+              ))}
+            </div>
+          </FilterBlock>
+
+          <FilterBlock title="游戏类型">
+            <div className="space-y-1">
+              <button
+                type="button"
+                onClick={() => {
+                  setGenre("全部");
+                  setPage(1);
+                }}
+                className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                  genre === "全部"
+                    ? "bg-primary text-primary-foreground font-medium"
+                    : "bg-secondary/70 text-foreground hover:bg-secondary"
+                }`}
+              >
+                <span>全部类型</span>
+                <span className="opacity-80">{unifiedCatalog.length}</span>
+              </button>
+              {GAME_GENRES.map((g) => (
+                <button
+                  key={g}
+                  type="button"
+                  onClick={() => {
+                    setGenre(g);
+                    setPage(1);
+                  }}
+                  className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                    genre === g
+                      ? "bg-primary text-primary-foreground font-medium"
+                      : "bg-secondary/50 text-foreground/90 hover:bg-secondary"
+                  }`}
+                >
+                  <span className="truncate">{g}</span>
+                  <span className="shrink-0 opacity-75">{genreCounts.get(g) || 0}</span>
+                </button>
+              ))}
+            </div>
+          </FilterBlock>
+
+          <FilterBlock title="排序">
+            <FilterSelect
+              value={sortBy}
+              onChange={(value) => {
+                setSortBy(value as StoreSort);
+                setPage(1);
+              }}
+              options={["实测优先", "最新更新", "名称排序"]}
+            />
+          </FilterBlock>
+
+          <FilterBlock title="适配机型">
+            <FilterSelect
+              value={deviceFilter}
+              onChange={(value) => {
+                setDeviceFilter(value);
+                setPage(1);
+              }}
+              options={[
+                { value: "全部", label: `全部机型（${devices.length} 款）` },
+                ...devices.map((d) => ({ value: d.slug, label: d.name })),
+              ]}
+            />
+          </FilterBlock>
+
+          <FilterBlock title="进阶筛选（关注解锁）">
+            <div className="space-y-2">
+              <button
+                type="button"
+                onClick={() => togglePremium(setOnlyMyDevices)}
+                className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                  onlyMyDevices ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+                }`}
+              >
+                <span>只看我的掌机能玩 ({myDevices.length})</span>
+                {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+              </button>
+              <button
+                type="button"
+                onClick={() => togglePremium(setOnlyWithVideo)}
+                className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                  onlyWithVideo ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+                }`}
+              >
+                <span>仅看已挂 B 站实测视频</span>
+                {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+              </button>
+              <button
+                type="button"
+                onClick={() => togglePremium(setOnlyFavorites)}
+                className={`flex w-full items-center justify-between rounded-md px-2.5 py-1.5 text-left text-xs ${
+                  onlyFavorites ? "bg-primary text-primary-foreground" : "bg-secondary text-foreground"
+                }`}
+              >
+                <span>仅看我的收藏</span>
+                {!unlocked ? <Lock className="size-3 shrink-0" /> : null}
+              </button>
+              {onlyMyDevices && myDevices.length === 0 ? (
+                <p className="text-[11px] text-muted-foreground">请先到「机型库」勾选你手头的掌机</p>
+              ) : null}
+              {showLockTip && !unlocked ? <FollowUnlockHint featureName="我的掌机筛选、收藏夹与实测过滤" /> : null}
+            </div>
+          </FilterBlock>
+        </div>
+      </FilterAside>
+
+      <section className="space-y-4">
+        <div className="flex items-center justify-between gap-2">
+          <h1 className="section-title text-2xl text-foreground">
+            {genre === "全部" ? "按类型逛 · 全部游戏库" : genre}
+          </h1>
+          <p className="shrink-0 text-sm text-muted-foreground">{filtered.length} 条结果</p>
+        </div>
+
+        <SteamGameList
+          items={pageItems}
+          emptyText="当前筛选条件下没有找到匹配作品，试试切换游戏类型或清空关键词。"
+        />
+
+        <Pager
+          page={safePage}
+          pageCount={pageCount}
+          onPage={(next) => {
+            setPage(next);
+            window.scrollTo({ top: 0, behavior: "smooth" });
           }}
-          className={`shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition ${
-            genre === "全部"
-              ? "border-primary bg-primary text-primary-foreground"
-              : "border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground"
-          }`}
-        >
-          全部类型
-        </button>
-        {GAME_GENRES.map((g) => (
-          <button
-            key={g}
-            type="button"
-            onClick={() => {
-              setGenre(g);
-              setPage(1);
-            }}
-            className={`shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition ${
-              genre === g
-                ? "border-primary bg-primary text-primary-foreground"
-                : "border-border bg-card text-muted-foreground hover:border-primary/40 hover:text-foreground"
-            }`}
-          >
-            {g} <span className="opacity-75">({genreCounts.get(g) || 0})</span>
-          </button>
-        ))}
-      </div>
-
-      {/* Filter Bar */}
-      <div className="panel space-y-3 p-3.5">
-        <div className="grid gap-2.5 sm:grid-cols-3">
-          <Input
-            value={query}
-            onChange={(e) => {
-              setQuery(e.target.value);
-              setPage(1);
-            }}
-            placeholder="在当前类型中搜游戏名、平台或 UP 主..."
-            className="h-9 bg-secondary/60 text-sm"
-          />
-          <select
-            value={deviceFilter}
-            onChange={(e) => {
-              setDeviceFilter(e.target.value);
-              setPage(1);
-            }}
-            className="h-9 rounded-md border border-input bg-secondary/60 px-3 text-sm text-foreground"
-          >
-            <option value="全部">全部机型（{devices.length} 款）</option>
-            {devices.map((d) => (
-              <option key={d.slug} value={d.slug}>
-                {d.name}
-              </option>
-            ))}
-          </select>
-          <select
-            value={sortBy}
-            onChange={(e) => setSortBy(e.target.value as StoreSort)}
-            className="h-9 rounded-md border border-input bg-secondary/60 px-3 text-sm text-foreground"
-          >
-            <option value="实测优先">排序：实测与封面优先</option>
-            <option value="最新更新">排序：最新更新</option>
-            <option value="名称排序">排序：名称排序</option>
-          </select>
-        </div>
-
-        <div className="flex flex-wrap gap-2 text-xs">
-          <button
-            type="button"
-            onClick={() => togglePremium(setOnlyMyDevices)}
-            className={`inline-flex items-center gap-1 rounded-md border px-2.5 py-1 ${
-              onlyMyDevices
-                ? "border-primary bg-primary/15 text-primary"
-                : "border-border bg-secondary/40 text-muted-foreground hover:text-foreground"
-            }`}
-          >
-            {!unlocked && <Lock className="size-3" />}
-            只看我的掌机能玩
-          </button>
-          <button
-            type="button"
-            onClick={() => togglePremium(setOnlyWithVideo)}
-            className={`inline-flex items-center gap-1 rounded-md border px-2.5 py-1 ${
-              onlyWithVideo
-                ? "border-primary bg-primary/15 text-primary"
-                : "border-border bg-secondary/40 text-muted-foreground hover:text-foreground"
-            }`}
-          >
-            {!unlocked && <Lock className="size-3" />}
-            仅看已挂 B 站实测视频
-          </button>
-          <button
-            type="button"
-            onClick={() => togglePremium(setOnlyFavorites)}
-            className={`inline-flex items-center gap-1 rounded-md border px-2.5 py-1 ${
-              onlyFavorites
-                ? "border-primary bg-primary/15 text-primary"
-                : "border-border bg-secondary/40 text-muted-foreground hover:text-foreground"
-            }`}
-          >
-            {!unlocked && <Lock className="size-3" />}
-            仅看我的收藏
-          </button>
-        </div>
-        {showLockTip && !unlocked ? <FollowUnlockHint featureName="我的掌机筛选、收藏夹与实测过滤" /> : null}
-      </div>
-
-      {/* Steam-style High-Density List + Right Hover Preview */}
-      <SteamGameList
-        items={pageItems}
-        emptyText="当前筛选条件下没有找到匹配作品，试试切换游戏类型或清空关键词。"
-      />
-
-      {/* Pagination */}
-      {pageCount > 1 ? (
-        <div className="flex items-center justify-between pt-2 text-xs text-muted-foreground">
-          <span>
-            第 {safePage} / {pageCount} 页（共 {filtered.length} 条）
-          </span>
-          <div className="flex gap-2">
-            <button
-              type="button"
-              disabled={safePage <= 1}
-              onClick={() => {
-                setPage(Math.max(1, safePage - 1));
-                window.scrollTo({ top: 0, behavior: "smooth" });
-              }}
-              className="rounded-md border border-border bg-card px-3 py-1.5 text-foreground disabled:opacity-40"
-            >
-              上一页
-            </button>
-            <button
-              type="button"
-              disabled={safePage >= pageCount}
-              onClick={() => {
-                setPage(Math.min(pageCount, safePage + 1));
-                window.scrollTo({ top: 0, behavior: "smooth" });
-              }}
-              className="rounded-md border border-border bg-card px-3 py-1.5 text-foreground disabled:opacity-40"
-            >
-              下一页
-            </button>
-          </div>
-        </div>
-      ) : null}
+        />
+      </section>
     </div>
   );
 }

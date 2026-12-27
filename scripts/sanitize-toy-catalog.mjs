@@ -226,7 +226,31 @@ const genreCounts = genreOrder
   .map((name) => ({ name, count: genreCountMap.get(name) || 0 }))
   .filter((x) => x.count > 0);
 
+const latestUpdated = recent[0]?.updated || meta.collectedOn || "";
+
+const hotDeviceSlugs = [
+  "nintendo-switch",
+  "steam-deck",
+  "nintendo-3ds",
+  "ps-vita",
+  "rg35xx-h",
+  "retroid-pocket-5",
+  "ayn-odin-2",
+  "rog-ally",
+];
+const deviceMap = new Map(devices.map((d) => [d.slug, d]));
+const hotDevices = hotDeviceSlugs
+  .map((slug) => {
+    const dev = deviceMap.get(slug);
+    if (!dev) return null;
+    const pCount = allKeptPorts.filter((p) => p.deviceSlugs?.includes(slug)).length;
+    const hCount = allKeptHans.filter((h) => h.deviceSlugs?.includes(slug)).length;
+    return { slug: dev.slug, name: dev.name, brand: dev.brand, total: pCount + hCount, ports: pCount, hans: hCount };
+  })
+  .filter(Boolean);
+
 writeJson("home-summary.json", {
+  latestUpdated,
   counts: {
     ports: allKeptPorts.length,
     hansGroups: cleanGroups.length,
@@ -235,6 +259,7 @@ writeJson("home-summary.json", {
     videos: videoSet.size,
   },
   genreCounts,
+  hotDevices,
   spotlight,
   spotlightCover: spotlight[0]?.coverUrl || (spotlightEntry ? coverOfHans(spotlightEntry) : ""),
   pickedPorts: pickedPorts.map((p) => ({
