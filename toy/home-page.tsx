@@ -155,7 +155,7 @@ export function ToyHomePage() {
       {/* Featured Ports */}
       <section className="space-y-3">
         <div className="flex items-center justify-between">
-          <h2 className="section-title text-foreground">精选移植实测</h2>
+          <h2 className="section-title text-foreground">精选移植</h2>
           <Link href="/ports" className="text-sm text-primary hover:text-foreground">
             进入移植区 →
           </Link>

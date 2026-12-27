@@ -5,32 +5,28 @@
       "slug": "swp-3ds-171sjznexf"
     },
     {
-      "kind": "port",
-      "slug": "swp-3ds-1cdsvzneza"
+      "kind": "hans",
+      "slug": "ps1-62"
     },
     {
       "kind": "port",
-      "slug": "hollowknight"
+      "slug": "switch-oot-remake"
     }
   ],
   "ports": [
-    "swp-3ds-171sjznexf",
-    "swp-3ds-1cdsvzneza",
-    "swp-portmasterlinux-1sksvzrept",
-    "swp-psv-1srsvzxeqf",
-    "switch-oot-remake",
-    "switch-autorun-war3",
-    "mmp-pc-1ppsyzgegc",
-    "switch-mgs5-phantom-pain"
+    "mmp-pc-17su2zkerj",
+    "swp-3ds-1vtuqzgeqm",
+    "clannad",
+    "switch-autorun-fs14",
+    "3ds-slay-the-spire",
+    "psv-resident-evil-4"
   ],
   "hans": [
-    "swh-switch-1ags5zied6",
-    "swh-switch-1y8slzrek1",
-    "swh-nds-19qsjzlepb",
-    "swh-psp-1bpsjzkenu",
-    "swh-ps2-11ysvzwe2b",
-    "swh-gbc-1kws5zoecu",
-    "swh-ps1-1hhsezye5t",
-    "swh-ss-1hqslz4ekn"
+    "swh-gb-1xkcqzmeuv",
+    "bananaos-zh-cn",
+    "3ds-8-2",
+    "gba-fe-black-demon",
+    "switch-sweet-clown",
+    "d80h-ps2-1rismzwe89"
   ]
 }
