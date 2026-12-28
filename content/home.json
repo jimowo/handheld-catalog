@@ -5,28 +5,36 @@
       "slug": "3ds-pal3-3d"
     },
     {
-      "kind": "hans",
-      "slug": "ps1-62"
+      "kind": "remake",
+      "slug": "rmk-bv1a225zcewy"
     },
     {
-      "kind": "port",
-      "slug": "switch-oot-remake"
+      "kind": "hans",
+      "slug": "swh-261228-1dh2lzkeyo"
     }
   ],
   "ports": [
-    "mmp-pc-17su2zkerj",
-    "swp-3ds-1vtuqzgeqm",
     "clannad",
+    "mmp-pc-17su2zkerj",
     "switch-autorun-fs14",
-    "3ds-slay-the-spire",
-    "psv-resident-evil-4"
+    "swp-3ds-171sjznexf",
+    "swp-261228-1pe2ezrewf",
+    "swp-261228-1pk2lz7eni"
   ],
   "hans": [
-    "swh-gb-1xkcqzmeuv",
     "bananaos-zh-cn",
+    "swh-gb-1xkcqzmeuv",
     "3ds-8-2",
-    "gba-fe-black-demon",
-    "switch-sweet-clown",
-    "d80h-ps2-1rismzwe89"
+    "swh-261228-1ja25z6ekd",
+    "swh-261228-1z92lz5epz",
+    "swh-261228-1jzslzpefb"
+  ],
+  "remakes": [
+    "rmk-bv1h6urz5eeo",
+    "rmk-bv1jqsvzuexv",
+    "rmk-bv1pf2gz5evj",
+    "rmk-bv1yg2ez3exm",
+    "rmk-bv1jqsjzde1j",
+    "rmk-bv1pp411x7pz"
   ]
 }

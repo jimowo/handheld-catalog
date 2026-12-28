@@ -158,14 +158,16 @@ const cleanGroups = hansGroups.map(sanitizeEntry);
 const groupNameMap = new Map(cleanGroups.map((g) => [g.slug, g.name]));
 const coverOfPort = (p) => p.coverUrl || p.videos?.[0]?.coverUrl || "";
 const coverOfHans = (h) => h.videos?.[0]?.coverUrl || "";
+const coverOfRemake = (r) => r.coverUrl || r.videos?.[0]?.coverUrl || "";
 
 const homePath = path.join(root, "content/home.json");
-const homeConfig = fs.existsSync(homePath) ? JSON.parse(fs.readFileSync(homePath, "utf8")) : { spotlight: [], ports: [], hans: [] };
+const homeConfig = fs.existsSync(homePath) ? JSON.parse(fs.readFileSync(homePath, "utf8")) : { spotlight: [], ports: [], hans: [], remakes: [] };
 const portBySlug = new Map(allKeptPorts.map((entry) => [entry.slug, entry]));
 const hansBySlug = new Map(allKeptHans.map((entry) => [entry.slug, entry]));
+const remakeBySlug = new Map(allKeptRemakes.map((entry) => [entry.slug, entry]));
 
 function featureFromRef(ref) {
-  if (!ref || (ref.kind !== "port" && ref.kind !== "hans") || typeof ref.slug !== "string") return null;
+  if (!ref || (ref.kind !== "port" && ref.kind !== "hans" && ref.kind !== "remake") || typeof ref.slug !== "string") return null;
   if (ref.kind === "port") {
     const port = portBySlug.get(ref.slug);
     if (!port) return null;
@@ -176,6 +178,18 @@ function featureFromRef(ref) {
       summary: port.summary,
       status: port.status,
       coverUrl: coverOfPort(port),
+    };
+  }
+  if (ref.kind === "remake") {
+    const remake = remakeBySlug.get(ref.slug);
+    if (!remake) return null;
+    return {
+      href: `/remakes/${remake.slug}`,
+      title: remake.title,
+      kicker: `重制区 · ${remake.kind}`,
+      summary: remake.summary,
+      status: remake.status,
+      coverUrl: coverOfRemake(remake),
     };
   }
   const entry = hansBySlug.get(ref.slug);
@@ -201,6 +215,10 @@ const pickedPorts = (Array.isArray(homeConfig.ports) ? homeConfig.ports : [])
   .slice(0, 8);
 const pickedHans = (Array.isArray(homeConfig.hans) ? homeConfig.hans : [])
   .map((slug) => hansBySlug.get(slug))
+  .filter(Boolean)
+  .slice(0, 8);
+const pickedRemakes = (Array.isArray(homeConfig.remakes) ? homeConfig.remakes : [])
+  .map((slug) => remakeBySlug.get(slug))
   .filter(Boolean)
   .slice(0, 8);
 const dualPorts = keptPorts.filter((p) => p.dualScreenRelevant).slice(0, 8);
@@ -294,6 +312,14 @@ writeJson("home-summary.json", {
     status: h.status,
     kind: h.kind,
     coverUrl: coverOfHans(h),
+  })),
+  pickedRemakes: pickedRemakes.map((r) => ({
+    slug: r.slug,
+    title: r.title,
+    subtitle: r.kind,
+    status: r.status,
+    kind: r.kind,
+    coverUrl: coverOfRemake(r),
   })),
   dualPorts: dualPorts.map((p) => ({
     slug: p.slug,

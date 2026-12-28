@@ -15,6 +15,7 @@ export function ToyHomePage() {
     spotlightCover,
     pickedPorts,
     pickedHans,
+    pickedRemakes,
     recent,
     spotlight: featured,
   } = homeSummary;
@@ -81,7 +82,7 @@ export function ToyHomePage() {
                 </p>
                 <div className="mt-4 flex flex-wrap items-center gap-3">
                   <StatusBadge
-                    status={spotlight.status as "实测可玩" | "官方收录" | "需调优" | "已发布" | "更新维护" | "测试中"}
+                    status={spotlight.status as "实测可玩" | "官方收录" | "需调优" | "已发布" | "更新维护" | "测试中" | "试玩版"}
                   />
                   <span className="rounded-md bg-primary px-3.5 py-1.5 text-sm font-medium text-primary-foreground">
                     进入详情与实测 →
@@ -190,6 +191,32 @@ export function ToyHomePage() {
               <Capsule
                 key={entry.slug}
                 href={`/hans/${entry.slug}`}
+                title={entry.title}
+                subtitle={entry.subtitle}
+                meta={entry.status}
+                mark={entry.kind}
+                artKey={entry.slug}
+                coverUrl={entry.coverUrl || undefined}
+              />
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {/* Featured Remakes */}
+      {pickedRemakes && pickedRemakes.length > 0 ? (
+        <section className="space-y-3">
+          <div className="flex items-center justify-between">
+            <h2 className="section-title text-foreground">精选重制</h2>
+            <Link href="/remakes" className="text-sm text-primary hover:text-foreground">
+              进入重制区 →
+            </Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {pickedRemakes.slice(0, 6).map((entry) => (
+              <Capsule
+                key={entry.slug}
+                href={`/remakes/${entry.slug}`}
                 title={entry.title}
                 subtitle={entry.subtitle}
                 meta={entry.status}
