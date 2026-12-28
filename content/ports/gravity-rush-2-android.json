@@ -1,0 +1,42 @@
+{
+  "slug": "gravity-rush-2-android",
+  "title": "重力眩晕 2 安卓原生移植",
+  "originalTitle": "Gravity Rush 2",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "放飞之心",
+  "summary": "基于 PS4 版的《重力眩晕 2》安卓原生移植实测，支持安卓掌机与高通骁龙设备流畅运行，图鉴仅整理作品信息与 B 站实测视频出处。",
+  "requirements": [
+    "建议中高端安卓掌机或骁龙芯片安卓设备运行。"
+  ],
+  "knownIssues": [
+    "不同芯片与驱动表现存在差异，具体版本与运行设置请以 B 站原视频为准。"
+  ],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "genres": [
+    "动作平台"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1mcCHzPEhV",
+      "title": "安卓原生《重力眩晕2》移植的PS4版，效果挺好，这下可以爽玩了～",
+      "author": "放飞之心",
+      "published": "2026-12-10",
+      "url": "https://www.bilibili.com/video/BV1mcCHzPEhV/",
+      "why": "PS4 版《重力眩晕 2》安卓原生移植实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f7556327dcad7afe47750837156c6843b11964db.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "放飞之心 · 2026-12-10"
+    }
+  ],
+  "updated": "2026-12-10"
+}
