@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1qz1zzmeax",
+  "title": "完全假面骑士：骑士世代1",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《完全假面骑士：骑士世代1》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1QZ1ZzmEAX",
+      "title": "NDS汉化《完全假面骑士：骑士世代1》 汉化发布 co汉化组",
+      "author": "成堆狗糧在此",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1QZ1ZzmEAX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dbca77146149cb64cce140d9c42d3a16b14c871f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "成堆狗糧在此 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

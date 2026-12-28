@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1mk1fzgeua",
+  "title": "ps2游戏移植psp游戏机工具开源 测试版",
+  "originalTitle": "ps2游戏移植psp游戏机工具开源 测试版",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "大全魔改工坊",
+  "summary": "B 站公开视频记录了《ps2游戏移植psp游戏机工具开源 测试版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP",
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mK1fzGEUa",
+      "title": "ps2游戏移植psp游戏机工具开源 测试版",
+      "author": "大全魔改工坊",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1mK1fzGEUa/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ba4543e93fc7c564b18033b81a90f212dbaccb4b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大全魔改工坊 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

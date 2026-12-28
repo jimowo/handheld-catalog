@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wl1fztemm",
+  "title": "超时空之轮 HD-2D 重制版 Fan-made Tech De",
+  "originalTitle": "超时空之轮 HD-2D 重制版 Fan-made Tech De",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "平凡造就不平凡",
+  "summary": "B 站公开视频记录了《超时空之轮 HD-2D 重制版 Fan-made Tech De》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wL1fzTEmm",
+      "title": "超时空之轮 HD-2D 重制版 Fan-made Tech Demo 魔王城决战",
+      "author": "平凡造就不平凡",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1wL1fzTEmm/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8fe66ea39b45958b7f92f020b63016cbcdd5a0c3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "平凡造就不平凡 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1op27zve8g",
+  "title": "黑煞汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《黑煞汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1op27zVE8g",
+      "title": "ARMSX2模拟器运行PS2游戏《黑煞汉化版》",
+      "author": "美美の奈や",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1op27zVE8g/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9c8cc7a6b6fa1b599a9edbe30708b80fd1eae1ee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "美美の奈や · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

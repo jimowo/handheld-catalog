@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1cv1fzqexe",
+  "title": "Xbox 360汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《Xbox 360汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CV1fzqExe",
+      "title": "《Xbox 360汉化》 狂野西部：枪手简体中文版 v1.0 发布",
+      "author": "薄荷小丐",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1CV1fzqExe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a9fce47760e32eecee14c43a79d031f3a0b6e33c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "薄荷小丐 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

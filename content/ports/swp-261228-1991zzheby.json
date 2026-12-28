@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1991zzheby",
+  "title": "What the Buck",
+  "originalTitle": "What the Buck",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "蒂法娜_安",
+  "summary": "B 站公开视频记录了《What the Buck》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1991ZzHEby",
+      "title": "消灭十亿美刀！《What the Buck》手机版安卓版原生移植首发试玩，超爽快的增量游戏！ #What the Buck",
+      "author": "蒂法娜_安",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1991ZzHEby/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9129fe5d3ef011021e3f646122246b155e353847.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "蒂法娜_安 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

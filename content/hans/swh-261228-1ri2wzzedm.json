@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261228-1ri2wzzedm",
+  "title": "初代XBOX汉化版SA镜像新增PS2滤镜开关，月相变化，摩托改装",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《初代XBOX汉化版SA镜像新增PS2滤镜开关，月相变化，摩托改装》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2",
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ri2WzZEDM",
+      "title": "初代XBOX汉化版SA镜像新增PS2滤镜开关，月相变化，摩托改装",
+      "author": "knowrenk",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Ri2WzZEDM/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c974178098309a43154cced063be6ded059f7636.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "knowrenk · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

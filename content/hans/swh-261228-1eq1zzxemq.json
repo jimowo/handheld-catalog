@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1eq1zzxemq",
+  "title": "玛尔王国的人偶公主 游戏汉化补丁发布(含简体和繁体) v1.0.",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《玛尔王国的人偶公主 游戏汉化补丁发布(含简体和繁体) v1.0.》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eQ1ZzXEMq",
+      "title": "[PS1] 玛尔王国的人偶公主 游戏汉化补丁发布(含简体和繁体) v1.0.0",
+      "author": "宮晴語",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1eQ1ZzXEMq/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/40d376e7e0a53c13629930eec8d5d7ba6373127c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "宮晴語 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

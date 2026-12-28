@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1tx1zz6ebg",
+  "title": "nds围棋游戏 谁都能轻松上手！赵治勋的死活题 简体中文版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《nds围棋游戏 谁都能轻松上手！赵治勋的死活题 简体中文版发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1tx1Zz6EbG",
+      "title": "【汉化发布】nds围棋游戏 谁都能轻松上手！赵治勋的死活题 简体中文版发布",
+      "author": "裂石响惊弦",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1tx1Zz6EbG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/8e6a49e198f291d8bdbb16b6728d781902dfc465.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "裂石响惊弦 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

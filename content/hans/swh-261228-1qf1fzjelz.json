@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1qf1fzjelz",
+  "title": "猫娘大冒险 Catgirl",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《猫娘大冒险 Catgirl》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1QF1fzjELz",
+      "title": "【汉化发布】《猫娘大冒险 Catgirl》AI中文补丁演示",
+      "author": "小星的游戏时光",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1QF1fzjELz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d4c5b15fab5e0a0a1e8ff3ca0fc8c5fca3c3fc59.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小星的游戏时光 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

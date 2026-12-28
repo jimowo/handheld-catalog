@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1em2pzaer3",
+  "title": "甲虫王者 战斗之道 静下心来玩甲虫斗蛐蛐猜拳吧",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《甲虫王者 战斗之道 静下心来玩甲虫斗蛐蛐猜拳吧》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Em2pzaER3",
+      "title": "【NDS汉化发布】甲虫王者 战斗之道 静下心来玩甲虫斗蛐蛐猜拳吧",
+      "author": "灰之格雷君",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Em2pzaER3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3874497a6e7c968e1646e14e6c34864a83b02c14.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "灰之格雷君 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}
