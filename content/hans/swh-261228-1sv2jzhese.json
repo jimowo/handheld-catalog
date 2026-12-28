@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1sv2jzhese",
+  "title": "我的兽医诊所 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《我的兽医诊所 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SV2jzhEsE",
+      "title": "我的兽医诊所 CO汉化组 汉化版实测｜给鹦鹉看病、经营乡村诊所，还能外出骑马",
+      "author": "NDS测试员",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1SV2jzhEsE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cf4a8e40d8a415eaa601b10492abea2a19a64d99.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

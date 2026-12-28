@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1q4s7zhe4q",
+  "title": "亡者少女玛雅 个人汉化补丁发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《亡者少女玛雅 个人汉化补丁发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1q4S7zHE4Q",
+      "title": "亡者少女玛雅 个人汉化补丁发布",
+      "author": "RatiCY",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1q4S7zHE4Q/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/edb1e8f46a8b9cf993155e90d423a9ce9623b911.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "RatiCY · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

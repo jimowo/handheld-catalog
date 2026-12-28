@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261228-1xes7z2ecg",
+  "title": "PS1转PSP格式 高机动幻想/Gunparade March",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1转PSP格式 高机动幻想/Gunparade March》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP",
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1XeS7z2ECG",
+      "title": "PS1转PSP格式 高机动幻想/Gunparade March 汉化版",
+      "author": "我迪迦在东北い",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1XeS7z2ECG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2dc24ca1014b55f3599e315edb3ec9bcde5a2d3f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我迪迦在东北い · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

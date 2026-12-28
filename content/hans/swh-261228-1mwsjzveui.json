@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1mwsjzveui",
+  "title": "模拟人生2 公寓宠物 The Sims 2 Apartment",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《模拟人生2 公寓宠物 The Sims 2 Apartment》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1mWSjzvEUi",
+      "title": "[个人汉化分享] 模拟人生2 公寓宠物 The Sims 2 Apartment Pets NDS",
+      "author": "洛轩lxz",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1mWSjzvEUi/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/769dff867c82eacaf877e18f8d60364c9f1d3c88.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "洛轩lxz · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1gx2ezkekx",
+  "title": "没错就是它！合金装备5原爆点！移植psv（开发中）",
+  "originalTitle": "没错就是它！合金装备5原爆点！移植psv（开发中）",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "Maccc99",
+  "summary": "B 站公开视频记录了《没错就是它！合金装备5原爆点！移植psv（开发中）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GX2EzkEkx",
+      "title": "没错就是它！合金装备5原爆点！移植psv（开发中）",
+      "author": "Maccc99",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1GX2EzkEkx/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/097b71bf763a6afb74a5ae52f04440efd306501f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Maccc99 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

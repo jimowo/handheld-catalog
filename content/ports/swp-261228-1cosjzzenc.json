@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1cosjzzenc",
+  "title": "最后生还者（Vita移植版早期演示）",
+  "originalTitle": "最后生还者（Vita移植版早期演示）",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Zarathusitra",
+  "summary": "B 站公开视频记录了《最后生还者（Vita移植版早期演示）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1CoSJzzEnC",
+      "title": "【移植演示】最后生还者（Vita移植版早期演示）",
+      "author": "Zarathusitra",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1CoSJzzEnC/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/260b72119ebe6d9553787d7a35b015aca5a7e0e3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Zarathusitra · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1ussjz5etn",
+  "title": "3ds移植 明星三缺一2002",
+  "originalTitle": "3ds移植 明星三缺一2002",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "迷雾ppp",
+  "summary": "B 站公开视频记录了《3ds移植 明星三缺一2002》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1USSJz5ETN",
+      "title": "3ds移植 明星三缺一2002",
+      "author": "迷雾ppp",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1USSJz5ETN/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/35b17a8bd4b1f272501a51cff3aa6c851d2964cc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "迷雾ppp · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

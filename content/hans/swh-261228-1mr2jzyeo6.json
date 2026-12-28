@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1mr2jzyeo6",
+  "title": "JOJO的奇妙冒险 幻影之血",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《JOJO的奇妙冒险 幻影之血》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1MR2jzYEo6",
+      "title": "PS2《JOJO的奇妙冒险 幻影之血》 汉化测试",
+      "author": "单细胞猫星人",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1MR2jzYEo6/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/97ffd8ff924608cff9944e3a0512fbc33e129f9a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "单细胞猫星人 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

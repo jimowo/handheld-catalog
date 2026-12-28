@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1xd2gzjeam",
+  "title": "脑叶公司移植手机版 含原版MOD整合中文版 PC安卓IOS三端可",
+  "originalTitle": "脑叶公司移植手机版 含原版MOD整合中文版 PC安卓IOS三端可",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "MOD游戏君主",
+  "summary": "B 站公开视频记录了《脑叶公司移植手机版 含原版MOD整合中文版 PC安卓IOS三端可》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xd2GzjEaM",
+      "title": "脑叶公司移植手机版 含原版MOD整合中文版 PC安卓IOS三端可玩 原生代码重写全机型优化适配附下载地址",
+      "author": "MOD游戏君主",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1xd2GzjEaM/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9d31b01b0cbeb76b8fecdc564e9b43eb2b523ad0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "MOD游戏君主 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

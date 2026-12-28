@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1yk2jzkenz",
+  "title": "爱丽丝 疯狂回归",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《爱丽丝 疯狂回归》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YK2jzKEnz",
+      "title": "XBOX360游戏《爱丽丝 疯狂回归》汉化版发布",
+      "author": "木下萌子",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1YK2jzKEnz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/56d0df3068cc4ab225d6b38b5b5f26206cb32574.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "木下萌子 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

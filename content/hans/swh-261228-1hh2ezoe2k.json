@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1hh2ezoe2k",
+  "title": "勇者斗恶龙8",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《勇者斗恶龙8》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Hh2EzoE2K",
+      "title": "PS2游戏《勇者斗恶龙8》美版汉化版60FPS+高清纹理，高清滤镜+反射边框滤镜效果演示",
+      "author": "白金丶星",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Hh2EzoE2K/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/55ac143abba15220c707e8e980da260a2cfbfaee.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白金丶星 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

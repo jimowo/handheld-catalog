@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-19g2ez3evg",
+  "title": "PSP GT赛车生涯模式1.2整合汉化放出，感谢世界最好的哈吉米",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP GT赛车生涯模式1.2整合汉化放出，感谢世界最好的哈吉米》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19g2Ez3EvG",
+      "title": "『游戏汉化』PSP GT赛车生涯模式1.2整合汉化放出，感谢世界最好的哈吉米",
+      "author": "武士道官方迫害真昼",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV19g2Ez3EvG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a8be3684373282947ea9e440a0342a444a6a7c58.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "武士道官方迫害真昼 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

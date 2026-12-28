@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv14j25zqeej",
+  "title": "东方妖妖梦民间4K重制版发布",
+  "originalTitle": "东方妖妖梦民间4K重制版发布",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "老P",
+  "summary": "B 站公开视频记录了《东方妖妖梦民间4K重制版发布》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14j25zQEEj",
+      "title": "东方妖妖梦民间4K重制版发布",
+      "author": "老P",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV14j25zQEEj/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2861bd6face8cff30387a63205b836a469222d48.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "老P · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

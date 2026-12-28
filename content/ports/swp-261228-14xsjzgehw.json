@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-14xsjzgehw",
+  "title": "刺客信条2",
+  "originalTitle": "刺客信条2",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "hsnd1234",
+  "summary": "B 站公开视频记录了《刺客信条2》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14XSJzGEHw",
+      "title": "PSV 居然跑起了《刺客信条2》！从经典片头到信仰之跃【移植开发中】",
+      "author": "hsnd1234",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV14XSJzGEHw/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4405e71c9de9b4cefe657277c7ab37a7b36b8458.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "hsnd1234 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

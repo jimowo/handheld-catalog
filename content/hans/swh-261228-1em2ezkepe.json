@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1em2ezkepe",
+  "title": "PS1 东京SHADOW",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1 东京SHADOW》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eM2EzkEPE",
+      "title": "【汉化游戏推荐】PS1 东京SHADOW 汉化发布中！真人解密游戏（BY:gymzatan）",
+      "author": "雪之舞神",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1eM2EzkEPE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3a9dcde32515f25eb11caaf5de4d56a9ef5d6a9e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "雪之舞神 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

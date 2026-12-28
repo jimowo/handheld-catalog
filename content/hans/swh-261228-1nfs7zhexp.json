@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1nfs7zhexp",
+  "title": "GPT-6.3 AI 汉化补丁发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GPT-6.3 AI 汉化补丁发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nfS7zhEXp",
+      "title": "【黑羊镇】GPT-6.3 AI 汉化补丁发布",
+      "author": "AOIUwU",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1nfS7zhEXp/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6081cef36ef179c571e50567003178441b0f56d6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "AOIUwU · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

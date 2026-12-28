@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1yvsjz9eqk",
+  "title": "豆芝麻海豹：元气小海豹",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《豆芝麻海豹：元气小海豹》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1YvSJz9EQK",
+      "title": "【3ds AI汉化】豆芝麻海豹：元气小海豹",
+      "author": "Dana_Jill",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1YvSJz9EQK/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/46dd1449394795a69df51c41e032a3ff7c840968.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Dana_Jill · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

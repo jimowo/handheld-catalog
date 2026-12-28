@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1twsjzvexv",
+  "title": "经典城都回归！九代随机、精灵跟随、道馆重战等自定玩法一次看～Po",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《经典城都回归！九代随机、精灵跟随、道馆重战等自定玩法一次看～Po》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1TWSjzvEXv",
+      "title": "【宝可梦心与魂】『最新汉化』经典城都回归！九代随机、精灵跟随、道馆重战等自定玩法一次看～Pokemon Heart & Soul",
+      "author": "小肉雞",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1TWSjzvEXv/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/9e503dff17e410e45d8bfe588a2caa259e627c18.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小肉雞 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

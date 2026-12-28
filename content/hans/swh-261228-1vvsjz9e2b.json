@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1vvsjz9e2b",
+  "title": "PS2 赛车游戏 街道战斗2连锁反应",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS2 赛车游戏 街道战斗2连锁反应》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vvSJz9E2b",
+      "title": "PS2 赛车游戏 街道战斗2连锁反应 汉化发布",
+      "author": "九亩稻",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1vvSJz9E2b/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3b59c719856b2b542531d087a904cefa768f901f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "九亩稻 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

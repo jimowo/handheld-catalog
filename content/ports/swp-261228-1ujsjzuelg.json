@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1ujsjzuelg",
+  "title": "PS3 山脊赛车7 PC移植版😎",
+  "originalTitle": "PS3 山脊赛车7 PC移植版😎",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "liutianDX",
+  "summary": "B 站公开视频记录了《PS3 山脊赛车7 PC移植版😎》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uJSjzuELG",
+      "title": "PS3 山脊赛车7 PC移植版😎",
+      "author": "liutianDX",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1uJSjzuELG/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/06a9777e0238c66af0feb2dba31c48cae9a4299d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "liutianDX · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

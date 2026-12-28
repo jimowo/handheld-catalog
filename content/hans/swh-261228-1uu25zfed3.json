@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1uu25zfed3",
+  "title": "PS3南梦宫光枪3合1日版 AI",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS3南梦宫光枪3合1日版 AI》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1uU25zfED3",
+      "title": "PS3南梦宫光枪3合1日版 AI汉化发布。（时间危机4，毁灭风暴 完毁袭击，海盗船）",
+      "author": "qq洋葱公主",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1uU25zfED3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/747647a3e3077d064b37ccf0138924c86c1a635c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "qq洋葱公主 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

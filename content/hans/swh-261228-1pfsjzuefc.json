@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1pfsjzuefc",
+  "title": "CLAMP游戏汉化系列-Chobits（人形电脑天使心） PS2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《CLAMP游戏汉化系列-Chobits（人形电脑天使心） PS2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PfSJzuEfC",
+      "title": "CLAMP游戏汉化系列-Chobits（人形电脑天使心） PS2-个人汉化",
+      "author": "瑞士峰",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1PfSJzuEfC/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/fb89e520526bf81edfe03f32dff07fbfec263504.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "瑞士峰 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

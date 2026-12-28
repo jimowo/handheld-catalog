@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1gz2ezueog",
+  "title": "switch美国末日移植版",
+  "originalTitle": "switch美国末日移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "高达未来",
+  "summary": "B 站公开视频记录了《switch美国末日移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gZ2EzuEoG",
+      "title": "switch美国末日移植版",
+      "author": "高达未来",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1gZ2EzuEoG/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cd544aa7125c8caa0b8f9be6d7c161427563d270.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "高达未来 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

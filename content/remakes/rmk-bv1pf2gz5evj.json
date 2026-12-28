@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1pf2gz5evj",
+  "title": "英雄无敌3开源3D版项目实录，这才是玩家要的英雄无敌高清版",
+  "originalTitle": "英雄无敌3开源3D版项目实录，这才是玩家要的英雄无敌高清版",
+  "kind": "开源重制/复刻",
+  "status": "已发布",
+  "creator": "Qing小妞",
+  "summary": "B 站公开视频记录了《英雄无敌3开源3D版项目实录，这才是玩家要的英雄无敌高清版》的开源重制/复刻实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Pf2Gz5EVj",
+      "title": "英雄无敌3开源3D版项目实录，这才是玩家要的英雄无敌高清版！",
+      "author": "Qing小妞",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Pf2Gz5EVj/",
+      "why": "开源重制/复刻实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6d25a4480621983bd9af1bff641a45c994128b16.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Qing小妞 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swh-261228-1dzs7zvecu",
+  "title": "白色相簿2终极整合版发布：动态立绘+汉化勘误+特典三合一，PC/",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《白色相簿2终极整合版发布：动态立绘+汉化勘误+特典三合一，PC/》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DzS7zVEcU",
+      "title": "白色相簿2终极整合版发布：动态立绘+汉化勘误+特典三合一，PC/Switch/macOS/安卓全平台上线！！",
+      "author": "冬雪誓言",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1DzS7zVEcU/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/580cf3eed96d19761315763b0562753ea3fc08ac.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "冬雪誓言 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

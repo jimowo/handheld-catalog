@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-11xsjzgee8",
+  "title": "时间旅行者",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《时间旅行者》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV11XSJzGEe8",
+      "title": "3DS《时间旅行者》汉化版发布",
+      "author": "pspの魂",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV11XSJzGEe8/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3286a81e86ffe0e7f8c0c938167a19d018c999fb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "pspの魂 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

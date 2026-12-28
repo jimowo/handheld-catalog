@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1ptslztemp",
+  "title": "安卓原生移植版生化奇兵2无限 启动器已汉化 设备为骁龙8elit",
+  "originalTitle": "安卓原生移植版生化奇兵2无限 启动器已汉化 设备为骁龙8elit",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "疑车無据",
+  "summary": "B 站公开视频记录了《安卓原生移植版生化奇兵2无限 启动器已汉化 设备为骁龙8elit》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PTSLztEMP",
+      "title": "安卓原生移植版生化奇兵2无限 启动器已汉化 设备为骁龙8elite 获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1PTSLztEMP/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4a99c4ef319646ac8bc2cf7a88e0493cdf487153.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1w82eztewz",
+  "title": "出租英雄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《出租英雄》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1W82EztEwz",
+      "title": "【MD汉化发布】《出租英雄》简体中文内测版 v4.3｜世嘉特摄喜剧ARPG×横版格斗！",
+      "author": "Deloo",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1W82EztEwz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/33c9d0ff158234a7b03f48c4ba787e44b2412753.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Deloo · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1ol2vzaem3",
+  "title": "PS2格斗：刀魂3/灵魂能力3汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS2格斗：刀魂3/灵魂能力3汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oL2VzaEM3",
+      "title": "PS2格斗：刀魂3/灵魂能力3汉化版",
+      "author": "侯京都",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1oL2VzaEM3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/30b5e2addef76923a2b77246230d0f3342536b53.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "侯京都 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

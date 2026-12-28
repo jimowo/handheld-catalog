@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1njcwzferf",
+  "title": "GBA魔兵传奇汉化版P7 熔岩祭坛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA魔兵传奇汉化版P7 熔岩祭坛》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nJCWzfErF",
+      "title": "GBA魔兵传奇汉化版P7 熔岩祭坛",
+      "author": "仔峰仔",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1nJCWzfErF/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d2616fcd2602bc4398b3bd6fdafbfa6b3038bf90.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "仔峰仔 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

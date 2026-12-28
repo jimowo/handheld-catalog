@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1dh2nzre4v",
+  "title": "Switch 2新消息：游戏分享功能升级 多款大作或移植",
+  "originalTitle": "Switch 2新消息：游戏分享功能升级 多款大作或移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "小白VER",
+  "summary": "B 站公开视频记录了《Switch 2新消息：游戏分享功能升级 多款大作或移植》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1DH2nzrE4v",
+      "title": "Switch 2新消息：游戏分享功能升级 多款大作或移植",
+      "author": "小白VER",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1DH2nzrE4v/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e1e744ebbb3da76f62022fccdaaf77eb363147cf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小白VER · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

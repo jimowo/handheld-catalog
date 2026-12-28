@@ -1,0 +1,35 @@
+{
+  "slug": "swh-261228-13d2jzkea7",
+  "title": "宝可梦绿宝石HD2D重制版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《宝可梦绿宝石HD2D重制版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS",
+    "GBA",
+    "Android"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV13D2jzKEa7",
+      "title": "安卓3DS《宝可梦绿宝石HD2D重制版》汉化游戏介绍：加入真实光影、景深模糊、动态天气、草木随风摆动等效果的GBA经典角色扮演游戏HD-2D风格重制版",
+      "author": "K说数码游戏推荐",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV13D2jzKEa7/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7951ed3d6cc3b1692f3dce7e2baaacc85ad9a559.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "K说数码游戏推荐 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

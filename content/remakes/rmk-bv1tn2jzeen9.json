@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1tn2jzeen9",
+  "title": "宝可梦绿宝石HD2D重制版",
+  "originalTitle": "宝可梦绿宝石HD2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "千三游戏推荐",
+  "summary": "B 站公开视频记录了《宝可梦绿宝石HD2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tN2JzeEn9",
+      "title": "安卓游戏《宝可梦绿宝石HD2D重制版》汉化版介绍：重制版以HD-2D风格重绘画面，加入真实光影、景深模糊、动态天气与草木随风摆动等效果，战斗背景也会相应虚化。",
+      "author": "千三游戏推荐",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1tN2JzeEn9/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d8a97d94d1c34d2f48a882212fc1a1a291430945.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "千三游戏推荐 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

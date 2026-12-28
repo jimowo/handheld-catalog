@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1d1sjzje6w",
+  "title": "安卓原生移植版生化危机3重制版 关于驱动问题 自行测试适合自己的",
+  "originalTitle": "安卓原生移植版生化危机3重制版 关于驱动问题 自行测试适合自己的",
+  "kind": "安卓原生移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "疑车無据",
+  "summary": "B 站公开视频记录了《安卓原生移植版生化危机3重制版 关于驱动问题 自行测试适合自己的》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1d1SjzJE6W",
+      "title": "安卓原生移植版生化危机3重制版 关于驱动问题 自行测试适合自己的 如果你也是和我同款处理器可以抄作业视频中有 获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1d1SjzJE6W/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/4101d7cb7c7e09e4c19056269dee44949e0f565d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

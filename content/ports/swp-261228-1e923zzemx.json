@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1e923zzemx",
+  "title": "新超级马里奥兄弟U（switch）（现已发布vita移植版）",
+  "originalTitle": "新超级马里奥兄弟U（switch）（现已发布vita移植版）",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Zarathusitra",
+  "summary": "B 站公开视频记录了《新超级马里奥兄弟U（switch）（现已发布vita移植版）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1e923zZEmX",
+      "title": "【民间移植】新超级马里奥兄弟U（switch）（现已发布vita移植版）",
+      "author": "Zarathusitra",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1e923zZEmX/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c1084048ba10b07cc6cefc70918ec02ec6f81acd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Zarathusitra · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

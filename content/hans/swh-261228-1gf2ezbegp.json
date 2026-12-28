@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1gf2ezbegp",
+  "title": "骑士传奇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《骑士传奇》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gf2EzBEGP",
+      "title": "【GB汉化】《骑士传奇》简体中文版 v2.7.0 发布！1992经典掌机骑士RPG，全5章润色+四式剑技",
+      "author": "Deloo",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1gf2EzBEGP/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/aa5c723c5da314a0559ddd142ffdb9a513f51bbd.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Deloo · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

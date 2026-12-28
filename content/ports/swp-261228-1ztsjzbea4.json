@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1ztsjzbea4",
+  "title": "女神异闻录3 Reload（移植早期演示）",
+  "originalTitle": "女神异闻录3 Reload（移植早期演示）",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Zarathusitra",
+  "summary": "B 站公开视频记录了《女神异闻录3 Reload（移植早期演示）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZtSJzbEa4",
+      "title": "【移植演示】女神异闻录3 Reload（移植早期演示）",
+      "author": "Zarathusitra",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1ZtSJzbEa4/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8cb910cd3ab7aefb2e1ced8bb971ed1ec129db04.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Zarathusitra · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1c82ezteex",
+  "title": "霜炎传",
+  "originalTitle": "霜炎传",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "游戏memory",
+  "summary": "B 站公开视频记录了《霜炎传》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1C82EztEEx",
+      "title": "用6.3astra重制了《霜炎传》",
+      "author": "游戏memory",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1C82EztEEx/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3f2c47c19fb8bbbebc2c7cb016c5b1d1b8628f61.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "游戏memory · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

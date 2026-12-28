@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1gm2jzmezz",
+  "title": "NDS汉化 爆丸战士DS",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS汉化 爆丸战士DS》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Gm2jzMEzZ",
+      "title": "NDS汉化 爆丸战士DS",
+      "author": "白猪天子",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Gm2jzMEzZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0e0d2f1be3f5eb340cf2f83d88bfaa3837196558.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

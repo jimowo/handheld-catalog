@@ -1,0 +1,35 @@
+{
+  "slug": "swh-261228-1fys5zdezl",
+  "title": "老掌机再战十年！PSP SFC 模拟器汉化特化版升级：8M 扩容",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《老掌机再战十年！PSP SFC 模拟器汉化特化版升级：8M 扩容》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV",
+    "PSP",
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1FYS5zDEZL",
+      "title": "老掌机再战十年！PSP SFC 模拟器汉化特化版升级：8M 扩容直跑 + 息屏待机（待测试） + 全中文选单【PSP/PSV 通用】",
+      "author": "SPACE0",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1FYS5zDEZL/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0323c9ea4dae15b278a3f6d2285200f3e14764c8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "SPACE0 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

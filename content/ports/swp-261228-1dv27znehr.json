@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1dv27znehr",
+  "title": "宝可梦POKOPIA 真3.0版 安卓移植",
+  "originalTitle": "宝可梦POKOPIA 真3.0版 安卓移植",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "一个人飘",
+  "summary": "B 站公开视频记录了《宝可梦POKOPIA 真3.0版 安卓移植》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Dv27zNEHr",
+      "title": "宝可梦POKOPIA 真3.0版 安卓移植",
+      "author": "一个人飘",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Dv27zNEHr/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/4e07690c95d80fdc54358bf15fb6c2759eba7a59.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一个人飘 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

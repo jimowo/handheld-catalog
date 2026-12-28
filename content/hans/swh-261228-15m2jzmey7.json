@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-15m2jzmey7",
+  "title": "nds汉化-决意 Ketsui Death Label",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《nds汉化-决意 Ketsui Death Label》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV15m2jzMEY7",
+      "title": "nds汉化-决意 Ketsui Death Label",
+      "author": "玩vr乒乓的汤姆",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV15m2jzMEY7/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/5461f4ec08ee54be1031dae6d4cf438c4bb0acfe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玩vr乒乓的汤姆 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

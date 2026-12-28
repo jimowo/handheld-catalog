@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1nt27zsegn",
+  "title": "模拟人生2 荒岛求生 The Sims 2 Castaway N",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《模拟人生2 荒岛求生 The Sims 2 Castaway N》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1NT27zsEGN",
+      "title": "[个人汉化分享] 模拟人生2 荒岛求生 The Sims 2 Castaway NDS",
+      "author": "洛轩lxz",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1NT27zsEGN/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/27171b5c337cf31ce385e2361bc1dd5966fcd267.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "洛轩lxz · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

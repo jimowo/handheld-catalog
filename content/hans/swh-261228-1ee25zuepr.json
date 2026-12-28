@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1ee25zuepr",
+  "title": "毁灭战士3modPhobos 阶段",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《毁灭战士3modPhobos 阶段》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ee25zuEPr",
+      "title": "毁灭战士3modPhobos 阶段汉化发布",
+      "author": "真红love的宝贝鱼",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Ee25zuEPr/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/816cb191da5b199c7543b48d82029437d9903e56.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "真红love的宝贝鱼 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

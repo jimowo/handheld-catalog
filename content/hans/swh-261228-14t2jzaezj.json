@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-14t2jzaezj",
+  "title": "汉化发布丨愤怒的魔法师 GOG版Rage of Mage",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《汉化发布丨愤怒的魔法师 GOG版Rage of Mage》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14T2JzAEzj",
+      "title": "汉化发布丨愤怒的魔法师 GOG版Rage of Mages【资源在简介】",
+      "author": "怀旧藏经阁",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV14T2JzAEzj/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/06835ab068f30d177b18dfcb72059289c21f7e41.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "怀旧藏经阁 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

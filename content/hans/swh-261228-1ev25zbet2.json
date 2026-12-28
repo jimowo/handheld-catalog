@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1ev25zbet2",
+  "title": "nds汉化-龙音刃2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《nds汉化-龙音刃2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Ev25zBET2",
+      "title": "nds汉化-龙音刃2",
+      "author": "玩vr乒乓的汤姆",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Ev25zBET2/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/3104a5f227e9b4b4b1236dfe8b67f133b3ed8a8b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玩vr乒乓的汤姆 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

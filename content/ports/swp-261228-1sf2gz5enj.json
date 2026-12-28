@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1sf2gz5enj",
+  "title": "红桃爱玩",
+  "originalTitle": "红桃爱玩",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "柠檬漫漫漫",
+  "summary": "B 站公开视频记录了《红桃爱玩》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sf2Gz5EnJ",
+      "title": "《红桃爱玩》火焰纹章万缕千丝完美移植版分享！手机电脑 #火焰纹章万缕千丝 #switch游戏 #switch2",
+      "author": "柠檬漫漫漫",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1sf2Gz5EnJ/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/411e7341925650094f3b7387c2d6d883c1a7bda6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "柠檬漫漫漫 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1j22ez2e7m",
+  "title": "PSP 战火兄弟连：登陆日 少见的战术二战射击 汉化中文",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP 战火兄弟连：登陆日 少见的战术二战射击 汉化中文》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1j22Ez2E7M",
+      "title": "PSP  战火兄弟连：登陆日  少见的战术二战射击  汉化中文",
+      "author": "汪平520",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1j22Ez2E7M/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/743bc4d4407dfe84daf39ab28567852c69abcfd0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "汪平520 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1e4slzceda",
+  "title": "AI汉化错误略多 巨影都市 PC汉化版 P2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《AI汉化错误略多 巨影都市 PC汉化版 P2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1e4SLzCEDa",
+      "title": "AI汉化错误略多  巨影都市 PC汉化版  P2",
+      "author": "最喜歡看貝倫吃癟",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1e4SLzCEDa/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/86c732ced1671a9ceb2ce42ac7873e20c61ae855.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "最喜歡看貝倫吃癟 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

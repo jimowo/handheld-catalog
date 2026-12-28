@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-18v2jzhe17",
+  "title": "更新了神奇蜘蛛侠2和忍者龙剑传2的，switch1移植游戏",
+  "originalTitle": "更新了神奇蜘蛛侠2和忍者龙剑传2的，switch1移植游戏",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "麻雀游戏社",
+  "summary": "B 站公开视频记录了《更新了神奇蜘蛛侠2和忍者龙剑传2的，switch1移植游戏》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18V2jzhE17",
+      "title": "更新了神奇蜘蛛侠2和忍者龙剑传2的，switch1移植游戏",
+      "author": "麻雀游戏社",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV18V2jzhE17/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8969a22233bce1b98fd0b959f7a5d494dcdbd4b7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "麻雀游戏社 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

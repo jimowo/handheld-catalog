@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1b223zye6u",
+  "title": "转生学园",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《转生学园》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1B223zYE6u",
+      "title": "PS2《转生学园》三部曲【幻苍录】【月光录】【幻光录】汉化版 v2.0 发布（+图片汉化）",
+      "author": "gymzatan",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1B223zYE6u/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/337273d3d5d3cb48df45cc374d9ac037f820bd21.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "gymzatan · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

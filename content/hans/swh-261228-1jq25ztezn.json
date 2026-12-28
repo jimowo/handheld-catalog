@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1jq25ztezn",
+  "title": "Apotris俄罗斯方块汉化版本分享，也许是最好的中文版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《Apotris俄罗斯方块汉化版本分享，也许是最好的中文版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jq25zTEZN",
+      "title": "Apotris俄罗斯方块汉化版本分享，也许是最好的中文版",
+      "author": "麦先生说",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1jq25zTEZN/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/37e4b622cf9e588b4be989e18cf0b137695574b7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "麦先生说 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

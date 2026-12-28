@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1d6s7zkerk",
+  "title": "元气骑士_H700移植",
+  "originalTitle": "元气骑士_H700移植",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "泰坦手机人",
+  "summary": "B 站公开视频记录了《元气骑士_H700移植》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1D6S7zkERk",
+      "title": "元气骑士_H700移植",
+      "author": "泰坦手机人",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1D6S7zkERk/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/38159cdc3b6cba8f407d53edca09538b298157ad.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "泰坦手机人 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

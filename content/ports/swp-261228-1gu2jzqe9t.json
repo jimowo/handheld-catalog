@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1gu2jzqe9t",
+  "title": "NS移植游戏 街头霸王4 PC汉化移植版，12.27更新",
+  "originalTitle": "NS移植游戏 街头霸王4 PC汉化移植版，12.27更新",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Yan小花童鞋",
+  "summary": "B 站公开视频记录了《NS移植游戏 街头霸王4 PC汉化移植版，12.27更新》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GU2jzqE9T",
+      "title": "NS移植游戏  街头霸王4 PC汉化移植版，12.27更新",
+      "author": "Yan小花童鞋",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1GU2jzqE9T/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/fe029c78d30094c605eb0c9de9a8d99e663d6393.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Yan小花童鞋 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

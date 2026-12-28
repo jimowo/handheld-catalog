@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1v12jzzeyd",
+  "title": "孔雀王",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《孔雀王》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1v12jzzEyD",
+      "title": "FC《孔雀王》简体中文大字版 v0.9 发布｜12×12 点阵汉化",
+      "author": "曲谱0",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1v12jzzEyD/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/01a262524bec248f46b2a7e8fc62dea7dd7f66b6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "曲谱0 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

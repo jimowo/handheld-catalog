@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261228-1jj27zee49",
+  "title": "东京SHADOW",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《东京SHADOW》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1",
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Jj27zEE49",
+      "title": "PS1/世嘉土星《东京SHADOW》汉化测试版 v1.0 发布（《女神转生》原作者西谷史作品）",
+      "author": "gymzatan",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Jj27zEE49/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/34f3d5ff4287010cbddc62892574eb1e69ae98cb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "gymzatan · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

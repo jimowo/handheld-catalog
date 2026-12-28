@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1yg2ez3exm",
+  "title": "光明力量Ⅱ",
+  "originalTitle": "光明力量Ⅱ",
+  "kind": "HD-2D/高清3D重制",
+  "status": "试玩版",
+  "creator": "霓虹回路",
+  "summary": "B 站公开视频记录了《光明力量Ⅱ》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Yg2Ez3Exm",
+      "title": "《光明力量Ⅱ》HD-2D 同人重制 V1.0｜两章十八战，重回格兰赛尔试玩发布！",
+      "author": "霓虹回路",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Yg2Ez3Exm/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/989cc537ac5d37aab6bc5526e16d05f7437bd73b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "霓虹回路 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

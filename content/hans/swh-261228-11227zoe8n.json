@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-11227zoe8n",
+  "title": "2026年12月汉化的PS游戏 ONI零-复活中文版 发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的PS游戏 ONI零-复活中文版 发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11227zoE8n",
+      "title": "【中文PS】2026年12月汉化的PS游戏 ONI零-复活中文版 发布",
+      "author": "全游360",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV11227zoE8n/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/64b020e6642fd51e61476d3088446e395a97d654.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

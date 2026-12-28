@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1ez2ezheps",
+  "title": "美国末日",
+  "originalTitle": "美国末日",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Switch2Game",
+  "summary": "B 站公开视频记录了《美国末日》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ez2EzHEpS",
+      "title": "Switch移植PS4神作《美国末日》！",
+      "author": "Switch2Game",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Ez2EzHEpS/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5c0adea38a8871e9e704e0d0f083d2f1c4901dc9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Switch2Game · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261228-1pds7zaevu",
+  "title": "PS1转PSP格式 幻想大陆战记 汉化免bios版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1转PSP格式 幻想大陆战记 汉化免bios版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP",
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pdS7zaEVu",
+      "title": "PS1转PSP格式 幻想大陆战记 汉化免bios版",
+      "author": "我迪迦在东北い",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1pdS7zaEVu/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/dde94b0550a53a63d53a5c92205f01690432888d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我迪迦在东北い · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

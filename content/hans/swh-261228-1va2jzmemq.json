@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1va2jzmemq",
+  "title": "既然汉化都有了，那肯定少不了斗气啦",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《既然汉化都有了，那肯定少不了斗气啦》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vA2jzMEmQ",
+      "title": "【PS3战国无双2HD】既然汉化都有了，那肯定少不了斗气啦",
+      "author": "村雨狸",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1vA2jzMEmQ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/376faf0b695e9caf01ec2651e72f526def18d341.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "村雨狸 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

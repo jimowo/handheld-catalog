@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1of2jzgezy",
+  "title": "nds汉化-美少女梦工厂4",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《nds汉化-美少女梦工厂4》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1oF2jzgEzY",
+      "title": "nds汉化-美少女梦工厂4",
+      "author": "玩vr乒乓的汤姆",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1oF2jzgEzY/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/0d5f1e436c8fbc9442565b02da5d5e055c296495.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玩vr乒乓的汤姆 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

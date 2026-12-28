@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-14j25zdera",
+  "title": "FC 红磨坊战记-梅尔维尔的火焰 汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《FC 红磨坊战记-梅尔维尔的火焰 汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14j25zDErA",
+      "title": "FC 红磨坊战记-梅尔维尔的火焰 汉化版免费发布",
+      "author": "九尾猫游戏解说",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV14j25zDErA/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/59e3b31ac293b84fd9a87b83c8303be1ec7fbb0e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "九尾猫游戏解说 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

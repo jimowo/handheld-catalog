@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1vn2ezyeki",
+  "title": "分享2026年PS2新汉化游戏：龙珠Z传奇。感谢汉化作者。有种感",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《分享2026年PS2新汉化游戏：龙珠Z传奇。感谢汉化作者。有种感》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vN2EzyEKi",
+      "title": "分享2026年PS2新汉化游戏：龙珠Z传奇。感谢汉化作者。有种感觉 这个游戏不好玩。",
+      "author": "什么都不会的傻强",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1vN2EzyEKi/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8ba130063c5f34cc6adc3b1165c31e55d9f71dcc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "什么都不会的傻强 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

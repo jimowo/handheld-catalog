@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1c12lzsevd",
+  "title": "3DS模拟器Azahar RF 097eb754f-vanill",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《3DS模拟器Azahar RF 097eb754f-vanill》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1C12LzSEVd",
+      "title": "3DS模拟器Azahar RF 097eb754f-vanilla更新了 已补全汉化 具体更新内容请看视频介绍获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1C12LzSEVd/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/80929e899a7b137fdd6afeb8587e63f9d6e49cc2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1wt2ezfeyv",
+  "title": "地牢围攻3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《地牢围攻3》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Wt2EzfEyV",
+      "title": "XBOX360游戏《地牢围攻3》日版 含TU DLC汉化版发布",
+      "author": "来你过来一下",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Wt2EzfEyV/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a2733e9570180d9ad26ab8c1058ca34574f389ce.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "来你过来一下 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

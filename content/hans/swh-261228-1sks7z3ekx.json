@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1sks7z3ekx",
+  "title": "PSP美版大字体汉化版（字体正常不分裂）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP美版大字体汉化版（字体正常不分裂）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SkS7z3EKx",
+      "title": "【血战唐人街】PSP美版大字体汉化版（字体正常不分裂）",
+      "author": "Tritoch",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1SkS7z3EKx/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7b234ad19b6c8b376699a18b51cebbe433eb5dbc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Tritoch · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

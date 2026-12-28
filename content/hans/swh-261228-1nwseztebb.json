@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1nwseztebb",
+  "title": "生化危机4(NGC) New 3DS移植",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《生化危机4(NGC) New 3DS移植》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1nwSEztEbB",
+      "title": "【美版汉化演示】生化危机4(NGC) New 3DS移植",
+      "author": "等璃籽",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1nwSEztEbB/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2cbd6255b932a19244bff5020fc09cbe8aaec391.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "等璃籽 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

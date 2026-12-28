@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1gwsjz7e2k",
+  "title": "NDS 纳米漂移2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS 纳米漂移2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1gwSJz7E2k",
+      "title": "【汉化游戏推荐】NDS 纳米漂移2  汉化发布中！（BY:花小米粥)",
+      "author": "雪之舞神",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1gwSJz7E2k/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2b96ad4064d8b49f02c688842bac039115005d8b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "雪之舞神 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

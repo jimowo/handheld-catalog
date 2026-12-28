@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1lhsbzeec3",
+  "title": "太空战士",
+  "originalTitle": "太空战士",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "肥斯001",
+  "summary": "B 站公开视频记录了《太空战士》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LhSbzEEC3",
+      "title": "《太空战士》里的第一座岛，从午后拍到天黑｜SAGA3 重制影像",
+      "author": "肥斯001",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1LhSbzEEC3/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/1d437d99e647d8186445150238ee8d06bd11bbdd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "肥斯001 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

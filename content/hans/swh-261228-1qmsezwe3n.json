@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1qmsezwe3n",
+  "title": "GBA汉化-蝎子王 埃及美艳少妇历险记",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA汉化-蝎子王 埃及美艳少妇历险记》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1qMSEzWE3n",
+      "title": "GBA汉化-蝎子王 埃及美艳少妇历险记",
+      "author": "白猪天子",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1qMSEzWE3n/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e4285a0dd812cb7c9b09ce1018b3a4bbefc32b64.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

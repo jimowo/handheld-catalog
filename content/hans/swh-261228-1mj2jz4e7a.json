@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1mj2jz4e7a",
+  "title": "宝可梦灵魂金v1.2.1 最新汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《宝可梦灵魂金v1.2.1 最新汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mJ2jz4E7A",
+      "title": "【汉化发布】宝可梦灵魂金v1.2.1 最新汉化版",
+      "author": "花木本无情",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1mJ2jz4E7A/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/05a4e28c7d4fee54f582b645ca406e52f753940f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "花木本无情 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

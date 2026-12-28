@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1qc2ez7etz",
+  "title": "吞食天地HD-2D 重制版",
+  "originalTitle": "吞食天地HD-2D 重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "我是一个猪88",
+  "summary": "B 站公开视频记录了《吞食天地HD-2D 重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1qc2Ez7ETZ",
+      "title": "吞食天地HD-2D 重制版｜爷青回！五虎上将全员登场，重温儿时的三国梦！",
+      "author": "我是一个猪88",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1qc2Ez7ETZ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/7bb914994e617db0597d0848b54a32694107cc74.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我是一个猪88 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

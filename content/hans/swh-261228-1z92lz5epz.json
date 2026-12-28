@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1z92lz5epz",
+  "title": "给NDS版加上了日语配音和剧情流程图！保留原版双屏体验",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《给NDS版加上了日语配音和剧情流程图！保留原版双屏体验》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1z92Lz5EPZ",
+      "title": "【极限脱出999】给NDS版加上了日语配音和剧情流程图！保留原版双屏体验",
+      "author": "参宿四の約束",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1z92Lz5EPZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/0dbde4ceac6fc647ce97bcb68494095fd0825232.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "参宿四の約束 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

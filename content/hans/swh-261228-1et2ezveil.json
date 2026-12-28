@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1et2ezveil",
+  "title": "GBA輪廻月姫V4 汉化测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《GBA輪廻月姫V4 汉化测试版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eT2EzVEiL",
+      "title": "GBA輪廻月姫V4 汉化测试版",
+      "author": "函南優一",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1eT2EzVEiL/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9fe0215548aeccd87d9613ce19cbfab0bd01f868.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "函南優一 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

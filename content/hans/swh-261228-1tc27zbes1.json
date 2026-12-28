@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1tc27zbes1",
+  "title": "小熊贝贝 CO汉化组 汉化版实测",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《小熊贝贝 CO汉化组 汉化版实测》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Tc27zbEs1",
+      "title": "小熊贝贝 CO汉化组 汉化版实测｜亲子共玩DS绘本，收拾玩具、做蛋糕、捉迷藏全体验",
+      "author": "NDS测试员",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Tc27zbEs1/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/2866f282a53f34160a55247a569f2aca9f6fc299.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NDS测试员 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1yp2jzqecw",
+  "title": "psv 潜行者 切尔诺贝利的阴影 移植版",
+  "originalTitle": "psv 潜行者 切尔诺贝利的阴影 移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "sjzh画",
+  "summary": "B 站公开视频记录了《psv 潜行者 切尔诺贝利的阴影 移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YP2jzqECW",
+      "title": "psv 潜行者 切尔诺贝利的阴影 移植版",
+      "author": "sjzh画",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1YP2jzqECW/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/15de44b4ebf3414ec78a0adeebfab9974edfce50.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "sjzh画 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

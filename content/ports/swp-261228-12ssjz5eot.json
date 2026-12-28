@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-12ssjz5eot",
+  "title": "求生之路2（现已发布）",
+  "originalTitle": "求生之路2（现已发布）",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Zarathusitra",
+  "summary": "B 站公开视频记录了《求生之路2（现已发布）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12SSJz5Eot",
+      "title": "【民间移植】求生之路2（现已发布）",
+      "author": "Zarathusitra",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV12SSJz5Eot/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/474e4fe2524b770e9c9160ab0eb94403fd465167.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Zarathusitra · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

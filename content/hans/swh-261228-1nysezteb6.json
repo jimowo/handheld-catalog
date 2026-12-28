@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1nysezteb6",
+  "title": "Remember11 PS2汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《Remember11 PS2汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1NYSEzTEB6",
+      "title": "Remember11 PS2汉化版",
+      "author": "greatzane",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1NYSEzTEB6/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5dfdd0247cf6382edb94dc18e4c9cb0e254ae3b5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "greatzane · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

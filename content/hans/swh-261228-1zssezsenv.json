@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1zssezsenv",
+  "title": "3DS游戏／世界传说梦境热斗汉化版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《3DS游戏／世界传说梦境热斗汉化版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1ZSSEzsEnV",
+      "title": "3DS游戏／世界传说梦境热斗汉化版",
+      "author": "莉琪雅-斯珀杜恩",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1ZSSEzsEnV/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/bfecd041dbb71ec843fdbce80af545ef7b95db60.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "莉琪雅-斯珀杜恩 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

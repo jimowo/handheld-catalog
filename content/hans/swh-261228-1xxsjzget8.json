@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1xxsjzget8",
+  "title": "极度恐慌2&极度恐慌3 PS3 美版汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《极度恐慌2&极度恐慌3 PS3 美版汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xXSJzGET8",
+      "title": "【汉化发布】极度恐慌2&极度恐慌3 PS3 美版汉化",
+      "author": "aliyata",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1xXSJzGET8/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/8a29742ffbf0b19f1a0a0f8046c2151a967dade9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "aliyata · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

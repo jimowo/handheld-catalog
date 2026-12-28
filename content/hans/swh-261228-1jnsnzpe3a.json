@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1jnsnzpe3a",
+  "title": "Rapala职业鲈钓赛",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《Rapala职业鲈钓赛》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1JNSnzPE3A",
+      "title": "NDS游戏《Rapala职业鲈钓赛》汉化发布",
+      "author": "我的门牙哟",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1JNSnzPE3A/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e4ffa6105810c99ebd97df3cf9697e7df80aa02e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我的门牙哟 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

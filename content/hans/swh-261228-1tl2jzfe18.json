@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1tl2jzfe18",
+  "title": "NonStories ～永恒的箱庭～Ai翻译+人工校对",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NonStories ～永恒的箱庭～Ai翻译+人工校对》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tL2jzFE18",
+      "title": "【汉化发布】NonStories ～永恒的箱庭～Ai翻译+人工校对",
+      "author": "哇恰",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1tL2jzFE18/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/03805d94a81bcf8e4622f762e044dac692961397.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "哇恰 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

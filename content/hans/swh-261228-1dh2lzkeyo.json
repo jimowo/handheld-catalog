@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1dh2lzkeyo",
+  "title": "超时空之钥",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《超时空之钥》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1dH2LzKEYo",
+      "title": "【PS1汉化发布】⏳ 时隔27年！经典JRPG神作《超时空之钥》中文版来了！0.98快捷菜单加速版更新！",
+      "author": "laguna2026",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1dH2LzKEYo/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/a05ea9f0655828eb2988c75d7b5633d7f339e383.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "laguna2026 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

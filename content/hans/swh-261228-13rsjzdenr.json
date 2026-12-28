@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-13rsjzdenr",
+  "title": "羅刹 -Alternative",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《羅刹 -Alternative》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13rSJzDENr",
+      "title": "【PS2汉化】《羅刹 -Alternative-》简体中文 AI 测试版发布",
+      "author": "意横",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV13rSJzDENr/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b2c07f550acf58ad2a9f75204962905e3017c8f0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "意横 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

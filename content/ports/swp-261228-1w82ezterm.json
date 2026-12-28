@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1w82ezterm",
+  "title": "你把什么东西搬到了3ds上？幸福家里蹲的养成方式3ds移植版",
+  "originalTitle": "你把什么东西搬到了3ds上？幸福家里蹲的养成方式3ds移植版",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "抱团取暖的胖子",
+  "summary": "B 站公开视频记录了《你把什么东西搬到了3ds上？幸福家里蹲的养成方式3ds移植版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1W82EztErm",
+      "title": "你把什么东西搬到了3ds上？幸福家里蹲的养成方式3ds移植版",
+      "author": "抱团取暖的胖子",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1W82EztErm/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8857ba8bd0853bf729ea668d0ad347f9e9921672.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "抱团取暖的胖子 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

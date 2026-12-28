@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1pb2jznepq",
+  "title": "吞食天地2",
+  "originalTitle": "吞食天地2",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "小王研游社",
+  "summary": "B 站公开视频记录了《吞食天地2》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1pb2jznEPQ",
+      "title": "安卓手游《吞食天地2》HD2D重制版，FC神作被大佬重制了，三国题材RPG经典！",
+      "author": "小王研游社",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1pb2jznEPQ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b4be3a5994f536de93e31132a86d48c03ec44473.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小王研游社 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

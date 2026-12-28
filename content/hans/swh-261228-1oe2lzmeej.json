@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1oe2lzmeej",
+  "title": "隐藏物体 神秘故事 Hidden Objects Mystery",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《隐藏物体 神秘故事 Hidden Objects Mystery》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1oE2LzMEEj",
+      "title": "[个人汉化分享] 隐藏物体 神秘故事 Hidden Objects Mystery Story NDS",
+      "author": "洛轩lxz",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1oE2LzMEEj/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3e5ce6f53eeb4a4ea08d734318fbd3a8fe781390.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "洛轩lxz · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1se25zje59",
+  "title": "宇宙坦克",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《宇宙坦克》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sE25zJE59",
+      "title": "【GB汉化】《宇宙坦克》简体中文版 v1.7 发布！新增2D/3D实时地图，1990经典三视角科幻神作",
+      "author": "Deloo",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1sE25zJE59/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/df5e2a40c2d30144f2255e1c21a18a0ca6d268de.png"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Deloo · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

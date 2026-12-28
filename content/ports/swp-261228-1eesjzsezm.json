@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1eesjzsezm",
+  "title": "弱于Switch2的A17Pro，云飞挑战移植Switch2的3",
+  "originalTitle": "弱于Switch2的A17Pro，云飞挑战移植Switch2的3",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "彼咔丘",
+  "summary": "B 站公开视频记录了《弱于Switch2的A17Pro，云飞挑战移植Switch2的3》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eeSJzsEzm",
+      "title": "【极客湾】弱于Switch2的A17Pro，云飞挑战移植Switch2的3A游戏，之后项目会开源",
+      "author": "彼咔丘",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1eeSJzsEzm/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ddd34c8a3f5ccd0960cc420416f221a711e0c38b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "彼咔丘 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

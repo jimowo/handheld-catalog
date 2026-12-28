@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1musjzrejg",
+  "title": "switch移植xbox360忍者龙剑传2中文版，包含全服装存档",
+  "originalTitle": "switch移植xbox360忍者龙剑传2中文版，包含全服装存档",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "西兰花VS鸡胸肉",
+  "summary": "B 站公开视频记录了《switch移植xbox360忍者龙剑传2中文版，包含全服装存档》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1muSJzrEJG",
+      "title": "switch移植xbox360忍者龙剑传2中文版，包含全服装存档可直接开超忍",
+      "author": "西兰花VS鸡胸肉",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1muSJzrEJG/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/eda2767ec98a7175db4c6c3bd973b75b348ef134.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "西兰花VS鸡胸肉 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

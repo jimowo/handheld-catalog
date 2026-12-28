@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1pm2jzae4q",
+  "title": "开源掌机秒变mp3！第三方音乐播放器folia成功移植rg34x",
+  "originalTitle": "开源掌机秒变mp3！第三方音乐播放器folia成功移植rg34x",
+  "kind": "PortMaster 移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "成康233",
+  "summary": "B 站公开视频记录了《开源掌机秒变mp3！第三方音乐播放器folia成功移植rg34x》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PortMaster"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PM2JzaE4Q",
+      "title": "开源掌机秒变mp3！第三方音乐播放器folia成功移植rg34xxsp",
+      "author": "成康233",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1PM2JzaE4Q/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/d347756795942a10eb64516b9f718a63fc8786fc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "成康233 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

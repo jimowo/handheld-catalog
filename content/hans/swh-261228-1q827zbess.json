@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1q827zbess",
+  "title": "生化危机5 黄金版 Xbox 360 汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《生化危机5 黄金版 Xbox 360 汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Q827zBEsS",
+      "title": "【汉化发布】生化危机5 黄金版 Xbox 360 汉化",
+      "author": "aliyata",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Q827zBEsS/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1cd917dbba15f7eec9251f2eba706ed893aba889.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "aliyata · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

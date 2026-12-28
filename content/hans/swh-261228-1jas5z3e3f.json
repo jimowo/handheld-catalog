@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1jas5z3e3f",
+  "title": "侦探神宫寺三郎 白影的少女，中文攻略+游戏测评发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《侦探神宫寺三郎 白影的少女，中文攻略+游戏测评发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jAS5z3E3f",
+      "title": "【GBA汉化】侦探神宫寺三郎 白影的少女，中文攻略+游戏测评发布",
+      "author": "围炉Go官方",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1jAS5z3E3f/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/2682c9aed3a904f7018144373b6c140ab52816f0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "围炉Go官方 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

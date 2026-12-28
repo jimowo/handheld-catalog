@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1vv2hzqebg",
+  "title": "psv游戏 高达破坏者",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《psv游戏 高达破坏者》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Vv2HzQEBG",
+      "title": "psv游戏 高达破坏者 汉化版发布",
+      "author": "刮痧超人008",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Vv2HzQEBG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/489e0e41eed6765ebf40c69100aa5c5c290c261e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "刮痧超人008 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

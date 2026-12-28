@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1nh25z3esu",
+  "title": "FC怪物制造者以及GB怪物制造者2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《FC怪物制造者以及GB怪物制造者2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nh25z3EsU",
+      "title": "FC怪物制造者以及GB怪物制造者2汉化发布",
+      "author": "DG小火",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1nh25z3EsU/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/223c6cd0575b15e812151118ec33bda5ffb374c9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "DG小火 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

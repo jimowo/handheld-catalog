@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1mssezkeaa",
+  "title": "吞食天地Ⅱ",
+  "originalTitle": "吞食天地Ⅱ",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "小洋葱IBILI",
+  "summary": "B 站公开视频记录了《吞食天地Ⅱ》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1MsSEzkEaa",
+      "title": "《吞食天地Ⅱ》HD-2D重制｜从徐州到洛阳，曹操、吕布、张鲁、刘璋、司马懿，你最怕哪一战？",
+      "author": "小洋葱IBILI",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1MsSEzkEaa/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a5e68b7ff3cf436680e9e54c5ac9d3433fb51a6e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小洋葱IBILI · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

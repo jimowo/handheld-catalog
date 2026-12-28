@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1musjzreh1",
+  "title": "NDS 家庭教师Hitman Reborn! DS 开炎指环争夺",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《NDS 家庭教师Hitman Reborn! DS 开炎指环争夺》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1muSJzrEH1",
+      "title": "【汉化发布】 NDS 家庭教师Hitman Reborn! DS 开炎指环争夺战！",
+      "author": "灰之格雷君",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1muSJzrEH1/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5323a0247f60c33d03417ea7a91ff0e183df1d1a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "灰之格雷君 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}
