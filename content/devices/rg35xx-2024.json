@@ -1,0 +1,22 @@
+{
+  "slug": "rg35xx-2024",
+  "name": "RG35XX 2024",
+  "brand": "Anbernic",
+  "group": "opensource",
+  "os": [
+    "Linux"
+  ],
+  "systems": [
+    "muOS",
+    "Knulli"
+  ],
+  "dualScreen": false,
+  "chip": "H700",
+  "ram": "1.0GB",
+  "display": "640x480",
+  "summary": "RG35XX 2024 采用 H700 芯片和 3.5 英寸 IPS 屏幕，支持 muOS 和 Knulli。下载系统镜像时请选 2024 版。",
+  "notes": [
+    "这款机型没有内置 Wi-Fi。使用 muOS 或 Knulli 联网时，需要接入系统支持的 USB 无线网卡。",
+    "muOS 默认关闭这款机型的网络功能，接入网卡后需在系统设置中启用网络。"
+  ]
+}
