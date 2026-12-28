@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-17ksezre8z",
+  "title": "大航海时代4 官方安卓 汉化测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《大航海时代4 官方安卓 汉化测试版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17KSEzRE8z",
+      "title": "【发布】大航海时代4 官方安卓 汉化测试版",
+      "author": "Dirk童",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV17KSEzRE8z/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f61db246e244a6c589a909880d8258f8d463b6d1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Dirk童 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

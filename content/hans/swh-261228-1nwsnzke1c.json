@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1nwsnzke1c",
+  "title": "爱丽丝 疯狂回归",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《爱丽丝 疯狂回归》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1nwSnzKE1C",
+      "title": "PS3游戏《爱丽丝 疯狂回归》汉化版发布",
+      "author": "木下萌子",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1nwSnzKE1C/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/65a4ecb02c9513df1c5b00328c8b3e4edf0d53a8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "木下萌子 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

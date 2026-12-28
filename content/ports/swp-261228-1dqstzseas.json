@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1dqstzseas",
+  "title": "12月最新 宝可梦朱紫手机移植版免编译直接运行",
+  "originalTitle": "12月最新 宝可梦朱紫手机移植版免编译直接运行",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "宝可梦朱紫11",
+  "summary": "B 站公开视频记录了《12月最新 宝可梦朱紫手机移植版免编译直接运行》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1dQSTzsEAS",
+      "title": "12月最新 宝可梦朱紫手机移植版免编译直接运行 #宝可梦朱紫 #switch游戏 #移植手游",
+      "author": "宝可梦朱紫11",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1dQSTzsEAS/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/dc3f45567368400c704cc52998af7faf0363e3ff.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "宝可梦朱紫11 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

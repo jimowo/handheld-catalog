@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1lhs3zaeae",
+  "title": "英雄传说：海之槛歌",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《英雄传说：海之槛歌》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LHS3zaEAe",
+      "title": "【PSP汉化完结】卡卡布三部曲大圆满！PSP版《英雄传说：海之槛歌》官中精翻移植名词统一完整中文汉化版发布",
+      "author": "苏沫不爱早起",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1LHS3zaEAe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/8a5f4d7bef9b33f0d614c042f4f588fc21a94c24.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "苏沫不爱早起 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

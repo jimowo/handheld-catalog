@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-171stzbehn",
+  "title": "psp游戏 霹雳小组：自由目标",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《psp游戏 霹雳小组：自由目标》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV171STzbEHn",
+      "title": "psp游戏 霹雳小组：自由目标   汉化版发布",
+      "author": "刮痧超人008",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV171STzbEHn/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/39b0f052f431a77ce332a8c20ec9e3aee0b60488.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "刮痧超人008 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

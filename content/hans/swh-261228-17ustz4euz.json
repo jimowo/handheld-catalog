@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-17ustz4euz",
+  "title": "Love Maniac，但是Aqua",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《Love Maniac，但是Aqua》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17USTz4EuZ",
+      "title": "【汉化发布】Love Maniac，但是Aqua",
+      "author": "歌漓",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV17USTz4EuZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e7ca8792068229e76179fcbc223a38c03b6f5c48.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "歌漓 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1ohsgzveoe",
+  "title": "3DS还能再战十年！节奏医生3DS测试移植版展示",
+  "originalTitle": "3DS还能再战十年！节奏医生3DS测试移植版展示",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "我是大不拿拿哦",
+  "summary": "B 站公开视频记录了《3DS还能再战十年！节奏医生3DS测试移植版展示》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1ohSgzvEoE",
+      "title": "3DS还能再战十年！节奏医生3DS测试移植版展示",
+      "author": "我是大不拿拿哦",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1ohSgzvEoE/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/129f7b1e0021b6d4e1dfa41f1cfb7c438da7bb95.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "我是大不拿拿哦 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1nd2gzjegv",
+  "title": "CDi 林克-邪恶之颜 塞尔达-加美隆之杖 PC重编译版/PC移",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《CDi 林克-邪恶之颜 塞尔达-加美隆之杖 PC重编译版/PC移》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Nd2GzjEGV",
+      "title": "CDi 林克-邪恶之颜 塞尔达-加美隆之杖 PC重编译版/PC移植版 汉化发布",
+      "author": "吾知明",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Nd2GzjEGV/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/355062b42e3dec75650f393e7f424d87d3b43f08.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "吾知明 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

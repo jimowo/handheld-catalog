@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1nd2gzjelu",
+  "title": "歌舞伎洛克斯",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《歌舞伎洛克斯》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Nd2GzjELU",
+      "title": "【SFC冷门神作】1994年就能五线谱自己作曲？《歌舞伎洛克斯》简中R008：八版排雷全纪录+十分钟玩法深度解析",
+      "author": "SPACE0",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Nd2GzjELU/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/eb7feecaf5d1fc2b9cb00f7bedff1e0a1d9aaa75.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "SPACE0 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

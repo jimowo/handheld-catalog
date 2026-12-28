@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1oa2wzhenv",
+  "title": "Switch的移植游戏每天更新，再也不用到处找移植的游戏了",
+  "originalTitle": "Switch的移植游戏每天更新，再也不用到处找移植的游戏了",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "时光好游",
+  "summary": "B 站公开视频记录了《Switch的移植游戏每天更新，再也不用到处找移植的游戏了》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oa2WzhENV",
+      "title": "Switch的移植游戏每天更新，再也不用到处找移植的游戏了",
+      "author": "时光好游",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1oa2WzhENV/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/46e1fe200e31c1114e0b35c21fd12fdf9678544e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "时光好游 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

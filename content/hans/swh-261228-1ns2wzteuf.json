@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1ns2wzteuf",
+  "title": "红星",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《红星》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ns2WzTEuF",
+      "title": "【PS2汉化】《红星》（‌2007年4月23日--汉化2026年12月25日）",
+      "author": "小哈的怀旧游戏",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1ns2WzTEuF/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d9e79c67bd036344ed4c43ed97ef5308f17e2781.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小哈的怀旧游戏 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

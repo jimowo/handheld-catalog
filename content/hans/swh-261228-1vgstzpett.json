@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1vgstzpett",
+  "title": "罪恶装备XX AC加强版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《罪恶装备XX AC加强版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vgSTzpETt",
+      "title": "【PS2汉化】《罪恶装备XX AC加强版》（‌2008年3月27日--汉化2026年12月‌23日）",
+      "author": "小哈的怀旧游戏",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1vgSTzpETt/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b91b05c15b8935e1dc451335d2b456fd3505fef1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "小哈的怀旧游戏 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

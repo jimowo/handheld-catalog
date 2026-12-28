@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-18cu1zne8k",
+  "title": "请查收你的圣诞礼物！ 完全",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《请查收你的圣诞礼物！ 完全》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18CU1znE8K",
+      "title": "请查收你的圣诞礼物！【PS2】【生化危机爆发】完全汉化版发布",
+      "author": "OMEGA_草薙",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV18CU1znE8K/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6a163c2d580f9cbc7fd0fb05b380b7164d038b2d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "OMEGA_草薙 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

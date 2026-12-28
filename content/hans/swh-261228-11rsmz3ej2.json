@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-11rsmz3ej2",
+  "title": "ps2汉化-红星",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《ps2汉化-红星》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11RSMz3EJ2",
+      "title": "ps2汉化-红星",
+      "author": "玩vr乒乓的汤姆",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV11RSMz3EJ2/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/740e31ca730d9e573bfdb18be5eaac73206cf604.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玩vr乒乓的汤姆 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

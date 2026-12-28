@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1vlsuzoe5u",
+  "title": "变形金刚3：月黑之时的switch1的移植版本游戏",
+  "originalTitle": "变形金刚3：月黑之时的switch1的移植版本游戏",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "麻雀游戏社",
+  "summary": "B 站公开视频记录了《变形金刚3：月黑之时的switch1的移植版本游戏》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vLSuzoE5U",
+      "title": "变形金刚3：月黑之时的switch1的移植版本游戏",
+      "author": "麻雀游戏社",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1vLSuzoE5U/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/5958205e9a7ef1e300177ccf74da6a7105bdb420.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "麻雀游戏社 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1ui2lzdeun",
+  "title": "2026 黑暗王国",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026 黑暗王国》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ui2LzdEun",
+      "title": "2026 【SFC汉化】 黑暗王国汉化发布 冷门RPG",
+      "author": "雄霸的三分归元气",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Ui2LzdEun/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/42f31a11c407241d17b718a5d5e3cebc896e6eaf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "雄霸的三分归元气 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

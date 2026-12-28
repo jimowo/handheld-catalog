@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-186s7zkehz",
+  "title": "魔天的创灭",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《魔天的创灭》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV186S7zkEHZ",
+      "title": "MD《魔天的创灭》日版汉化发布",
+      "author": "白光向日葵",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV186S7zkEHZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c61443ae02c0f96c9563fdeb5535a84996eae9a1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白光向日葵 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

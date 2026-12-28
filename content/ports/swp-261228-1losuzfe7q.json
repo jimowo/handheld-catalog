@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1losuzfe7q",
+  "title": "超凡蜘蛛侠",
+  "originalTitle": "超凡蜘蛛侠",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "媛神NS游戏站",
+  "summary": "B 站公开视频记录了《超凡蜘蛛侠》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LoSuzfE7q",
+      "title": "Switch1《超凡蜘蛛侠》移植版运行测试",
+      "author": "媛神NS游戏站",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1LoSuzfE7q/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/01e864996de619bd7ec9947ee04de2dfa75ca0dc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "媛神NS游戏站 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

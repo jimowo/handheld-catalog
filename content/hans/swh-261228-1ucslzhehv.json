@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1ucslzhehv",
+  "title": "PSP 赛车游戏 超级房车赛2",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP 赛车游戏 超级房车赛2》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1UcSLzhEHv",
+      "title": "PSP 赛车游戏 超级房车赛2 汉化发布",
+      "author": "九亩稻",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1UcSLzhEHv/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/ff2834f10780d42197051381cfc8c718d3035c86.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "九亩稻 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

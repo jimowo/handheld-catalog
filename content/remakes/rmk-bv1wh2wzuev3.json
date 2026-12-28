@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1wh2wzuev3",
+  "title": "火影忍者",
+  "originalTitle": "火影忍者",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "沫子游戏解说",
+  "summary": "B 站公开视频记录了《火影忍者》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wH2WzuEV3",
+      "title": "《火影忍者》HD-2D重制 安卓与iOS版实机演示鸣人技能",
+      "author": "沫子游戏解说",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1wH2WzuEV3/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c210db441534c46069877b651d2ef69c5d78da7c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "沫子游戏解说 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

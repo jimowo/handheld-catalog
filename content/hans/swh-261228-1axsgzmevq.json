@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1axsgzmevq",
+  "title": "PSP 赛车游戏 争分夺秒",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP 赛车游戏 争分夺秒》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1AxSGzmEVQ",
+      "title": "PSP 赛车游戏 争分夺秒 汉化发布",
+      "author": "九亩稻",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1AxSGzmEVQ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/648e57a46350d41d187a5160814e68019af5ce45.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "九亩稻 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1rds7zaeoe",
+  "title": "荣誉勋章（1999）地下抵抗（2000）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《荣誉勋章（1999）地下抵抗（2000）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rdS7zaEoE",
+      "title": "【汉化发布】荣誉勋章（1999）地下抵抗（2000）|  有教育意义的FPS~",
+      "author": "阿Kidding-",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1rdS7zaEoE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/53ad716cf8a006d400e2ad5d67241cc21379d6fe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "阿Kidding- · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

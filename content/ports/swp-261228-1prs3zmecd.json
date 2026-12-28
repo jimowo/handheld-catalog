@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1prs3zmecd",
+  "title": "最后生还者",
+  "originalTitle": "最后生还者",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "唐玩数码",
+  "summary": "B 站公开视频记录了《最后生还者》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1prS3zmECd",
+      "title": "什么《最后生还者》移植PSV？？？",
+      "author": "唐玩数码",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1prS3zmECd/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/beba1bc725fd56aea0b0d5ce8e84974875db52bf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "唐玩数码 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

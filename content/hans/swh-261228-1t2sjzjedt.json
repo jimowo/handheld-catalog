@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1t2sjzjedt",
+  "title": "PS1 超級英雄作戰 戴達爾的野望",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PS1 超級英雄作戰 戴達爾的野望》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1t2SJzjEDt",
+      "title": "【汉化游戏推荐】PS1  超級英雄作戰 戴達爾的野望 汉化发布中！（by:She39站在月球上）",
+      "author": "雪之舞神",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1t2SJzjEDt/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/796011356ad8ef2ff6db790acfd105e3252db123.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "雪之舞神 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

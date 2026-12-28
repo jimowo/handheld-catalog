@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1fusuznepz",
+  "title": "热血足球联盟HD2D重制版",
+  "originalTitle": "热血足球联盟HD2D重制版",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "霸者一方",
+  "summary": "B 站公开视频记录了《热血足球联盟HD2D重制版》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1fUSuzNEPZ",
+      "title": "【下载】手机版《热血足球联盟HD2D重制版》又一款非常不错的 热血足球 重制版游戏。当年FC上最喜欢 热血系列 游戏了。",
+      "author": "霸者一方",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1fUSuzNEPZ/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/48a0973a2a67818030443e03927a81c681fe80b4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "霸者一方 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1h2s3z5ebs",
+  "title": "棋魂平安幻想异闻录",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《棋魂平安幻想异闻录》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1H2S3z5EBS",
+      "title": "【汉化发布】ps1《棋魂平安幻想异闻录》完全汉化。小光穿越千年，与佐为重逢！技能围棋 斩妖除魔！",
+      "author": "裂石响惊弦",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1H2S3z5EBS/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/042468625ecb0e9efe27783137a54d43bee82ed0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "裂石响惊弦 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

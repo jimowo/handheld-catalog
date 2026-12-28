@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1kl2wzvehs",
+  "title": "Switch 移植游戏 美国末日 最后生还者",
+  "originalTitle": "Switch 移植游戏 美国末日 最后生还者",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "摩的司机老李",
+  "summary": "B 站公开视频记录了《Switch 移植游戏 美国末日 最后生还者》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1KL2WzVEHs",
+      "title": "Switch 移植游戏  美国末日 最后生还者",
+      "author": "摩的司机老李",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1KL2WzVEHs/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d58cef800169620117eb96ae05e13832f3e4d50e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "摩的司机老李 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1jzsaztech",
+  "title": "阿蕾莎3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《阿蕾莎3》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1jZSaztEcH",
+      "title": "【圣诞汉化第一弹】日野晃博的早期导演作品：《阿蕾莎3》汉化发布",
+      "author": "罗伊sd",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1jZSaztEcH/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/cffcdedaaa8e22a9e2e2712afd395c07c29dfda7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "罗伊sd · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

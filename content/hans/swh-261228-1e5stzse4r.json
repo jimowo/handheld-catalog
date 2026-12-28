@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1e5stzse4r",
+  "title": "月影之锁狂烂休止符",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《月影之锁狂烂休止符》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1e5STzSE4R",
+      "title": "PSP《月影之锁狂烂休止符》汉化预览",
+      "author": "白希洛的冒险笔记",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1e5STzSE4R/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/caabfd3e06c24d54f5a446dc51013e03d7277abb.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白希洛的冒险笔记 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

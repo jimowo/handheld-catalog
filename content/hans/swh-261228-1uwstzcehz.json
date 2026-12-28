@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1uwstzcehz",
+  "title": "GBA版月姬 V0.97",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《GBA版月姬 V0.97》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1UWSTzCEhZ",
+      "title": "【汉化发布】GBA版月姬 V0.97",
+      "author": "是渲酱啊",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1UWSTzCEhZ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7e0ec482164d6ac4233f732f6bd1810c83e8e538.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "是渲酱啊 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-12kslzyec8",
+  "title": "四款宝可梦游戏手机移植版运行测试 宝可梦Switch移植手游推荐",
+  "originalTitle": "四款宝可梦游戏手机移植版运行测试 宝可梦Switch移植手游推荐",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "宝可梦朱紫11",
+  "summary": "B 站公开视频记录了《四款宝可梦游戏手机移植版运行测试 宝可梦Switch移植手游推荐》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12kSLzYEC8",
+      "title": "四款宝可梦游戏手机移植版运行测试 宝可梦Switch移植手游推荐",
+      "author": "宝可梦朱紫11",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV12kSLzYEC8/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/15fa28a4a8258af198748c8fcf544b805bbfecd0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "宝可梦朱紫11 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

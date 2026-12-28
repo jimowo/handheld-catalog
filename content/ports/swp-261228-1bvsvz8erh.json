@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1bvsvz8erh",
+  "title": "Switch移植版 孤胆枪手中文版发布",
+  "originalTitle": "Switch移植版 孤胆枪手中文版发布",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "一个没有人看的UP主",
+  "summary": "B 站公开视频记录了《Switch移植版 孤胆枪手中文版发布》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bvSVz8ERH",
+      "title": "Switch移植版 孤胆枪手中文版发布",
+      "author": "一个没有人看的UP主",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1bvSVz8ERH/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a126b27643b0760c4c98858b0788c5a17fa6107a.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "一个没有人看的UP主 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

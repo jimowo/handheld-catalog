@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1axsgzme4l",
+  "title": "恋与魔法的茶会 体验版 v0.1.10 发布了～卷心菜社新作 魔",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《恋与魔法的茶会 体验版 v0.1.10 发布了～卷心菜社新作 魔》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1AxSGzmE4L",
+      "title": "【白花玉树AI汉化】恋与魔法的茶会 体验版 v0.1.10 发布了～卷心菜社新作 魔法茶会 白玉原画",
+      "author": "博博的感觉",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1AxSGzmE4L/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3691c50aafa387b683c6fd7a726517a152e2add0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "博博的感觉 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1yz2wzoenw",
+  "title": "无尽的未知",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《无尽的未知》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Yz2WzoEnW",
+      "title": "【白甲工坊汉化正式版】Xbox 360《无尽的未知》日版双碟｜日语原声·简体中文最终版",
+      "author": "逆华君",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Yz2WzoEnW/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9f32b57ce028350b16a773dd9e621900d28c9026.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "逆华君 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1jds3zre9k",
+  "title": "BLEACH 三度幻影OP:生物股长-残り风 (残风)",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《BLEACH 三度幻影OP:生物股长-残り风 (残风)》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JDS3zrE9K",
+      "title": "【汉化】BLEACH 三度幻影OP:生物股长-残り风 (残风)",
+      "author": "A_Adam_Lee",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1JDS3zrE9K/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/aa0d66ed766a40049ce9ef0448d448a17786da09.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "A_Adam_Lee · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

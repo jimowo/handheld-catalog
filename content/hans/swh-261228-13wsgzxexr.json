@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-13wsgzxexr",
+  "title": "洛克人Z3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《洛克人Z3》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV13wSgzxExR",
+      "title": "《洛克人Z3》翻译过于奇葩的汉化版",
+      "author": "久世零卡",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV13wSgzxExR/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/3c9fe9b18580c09ad2f9543ce1c78cf19af95073.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "久世零卡 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

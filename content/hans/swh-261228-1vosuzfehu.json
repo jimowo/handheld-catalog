@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1vosuzfehu",
+  "title": "花生汉化版已经升级到上游",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《花生汉化版已经升级到上游》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1voSuzfEhu",
+      "title": "花生汉化版已经升级到上游正式发布的 0.2.3",
+      "author": "分之二",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1voSuzfEhu/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/3e0ab1e9be19cde5d3c9d38f174f185622e7b4a3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "分之二 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

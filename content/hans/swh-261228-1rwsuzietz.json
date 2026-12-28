@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1rwsuzietz",
+  "title": "英雄传说：白发魔女",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《英雄传说：白发魔女》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1rwSuziEtz",
+      "title": "【PSP汉化】《英雄传说：白发魔女》（白之魔女）官中精翻移植名词统一汉化版发布！实机/PPSSPP通用",
+      "author": "苏沫不爱早起",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1rwSuziEtz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/fefc25de9227538f4cfe9ff5d1f5ca838764819b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "苏沫不爱早起 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1yws3zferb",
+  "title": "2026年12月汉化的PS游戏 风云悟空忍传中文版 发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《2026年12月汉化的PS游戏 风云悟空忍传中文版 发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YWS3zFERB",
+      "title": "【中文PS】2026年12月汉化的PS游戏 风云悟空忍传中文版 发布",
+      "author": "全游360",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1YWS3zFERB/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f9481980b7f80bec73b1f68122513866807e4c6f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "全游360 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

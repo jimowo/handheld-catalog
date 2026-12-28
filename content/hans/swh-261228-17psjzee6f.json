@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-17psjzee6f",
+  "title": "洛克人zero1oz计划",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《洛克人zero1oz计划》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17PSjzEE6F",
+      "title": "洛克人zero1oz计划汉化版发布",
+      "author": "桀洛丨",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV17PSjzEE6F/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f8f4f6bcb14486fc741496e4ac10b0c639f90835.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "桀洛丨 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

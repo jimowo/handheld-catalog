@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1a7stzme7m",
+  "title": "经典重置复刻",
+  "originalTitle": "经典重置复刻",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "活泼的毋景仏hzzk",
+  "summary": "B 站公开视频记录了《经典重置复刻》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1a7STzmE7m",
+      "title": "【黄金太阳HD-2D重制版】经典重置复刻!",
+      "author": "活泼的毋景仏hzzk",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1a7STzmE7m/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/58a25cc728f5f31bc14fc78d5a529b2f86ed3f26.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "活泼的毋景仏hzzk · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

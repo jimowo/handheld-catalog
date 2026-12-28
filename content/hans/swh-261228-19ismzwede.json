@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-19ismzwede",
+  "title": "它还在进化！各大网站排名第一PengVIn启动器最新",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《它还在进化！各大网站排名第一PengVIn启动器最新》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV19iSMzWEdE",
+      "title": "它还在进化！各大网站排名第一PengVIn启动器最新汉化版发布！画质力压群雄，无愧第一！",
+      "author": "Cheaye赤夜",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV19iSMzWEdE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7719db5a3f5f32bea492568dac0398dd4d85a4fd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Cheaye赤夜 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

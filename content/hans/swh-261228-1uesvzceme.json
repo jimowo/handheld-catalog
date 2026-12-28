@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1uesvzceme",
+  "title": "SFC 隊長小翼IV",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《SFC 隊長小翼IV》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1UeSVzcEmE",
+      "title": "【发布】SFC 隊長小翼IV | 足球小將4 职业赛场的劲敌者们 | 汉化版 v0.98｜资源置顶",
+      "author": "亚凡Alpha",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1UeSVzcEmE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c89cd581c6b75fc38953e462b225e5faff8ff4c4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "亚凡Alpha · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1tmsmzceof",
+  "title": "Switch lite玩移植版（忍龙2）原版，画面清晰确实，就是",
+  "originalTitle": "Switch lite玩移植版（忍龙2）原版，画面清晰确实，就是",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "任天堂索尼老玩家来了",
+  "summary": "B 站公开视频记录了《Switch lite玩移植版（忍龙2）原版，画面清晰确实，就是》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tMSMzCEof",
+      "title": "Switch lite玩移植版（忍龙2）原版，画面清晰确实，就是有些帧有点感人，Switch说：难道必须要极速超频，把CPU超冒烟，你们才放过我",
+      "author": "任天堂索尼老玩家来了",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1tMSMzCEof/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/15b055d40ba9d763117b79481c5b685412fda8dd.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "任天堂索尼老玩家来了 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1omstz9esu",
+  "title": "此花系列四部曲",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《此花系列四部曲》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oMSTz9ESU",
+      "title": "PS2版《此花系列四部曲》汉化",
+      "author": "阿鑫君吧唧",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1oMSTz9ESU/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/620dab4982a82e1d5744b33b542fd1ea0232de6b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "阿鑫君吧唧 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

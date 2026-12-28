@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-15hs3zaepk",
+  "title": "PSP 妖精的尾巴 携带版2 带你加入当年向往的妖精尾巴 CO汉",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP 妖精的尾巴 携带版2 带你加入当年向往的妖精尾巴 CO汉》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15HS3zaEpK",
+      "title": "【汉化发布】PSP 妖精的尾巴 携带版2 带你加入当年向往的妖精尾巴 CO汉化组",
+      "author": "灰之格雷君",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV15HS3zaEpK/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/aad44c9542556a090ed900515c5f9fc27b3ac3e1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "灰之格雷君 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

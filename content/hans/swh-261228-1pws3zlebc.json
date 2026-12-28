@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261228-1pws3zlebc",
+  "title": "BGM改为PS2原版BGM",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《BGM改为PS2原版BGM》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3",
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1PwS3zLEBC",
+      "title": "【PS3龙珠Z武道会HD合集汉化】BGM改为PS2原版BGM",
+      "author": "风嘟鲁",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1PwS3zLEBC/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/bb7face710ce7b807d589a39dd0c1b3c9c2b4df0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "风嘟鲁 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

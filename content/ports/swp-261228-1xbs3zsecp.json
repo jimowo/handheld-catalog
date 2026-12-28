@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1xbs3zsecp",
+  "title": "圣诞礼物",
+  "originalTitle": "圣诞礼物",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "不会弹吉他的轩",
+  "summary": "B 站公开视频记录了《圣诞礼物》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1xBS3zSECP",
+      "title": "圣诞礼物 | Switch 移植游戏给他爱v加线上模式啦",
+      "author": "不会弹吉他的轩",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1xBS3zSECP/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/b1900c48f938b8f22b932be10bf609a6c945ad07.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "不会弹吉他的轩 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

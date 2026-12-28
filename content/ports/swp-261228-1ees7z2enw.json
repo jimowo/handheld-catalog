@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1ees7z2enw",
+  "title": "神奇蜘蛛侠的switch1移植游戏",
+  "originalTitle": "神奇蜘蛛侠的switch1移植游戏",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "麻雀游戏社",
+  "summary": "B 站公开视频记录了《神奇蜘蛛侠的switch1移植游戏》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1eeS7z2EnW",
+      "title": "神奇蜘蛛侠的switch1移植游戏",
+      "author": "麻雀游戏社",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1eeS7z2EnW/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9ded110db263dc6c2c88095b5c06c51aadca68f9.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "麻雀游戏社 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1etsuzpexr",
+  "title": "火影忍者RPG",
+  "originalTitle": "火影忍者RPG",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "eugeneug",
+  "summary": "B 站公开视频记录了《火影忍者RPG》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ETSuzPEXr",
+      "title": "《火影忍者RPG》你们要的高清版来了！用HD-2D重制童年神作《火影忍者RPG》抢铃铛，这画质值得先肝吗？",
+      "author": "eugeneug",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1ETSuzPEXr/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/93857ebbc21670cfb0fbc97d195a7edea0c13bfe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "eugeneug · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

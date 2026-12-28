@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1yosgzmevf",
+  "title": "SS 守护英雄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《SS 守护英雄》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yoSgzmEvf",
+      "title": "【汉化游戏推荐】SS 守护英雄 汉化发布中！全新重翻译版（BY：阿刃）",
+      "author": "雪之舞神",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1yoSgzmEvf/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/1549ae01e8b141783024157a50e1fc152572d5d8.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "雪之舞神 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1sg2jzcec7",
+  "title": "GBA棋魂2 中文重构版 脱胎换骨！汉化者：裂石响惊弦",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《GBA棋魂2 中文重构版 脱胎换骨！汉化者：裂石响惊弦》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1sg2JzcEC7",
+      "title": "【重磅更新】GBA棋魂2 中文重构版 脱胎换骨！汉化者：裂石响惊弦",
+      "author": "棋魂中国联盟",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1sg2JzcEC7/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/20181a252b5e777677b964e601bc2109bf06800b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "棋魂中国联盟 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1gq2jzve5h",
+  "title": "1~9世代精灵、超级进化、Z招式全新剧情，全新地图（目前是测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《1~9世代精灵、超级进化、Z招式全新剧情，全新地图（目前是测试版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1GQ2jzvE5H",
+      "title": "【宝可梦GBA改版最新汉化】1~9世代精灵、超级进化、Z招式全新剧情，全新地图（目前是测试版，可能有没翻译的和bug）",
+      "author": "边慎",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1GQ2jzvE5H/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/92041b4d3822b61b660f58940c43a5b4644ca0d7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "边慎 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

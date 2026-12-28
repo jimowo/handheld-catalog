@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1oa2wzheeq",
+  "title": "超级马里奥赛车世界",
+  "originalTitle": "超级马里奥赛车世界",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "传说中的小肥羊咩",
+  "summary": "B 站公开视频记录了《超级马里奥赛车世界》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1oa2WzhEeQ",
+      "title": "switch1代 移植ns2《超级马里奥赛车世界》1.4更新测试",
+      "author": "传说中的小肥羊咩",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1oa2WzhEeQ/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/4d7968ee83b16674bb326d05d2cba84651439cea.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "传说中的小肥羊咩 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

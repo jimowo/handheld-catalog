@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1ghsezyekd",
+  "title": "Switch移植 Xbox360 忍龙无印2 测试版",
+  "originalTitle": "Switch移植 Xbox360 忍龙无印2 测试版",
+  "kind": "开源引擎移植",
+  "status": "需调优",
+  "fileNeed": "需自备正版文件",
+  "porter": "cpy1233",
+  "summary": "B 站公开视频记录了《Switch移植 Xbox360 忍龙无印2 测试版》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1gHSEzyEkD",
+      "title": "Switch移植  Xbox360 忍龙无印2 测试版",
+      "author": "cpy1233",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1gHSEzyEkD/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/d1821db6ea682c4ae51b215eaeb935aef52fd06d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "cpy1233 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

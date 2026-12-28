@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1hz2nzfegu",
+  "title": "空洞骑士 丝之歌 已登录3ds（初级版本）",
+  "originalTitle": "空洞骑士 丝之歌 已登录3ds（初级版本）",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "牧云foo",
+  "summary": "B 站公开视频记录了《空洞骑士 丝之歌 已登录3ds（初级版本）》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1Hz2nzFEgU",
+      "title": "空洞骑士 丝之歌 已登录3ds（初级版本）",
+      "author": "牧云foo",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Hz2nzFEgU/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/9639852757d2f3be72293bd469f7f36bd69ffbdf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "牧云foo · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

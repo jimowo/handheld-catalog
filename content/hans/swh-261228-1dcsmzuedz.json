@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1dcsmzuedz",
+  "title": "弧光之源3 瞳，全中文攻略+游戏测评发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《弧光之源3 瞳，全中文攻略+游戏测评发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1DCSMzUEdz",
+      "title": "【NDS汉化】弧光之源3 瞳，全中文攻略+游戏测评发布",
+      "author": "围炉Go官方",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1DCSMzUEdz/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/aadff1d6198f8a542a35ddf1b1d83833b7088caf.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "围炉Go官方 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

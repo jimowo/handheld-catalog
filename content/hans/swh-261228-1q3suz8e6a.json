@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1q3suz8e6a",
+  "title": "3DS 假面骑士GHOST 游戏で开眼",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《3DS 假面骑士GHOST 游戏で开眼》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1q3Suz8E6A",
+      "title": "3DS 假面骑士GHOST 游戏で开眼!! 汉化发布 co汉化组",
+      "author": "吉井あきこ",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1q3Suz8E6A/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7e0c92f13952fc2666f46ee8da2ae3b9b49f6584.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "吉井あきこ · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

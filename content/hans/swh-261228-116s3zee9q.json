@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-116s3zee9q",
+  "title": "守护英雄",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《守护英雄》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SS"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV116S3zEE9Q",
+      "title": "【SS游戏】 《守护英雄》重译版 汉化发布",
+      "author": "阿刃",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV116S3zEE9Q/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/cbb25a65470e044eb24ff6fe0ca348d6608a5125.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "阿刃 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

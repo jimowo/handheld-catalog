@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1smslzfexe",
+  "title": "穿越·夏日时光",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《穿越·夏日时光》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1smSLzFEXe",
+      "title": "PS3游戏《穿越·夏日时光》汉化发布",
+      "author": "片思い日記帳",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1smSLzFEXe/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/b924c396b3d079c7899c3efdc2e623c656abc8b5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "片思い日記帳 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-17ds3zmeeg",
+  "title": "PS2少年杨格斯迷宫与不可思议的迷宫～最终测试",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《PS2少年杨格斯迷宫与不可思议的迷宫～最终测试》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV17dS3zMEeG",
+      "title": "[汉化测试]PS2少年杨格斯迷宫与不可思议的迷宫～最终测试",
+      "author": "heroring圈",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV17dS3zMEeG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b7a55979f2bfa057b7ed16748a52f7ae714b1ff5.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "heroring圈 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1jds3zrepi",
+  "title": "星际火狐PC移植版v2.0.0-1.3.2官方中文全DLC+国语",
+  "originalTitle": "星际火狐PC移植版v2.0.0-1.3.2官方中文全DLC+国语",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "霸王龙吃菜",
+  "summary": "B 站公开视频记录了《星际火狐PC移植版v2.0.0-1.3.2官方中文全DLC+国语》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1JDS3zrEPi",
+      "title": "星际火狐PC移植版v2.0.0-1.3.2官方中文全DLC+国语配音",
+      "author": "霸王龙吃菜",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1JDS3zrEPi/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/ea4c8dfa3a2eccb658ca08af60aa5259f2593bb6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "霸王龙吃菜 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

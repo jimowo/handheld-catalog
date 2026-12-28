@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1bm2gzqezh",
+  "title": "赛博大战略：出击！遥小队",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《赛博大战略：出击！遥小队》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS1"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1bm2GzQEZH",
+      "title": "PS1《赛博大战略：出击！遥小队》汉化测试版 v1.0 发布",
+      "author": "gymzatan",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1bm2GzQEZH/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/51d0eb941130d8f63e7ae9ac58a4a579d6a21086.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "gymzatan · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1vmstz9e15",
+  "title": "switch最新移植3A大作战神3 搭配魔派双子星2 air爽玩",
+  "originalTitle": "switch最新移植3A大作战神3 搭配魔派双子星2 air爽玩",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "乐游实验室",
+  "summary": "B 站公开视频记录了《switch最新移植3A大作战神3 搭配魔派双子星2 air爽玩》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vMSTz9E15",
+      "title": "switch最新移植3A大作战神3 搭配魔派双子星2 air爽玩！",
+      "author": "乐游实验室",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1vMSTz9E15/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/6f765fa7453902a567b3cee95fa836c2711a9014.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "乐游实验室 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

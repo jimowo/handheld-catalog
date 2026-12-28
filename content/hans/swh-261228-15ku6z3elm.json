@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-15ku6z3elm",
+  "title": "双屏版塞尔达旷野之息 支持RP DUO全系",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《双屏版塞尔达旷野之息 支持RP DUO全系》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15KU6z3ELm",
+      "title": "[汉化发布] 双屏版塞尔达旷野之息 支持RP DUO全系",
+      "author": "D777sc",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV15KU6z3ELm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e6b7c15706d725cc94f2a94c74531b23312db2c7.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "D777sc · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

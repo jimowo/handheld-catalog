@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1ua2vzde5p",
+  "title": "塞尔达大冒险",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《塞尔达大冒险》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Ua2VzDE5p",
+      "title": "2026年汉化游戏CDi《塞尔达大冒险》重编译版，著名的黑历史",
+      "author": "湮没骑士の镇魂歌",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Ua2VzDE5p/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d09572b3a4acf8a80e6c23faff725da50b26656d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "湮没骑士の镇魂歌 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1s1smz7eyk",
+  "title": "新三国志英杰传",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《新三国志英杰传》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1S1SMz7EYK",
+      "title": "【圣诞汉化第二弹】新三国志英杰传汉化版发布",
+      "author": "罗伊sd",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1S1SMz7EYK/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f1473dd8ea7c593692ddfd2b20e9ec12076d7b3f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "罗伊sd · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

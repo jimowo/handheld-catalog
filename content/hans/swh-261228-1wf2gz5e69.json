@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1wf2gz5e69",
+  "title": "古魔法世界",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《古魔法世界》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "SFC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Wf2Gz5E69",
+      "title": "【SFC汉化】山田章博人设冷门神作！《古魔法世界》简中R006六版修复实录与玩法深度实玩",
+      "author": "SPACE0",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Wf2Gz5E69/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f4bebeebb7e34f5c7c4b634432e6886e76fcfbe2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "SPACE0 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

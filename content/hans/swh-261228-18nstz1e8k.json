@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-18nstz1e8k",
+  "title": "PSP游戏红星The Red Star 美版汉化测试版V1.1发",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《PSP游戏红星The Red Star 美版汉化测试版V1.1发》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18nSTz1E8K",
+      "title": "PSP游戏红星The Red Star 美版汉化测试版V1.1发布",
+      "author": "书画石",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV18nSTz1E8K/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/983f7a19f0fc8edb5912f4ae5328b018e5c8748f.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "书画石 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1yfsgzjevn",
+  "title": "时之笛",
+  "originalTitle": "时之笛",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "电玩机车大叔",
+  "summary": "B 站公开视频记录了《时之笛》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yfSgzjEVn",
+      "title": "NS1移植版《时之笛》更新EVT224版本 优化光影和雾气 默认分辨率480P增强",
+      "author": "电玩机车大叔",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1yfSgzjEVn/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/c45ca6d1bbd626d1f565ca65de937f9f44aa1f04.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "电玩机车大叔 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

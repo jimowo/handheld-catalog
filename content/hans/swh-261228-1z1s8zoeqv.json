@@ -1,0 +1,34 @@
+{
+  "slug": "swh-261228-1z1s8zoeqv",
+  "title": "风雨来记3",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《风雨来记3》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1z1S8zoEQV",
+      "title": "【PSV+PC】风雨来记3汉化发布",
+      "author": "Vison不邻雨",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1z1S8zoEQV/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/c3a67787f43447a8a801e9ec59524977cfae72e2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Vison不邻雨 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

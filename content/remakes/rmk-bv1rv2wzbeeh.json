@@ -1,0 +1,34 @@
+{
+  "slug": "rmk-bv1rv2wzbeeh",
+  "title": "侍魂2 HD",
+  "originalTitle": "侍魂2 HD",
+  "kind": "民间/同人重制",
+  "status": "已发布",
+  "creator": "默默的春华秋实",
+  "summary": "B 站公开视频记录了《侍魂2 HD》的民间/同人重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1Rv2WzbEeh",
+      "title": "《侍魂2 HD》高清PC重制版，双高清版本，原高清+水彩画风，一键切换像素原版画面！Win11完美运行！",
+      "author": "默默的春华秋实",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1Rv2WzbEeh/",
+      "why": "民间/同人重制实机演示与发布记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/aa1b9be29cfd60564a02d4f705dee136a7e25c61.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "默默的春华秋实 · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

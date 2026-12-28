@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1ios3zqesr",
+  "title": "暖洋洋的艾露猫村DX",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《暖洋洋的艾露猫村DX》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "3DS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1ioS3zqEsR",
+      "title": "3DS游戏《暖洋洋的艾露猫村DX》汉化正式版_v1.0.1发布！",
+      "author": "哈维的兔子",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1ioS3zqEsR/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6f9fe09271acca934f952412df02cdd04e98a239.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "哈维的兔子 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

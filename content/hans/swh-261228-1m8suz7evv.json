@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1m8suz7evv",
+  "title": "GBA汉化 米老鼠与唐老鸭3测试版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《GBA汉化 米老鼠与唐老鸭3测试版发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "GBA"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1m8Suz7EVV",
+      "title": "GBA汉化 米老鼠与唐老鸭3测试版发布",
+      "author": "白猪天子",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1m8Suz7EVV/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2be7fba963bc21f3ce719aa2ace6f59aa10b060e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "白猪天子 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

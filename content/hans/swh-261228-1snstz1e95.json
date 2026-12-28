@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1snstz1e95",
+  "title": "PSP FIFA14 欧版汉化 简v1.0",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《PSP FIFA14 欧版汉化 简v1.0》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSP"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1SnSTz1E95",
+      "title": "PSP FIFA14 欧版汉化 简v1.0",
+      "author": "ClkLam",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1SnSTz1E95/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/f35889ea434668caa2e9842c0506e40c1117003e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "ClkLam · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

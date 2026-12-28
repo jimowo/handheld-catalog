@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1cdsvzneft",
+  "title": "80days 安卓版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《80days 安卓版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1cDSVznEft",
+      "title": "80days 安卓版汉化发布！",
+      "author": "章鱼旅者",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1cDSVznEft/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5e5bddf527a4f557c8d66bdef18cc825c70a9a74.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "章鱼旅者 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1jos3zqe3d",
+  "title": "五款简体中文汉化游戏集中更新",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《五款简体中文汉化游戏集中更新》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1joS3zqE3D",
+      "title": "【白甲工坊】五款简体中文汉化游戏集中更新｜修复与优化合集",
+      "author": "逆华君",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1joS3zqE3D/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/b0706913268ae72cd8c3b497c78c5af17cda9e6c.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "逆华君 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1xz2wzyenu",
+  "title": "梦想成真 快乐厨房 Imagine Happy Cooking",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《梦想成真 快乐厨房 Imagine Happy Cooking》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "NDS"
+  ],
+  "dualScreenRelevant": true,
+  "videos": [
+    {
+      "bvid": "BV1xZ2WzyENu",
+      "title": "[个人汉化分享] 梦想成真 快乐厨房 Imagine Happy Cooking NDS",
+      "author": "洛轩lxz",
+      "published": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1xZ2WzyENu/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/ce1e5c7bf68e7bc95d9e3b3e0f84cd2cd29f1e07.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "洛轩lxz · 2026-12-28"
+    }
+  ],
+  "updated": "2026-12-28"
+}

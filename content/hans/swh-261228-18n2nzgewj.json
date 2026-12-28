@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-18n2nzgewj",
+  "title": "五条悟VS两面宿傩！三次领域展开谁能笑到最后",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《五条悟VS两面宿傩！三次领域展开谁能笑到最后》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV18n2nzGEWJ",
+      "title": "【电子斗蛐蛐】五条悟VS两面宿傩！三次领域展开谁能笑到最后？",
+      "author": "逆华君",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV18n2nzGEWJ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/7a398f237b05fae7fc879542010079cfb4aa347e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "逆华君 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

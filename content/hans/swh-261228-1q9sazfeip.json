@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1q9sazfeip",
+  "title": "三国志5 官方安卓 汉化测试版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "测试中",
+  "summary": "B 站公开视频记录了《三国志5 官方安卓 汉化测试版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1q9SazFEip",
+      "title": "【发布】三国志5 官方安卓 汉化测试版",
+      "author": "Dirk童",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1q9SazFEip/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/d19b3623e82ef92575aaa621ded7613c8fb06c9d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Dirk童 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

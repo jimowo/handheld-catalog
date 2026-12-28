@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1wm27z9eha",
+  "title": "Suhoshin",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《Suhoshin》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wM27z9Eha",
+      "title": "【个人AI汉化】《Suhoshin》守护神 简体中文汉化补丁发布及实机演示",
+      "author": "炭火慢焗雪梨",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1wM27z9Eha/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/f0e0c5e8ea0f8abe3c00d70c4e26bf3ecf98aee3.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "炭火慢焗雪梨 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}

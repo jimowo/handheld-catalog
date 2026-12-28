@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1w3s4zsefx",
+  "title": "桃太郎电铁16 北海道大移动之卷",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《桃太郎电铁16 北海道大移动之卷》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS2"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1w3S4zsEfX",
+      "title": "[PS2汉化发布]桃太郎电铁16 北海道大移动之卷",
+      "author": "吉祥瑞星",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1w3S4zsEfX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/42b591901a3f0ac852b7abf355356efa5f544708.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "吉祥瑞星 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1mqsmzvef3",
+  "title": "洛克人zero1日版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《洛克人zero1日版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1mQSMzVEF3",
+      "title": "洛克人zero1日版汉化发布",
+      "author": "桀洛丨",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1mQSMzVEF3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/6080a074b1ca46eefb95a91df34e219491717c32.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "桀洛丨 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

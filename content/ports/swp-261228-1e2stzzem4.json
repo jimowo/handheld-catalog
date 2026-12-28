@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1e2stzzem4",
+  "title": "轨道双子星 数字豪华版PC移植版重编译v0.2.1官方中文全DL",
+  "originalTitle": "轨道双子星 数字豪华版PC移植版重编译v0.2.1官方中文全DL",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "吾乃常山赵本衫",
+  "summary": "B 站公开视频记录了《轨道双子星 数字豪华版PC移植版重编译v0.2.1官方中文全DL》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1E2STzZEM4",
+      "title": "轨道双子星 数字豪华版PC移植版重编译v0.2.1官方中文全DLC+国语配音 4K240帧 switch版双人成行类游戏",
+      "author": "吾乃常山赵本衫",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1E2STzZEM4/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/6f9100951df4d578d7f31661806795a72f4655f0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "吾乃常山赵本衫 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

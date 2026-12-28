@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-12e2vzjeke",
+  "title": "初代xbox模拟器 BoxForever 3.2.6",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《初代xbox模拟器 BoxForever 3.2.6》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV12e2VzJEkE",
+      "title": "初代xbox模拟器 BoxForever 3.2.6汉化版发布 具体更新内容请看视频介绍获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV12e2VzJEkE/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/470095d349f054b4208824642e40269ee1c8605d.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

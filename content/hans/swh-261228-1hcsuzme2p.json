@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1hcsuzme2p",
+  "title": "INARI",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《INARI》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1HcSuzME2P",
+      "title": "【MOD发布】花了几天时间，重新调整了《INARI》的战斗手感，顺便做了个汉化",
+      "author": "你滴Malk",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1HcSuzME2P/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/763e27b3b1bc9f404e0dc36800d41dc5bdb1fa48.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "你滴Malk · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

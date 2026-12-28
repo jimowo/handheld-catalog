@@ -1,0 +1,37 @@
+{
+  "slug": "swp-261228-15wsgzpe7d",
+  "title": "忍者龙剑传：黑之章",
+  "originalTitle": "忍者龙剑传：黑之章",
+  "kind": "安卓原生移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "Ah淮屿",
+  "summary": "B 站公开视频记录了《忍者龙剑传：黑之章》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360",
+    "Android",
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV15wSGzPE7d",
+      "title": "《忍者龙剑传：黑之章》v0.9.52！安卓+PC，Xbox经典动作神作，原生移植非模拟器！无偿自取！！！",
+      "author": "Ah淮屿",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV15wSGzPE7d/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/00ce78926a978ce0b531a783a35b1e1e76e6aa14.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "Ah淮屿 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

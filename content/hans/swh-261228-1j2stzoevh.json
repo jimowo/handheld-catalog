@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1j2stzoevh",
+  "title": "ps3白骑士物语-光与暗之觉醒",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《ps3白骑士物语-光与暗之觉醒》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PS3"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1j2STzoEvh",
+      "title": "ps3白骑士物语-光与暗之觉醒 汉化发布",
+      "author": "彤语彤心",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1j2STzoEvh/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e7c518bdf4cb60526b6b9563ff9984703e1871e1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "彤语彤心 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

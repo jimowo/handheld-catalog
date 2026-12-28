@@ -1,0 +1,35 @@
+{
+  "slug": "rmk-bv1zmsuzaecw",
+  "title": "吞食天地HD2D重制版v1.0.7",
+  "originalTitle": "吞食天地HD2D重制版v1.0.7",
+  "kind": "HD-2D/高清3D重制",
+  "status": "已发布",
+  "creator": "霸者一方",
+  "summary": "B 站公开视频记录了《吞食天地HD2D重制版v1.0.7》的HD-2D/高清3D重制实机或发布动态，图鉴仅整理作品信息与公开视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "FC",
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ZMSuzaECw",
+      "title": "【下载】《吞食天地HD2D重制版v1.0.7》手机版，FC上的经典游戏，当年我们这智力卡（加电池的）30元，后来除了个不用加电池的宝可梦金银50元，钱得存好久",
+      "author": "霸者一方",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1ZMSuzaECw/",
+      "why": "HD-2D/高清3D重制实机演示与发布记录",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/860092accb27e641ecb823fee1d1b0c2e848033e.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "霸者一方 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

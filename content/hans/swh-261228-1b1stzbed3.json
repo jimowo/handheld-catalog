@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1b1stzbed3",
+  "title": "星座彼氏 春季篇",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《星座彼氏 春季篇》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1B1STzbEd3",
+      "title": "【汉化发布｜PSV】《星座彼氏 春季篇》Starry Sky ～Spring Stories～ ai汉化补丁发布",
+      "author": "NONO吃鱼丸不吃面线",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1B1STzbEd3/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/af1b2d798dddf4aceb9244eb4dd907ceab895173.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "NONO吃鱼丸不吃面线 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

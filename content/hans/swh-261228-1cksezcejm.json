@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1cksezcejm",
+  "title": "洛克人zero4汉化修正版发布",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《洛克人zero4汉化修正版发布》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1ckSEzcEJm",
+      "title": "洛克人zero4汉化修正版发布",
+      "author": "桀洛丨",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1ckSEzcEJm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9bb93fdd00403c599d15f6324ceda475d3ad9d39.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "桀洛丨 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1yvstznee5",
+  "title": "花生原生0.2.3汉化整合版发布 重点汉化了游戏内快捷菜单 具体",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "更新维护",
+  "summary": "B 站公开视频记录了《花生原生0.2.3汉化整合版发布 重点汉化了游戏内快捷菜单 具体》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YVSTznEe5",
+      "title": "花生原生0.2.3汉化整合版发布  重点汉化了游戏内快捷菜单 具体更新内容请看视频介绍获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1YVSTznEe5/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/a6932ac74723e8746074ebff2dbd7553f646b6a2.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

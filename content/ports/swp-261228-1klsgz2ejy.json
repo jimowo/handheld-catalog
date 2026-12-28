@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1klsgz2ejy",
+  "title": "Switch2 独占时之笛，真的被移植到 Switch1 了",
+  "originalTitle": "Switch2 独占时之笛，真的被移植到 Switch1 了",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "工藤枫",
+  "summary": "B 站公开视频记录了《Switch2 独占时之笛，真的被移植到 Switch1 了》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1KLSgz2Ejy",
+      "title": "Switch2 独占时之笛，真的被移植到 Switch1 了？",
+      "author": "工藤枫",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1KLSgz2Ejy/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/995ccfe3a3a286614158adfea25c352fdfe605fe.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "工藤枫 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1wjs7zfeyj",
+  "title": "100+原创地区宝可梦（还有数码宝贝）！寻回记忆的无限旅程！口袋",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《100+原创地区宝可梦（还有数码宝贝）！寻回记忆的无限旅程！口袋》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1wjS7zFEYJ",
+      "title": "100+原创地区宝可梦（还有数码宝贝）！寻回记忆的无限旅程！口袋妖怪无限授权汉化发布！",
+      "author": "玛俐大小姐想让我告白",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1wjS7zFEYJ/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/e46e102495eee1dcf32904c53300dfa32607b8c1.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "玛俐大小姐想让我告白 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

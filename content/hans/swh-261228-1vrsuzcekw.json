@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1vrsuzcekw",
+  "title": "安卓原生运行mac os 游戏Machlator 0.6.14",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《安卓原生运行mac os 游戏Machlator 0.6.14》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Android"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1vRSuzcEkw",
+      "title": "安卓原生运行mac os 游戏Machlator 0.6.14汉化版发布 两个版本 鲁大师和标准版 获取方式请看简介大家一键三连谢谢",
+      "author": "疑车無据",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1vRSuzcEkw/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/f95da932d76a346b301f9439525c05e4bf68801b.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "疑车無据 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

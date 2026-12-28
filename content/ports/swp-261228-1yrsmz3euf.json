@@ -1,0 +1,36 @@
+{
+  "slug": "swp-261228-1yrsmz3euf",
+  "title": "超凡蜘蛛侠",
+  "originalTitle": "超凡蜘蛛侠",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "e摸鱼",
+  "summary": "B 站公开视频记录了《超凡蜘蛛侠》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch",
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1yRSMz3Euf",
+      "title": "Switch移植Xbox《超凡蜘蛛侠》汉化版1.1.0|丝滑流畅",
+      "author": "e摸鱼",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1yRSMz3Euf/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/eaafbf96f1564c853e6e38230f49008910aea6f4.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "e摸鱼 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

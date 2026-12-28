@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-14vs3zqegn",
+  "title": "生化危机 代号：维罗妮卡 Xbox 360 美版汉化",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《生化危机 代号：维罗妮卡 Xbox 360 美版汉化》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV14vS3zQEGN",
+      "title": "【汉化发布】生化危机 代号：维罗妮卡 Xbox 360 美版汉化",
+      "author": "aliyata",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV14vS3zQEGN/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/5bc8370f8e5e85691b5a4351ab815adde3ca7fdc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "aliyata · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-11gs7zaemx",
+  "title": "代号:爆发 （Codename:Outbrea）",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《代号:爆发 （Codename:Outbrea）》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV11gS7zAEmX",
+      "title": "【汉化发布】代号:爆发 （Codename:Outbrea）汉化版发布！",
+      "author": "網遊从者",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV11gS7zAEmX/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/2049d3a33d854e2837818b5d1dbd20c232890cfc.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "網遊从者 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

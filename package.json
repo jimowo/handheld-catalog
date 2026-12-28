@@ -18,6 +18,7 @@
     "video:search": "node scripts/video-tool.mjs search",
     "video:sweep": "node scripts/sweep-bilibili.mjs",
     "catalog:promote": "node scripts/video-tool.mjs promote",
+    "daily:sync": "node scripts/daily-sync.mjs",
     "toy:pack": "node scripts/pack-toy.mjs"
   },
   "dependencies": {

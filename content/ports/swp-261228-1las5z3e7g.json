@@ -1,0 +1,35 @@
+{
+  "slug": "swp-261228-1las5z3e7g",
+  "title": "switch移植极品飞车9更新插帧和菜单汉化",
+  "originalTitle": "switch移植极品飞车9更新插帧和菜单汉化",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "萌面killer是我咯",
+  "summary": "B 站公开视频记录了《switch移植极品飞车9更新插帧和菜单汉化》的掌机移植实测，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "knownIssues": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Switch"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1LAS5z3E7G",
+      "title": "switch移植极品飞车9更新插帧和菜单汉化",
+      "author": "萌面killer是我咯",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1LAS5z3E7G/",
+      "why": "掌机移植实测与更新记录",
+      "coverUrl": "https://i2.hdslb.com/bfs/archive/c62e23622972895af253fb0420d59e27f4772a45.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "萌面killer是我咯 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

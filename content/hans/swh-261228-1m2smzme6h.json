@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1m2smzme6h",
+  "title": "时隔2个月，SD高达 骑士VS武者，正式汉化v0.9",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《时隔2个月，SD高达 骑士VS武者，正式汉化v0.9》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PC"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1M2SMzmE6H",
+      "title": "[Ai汉化]时隔2个月，SD高达 骑士VS武者，正式汉化v0.9",
+      "author": "不爱冬眠的熊",
+      "published": "2026-12-25",
+      "url": "https://www.bilibili.com/video/BV1M2SMzmE6H/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/a8fea81a937ae3334e8c3fd0545337b1a3a524aa.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "不爱冬眠的熊 · 2026-12-25"
+    }
+  ],
+  "updated": "2026-12-25"
+}

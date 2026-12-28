@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1tssjz5exg",
+  "title": "FSN/Fate stay night完美版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《FSN/Fate stay night完美版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "PSV"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1tSSJz5EXG",
+      "title": "【PSV】FSN/Fate stay night完美版汉化发布",
+      "author": "zero鏡",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1tSSJz5EXG/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i1.hdslb.com/bfs/archive/36ad701ffbadc8be83b0caa6a219a6ff9f126bd0.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "zero鏡 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}

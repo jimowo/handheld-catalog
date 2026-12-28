@@ -1,0 +1,33 @@
+{
+  "slug": "swh-261228-1yssvztebm",
+  "title": "黑道圣徒4：世纪版",
+  "groupSlug": "public-release",
+  "kind": "游戏汉化",
+  "status": "已发布",
+  "summary": "B 站公开视频记录了《黑道圣徒4：世纪版》的汉化发布或实机演示，图鉴仅整理作品信息与视频出处。",
+  "requirements": [],
+  "notes": [],
+  "deviceSlugs": [],
+  "systems": [
+    "Xbox 360"
+  ],
+  "dualScreenRelevant": false,
+  "videos": [
+    {
+      "bvid": "BV1YsSVzTEBm",
+      "title": "【Xbox360汉化】《黑道圣徒4：世纪版》完整汉化 1.0 正式版｜XEX / GOD 双版本发布**TU与DLC已整合进本体**",
+      "author": "薄荷小丐",
+      "published": "2026-12-26",
+      "url": "https://www.bilibili.com/video/BV1YsSVzTEBm/",
+      "why": "汉化发布与实机演示",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/e3cfb12275f6e595076c6b2479147b7342afd244.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "薄荷小丐 · 2026-12-26"
+    }
+  ],
+  "updated": "2026-12-26"
+}
