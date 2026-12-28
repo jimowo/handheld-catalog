@@ -1,0 +1,45 @@
+{
+  "slug": "3ds-pal3-3d",
+  "title": "仙剑奇侠传三 典藏版 3DS 裸眼3D移植",
+  "originalTitle": "Chinese Paladin 3 (3DS)",
+  "kind": "开源引擎移植",
+  "status": "实测可玩",
+  "fileNeed": "需自备正版文件",
+  "porter": "大光圈先森",
+  "summary": "针对 3DS 双屏、裸眼 3D、实体按键与触屏深度适配的《仙剑奇侠传三 典藏版》民间移植，重制界面并加入实时攻略、剧情存档与性能优化。",
+  "requirements": [
+    "支持任天堂 3DS / New 3DS 掌机，完整适配双屏与裸眼 3D 立体显示。",
+    "兼容 3DS 实体按键与下屏触控交互。"
+  ],
+  "knownIssues": [
+    "当前公开版本为 v1.0.9，具体更新与运行说明请以 B 站原视频及作者动态为准。"
+  ],
+  "deviceSlugs": [
+    "nintendo-3ds"
+  ],
+  "systems": [
+    "3DS 原厂系统"
+  ],
+  "dualScreenRelevant": true,
+  "genres": [
+    "RPG 角色扮演"
+  ],
+  "videos": [
+    {
+      "bvid": "BV1Sz2JzgEL7",
+      "title": "【3DS】烧光7000元Token，炼化裸眼3D版仙剑奇侠传三",
+      "author": "大光圈先森",
+      "published": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Sz2JzgEL7/",
+      "why": "3DS 裸眼 3D 双屏移植版《仙剑奇侠传三 典藏版》实机演示与版本介绍",
+      "coverUrl": "https://i0.hdslb.com/bfs/archive/9ee7b245d0715759349324bf062c2f756d90ece6.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "B站公开视频",
+      "detail": "大光圈先森 · 2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27"
+}
